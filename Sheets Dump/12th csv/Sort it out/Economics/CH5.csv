@@ -1,0 +1,81 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Negligible Seller Share,A,2,10,Each seller is too small to influence price under perfect competition.
+2,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Free Samples,B,2,10,Free samples are selling costs in monopolistic competition.
+3,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Unrestricted Occupational Mobility,A,3,10,Perfect competition assumes unrestricted occupational mobility of labour.
+4,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Fully Informed Buyers,A,2,10,Perfect competition assumes buyers know market conditions.
+5,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Zero Transport Charges,A,3,10,Perfect competition assumes no transport costs.
+6,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,High Cross Elasticity,B,3,10,Monopolistic competition has high cross elasticity because close substitutes exist.
+7,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Laissez-Faire Policy,A,3,10,Perfect competition assumes absence of government intervention.
+8,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Identical Product Designs,A,1,10,Perfect competition assumes homogeneous products.
+9,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Closely Related Brands,B,2,10,Monopolistic competition involves closely related differentiated products.
+10,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Differentiated Product Group,B,3,10,Monopolistic competition groups firms producing related differentiated goods.
+11,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Perfectly Elastic Firm Demand,A,3,10,Firm demand is perfectly elastic under perfect competition.
+12,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Distinctive Product Covers,B,1,10,Monopolistic competition allows differentiation through product covers.
+13,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Unrestricted Capital Mobility,A,3,10,Perfect competition assumes perfect mobility of capital.
+14,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Exhibition Spending,B,3,10,Exhibition spending is a selling cost under monopolistic competition.
+15,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Window Display Spending,B,2,10,Window displays are selling costs under monopolistic competition.
+16,Economics,Forms of Market,SORT-001,perfect_monopolistic,Perfect Competition,Monopolistic Competition,Distinctive Packaging,B,1,10,Monopolistic competition uses packaging for product differentiation.
+17,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Differentiated Product Group,A,3,10,Monopolistic competition groups firms producing related differentiated goods.
+18,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Exhibition Spending,A,3,10,Exhibition spending is a selling cost under monopolistic competition.
+19,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Negative Cross Elasticity,B,3,10,Monopoly may exhibit negative cross elasticity of demand.
+20,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,High Cross Elasticity,A,3,10,Monopolistic competition has high cross elasticity because close substitutes exist.
+21,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Buyer-Specific Pricing,B,3,10,Monopoly permits different prices for the same product across buyers.
+22,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Free Samples,A,2,10,Free samples are selling costs in monopolistic competition.
+23,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Zero Cross Elasticity,B,3,10,Zero cross elasticity reflects absence of close substitutes under monopoly.
+24,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Window Display Spending,A,2,10,Window displays are selling costs under monopolistic competition.
+25,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Distinctive Product Covers,A,1,10,Monopolistic competition allows differentiation through product covers.
+26,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Firm Equals Industry,B,3,10,In monopoly the sole firm constitutes the industry.
+27,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Entire Supply Control,B,2,10,A monopolist controls the entire market supply.
+28,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Sole Producer,B,1,10,Monopoly has only one producer.
+29,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Distinctive Packaging,A,1,10,Monopolistic competition uses packaging for product differentiation.
+30,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,No Alternative Product,B,2,10,Monopoly products lack close substitutes.
+31,Economics,Forms of Market,SORT-002,monopolistic_monopoly,Monopolistic Competition,Monopoly,Closely Related Brands,A,2,10,Monopolistic competition involves closely related differentiated products.
+32,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Zero Cross Elasticity,A,3,10,Zero cross elasticity reflects absence of close substitutes under monopoly.
+33,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Buyer-Specific Pricing,A,3,10,Monopoly permits different prices for the same product across buyers.
+34,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Unrestricted Capital Mobility,B,3,10,Perfect competition assumes perfect mobility of capital.
+35,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Entire Supply Control,A,2,10,A monopolist controls the entire market supply.
+36,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Identical Product Designs,B,1,10,Perfect competition assumes homogeneous products.
+37,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Laissez-Faire Policy,B,3,10,Perfect competition assumes absence of government intervention.
+38,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Perfectly Elastic Firm Demand,B,3,10,Firm demand is perfectly elastic under perfect competition.
+39,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,No Alternative Product,A,2,10,Monopoly products lack close substitutes.
+40,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Zero Transport Charges,B,3,10,Perfect competition assumes no transport costs.
+41,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Negative Cross Elasticity,A,3,10,Monopoly may exhibit negative cross elasticity of demand.
+42,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Fully Informed Buyers,B,2,10,Perfect competition assumes buyers know market conditions.
+43,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Sole Producer,A,1,10,Monopoly has only one producer.
+44,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Negligible Seller Share,B,2,10,Each seller is too small to influence price under perfect competition.
+45,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Unrestricted Occupational Mobility,B,3,10,Perfect competition assumes unrestricted occupational mobility of labour.
+46,Economics,Forms of Market,SORT-003,monopoly_perfect,Monopoly,Perfect Competition,Firm Equals Industry,A,3,10,In monopoly the sole firm constitutes the industry.
+47,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Unfulfilled Purchase Requests,B,1,10,Excess demand leaves some intended purchases unfulfilled.
+48,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Insufficient Offered Output,B,3,10,Excess demand occurs when offered output falls short of desired purchases.
+49,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,"Available 14, Wanted 9",A,3,10,Excess supply occurs because available quantity exceeds wanted quantity.
+50,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Price Below Equilibrium,B,2,10,"Below equilibrium price, quantity demanded exceeds quantity supplied."
+51,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,"Offered 18, Wanted 12",A,2,10,Excess supply occurs because offered quantity exceeds wanted quantity.
+52,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Unsold Output,A,1,10,Excess supply leaves output beyond the quantity demanded.
+53,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Price Above Equilibrium,A,2,10,"Above equilibrium price, quantity supplied exceeds quantity demanded."
+54,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Orders Above Available Output,B,3,10,Excess demand occurs when desired purchases exceed available quantity.
+55,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,"Offered 7, Wanted 11",B,2,10,Excess demand occurs because wanted quantity exceeds offered quantity.
+56,Economics,Forms of Market,SORT-004,excess_supply_demand,Excess Supply,Excess Demand,Offered Output Above Orders,A,3,10,Excess supply occurs when offered quantity exceeds quantity demanded.
+57,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Few Dominant Firms,A,1,10,Oligopoly consists of few dominant firms.
+58,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Entire Supply Control,B,2,10,A monopolist controls the entire market supply.
+59,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Zero Cross Elasticity,B,3,10,Zero cross elasticity reflects absence of close substitutes under monopoly.
+60,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Rival Cooperation Uncertainty,A,3,10,Oligopoly involves uncertainty about rival behaviour.
+61,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,No Alternative Product,B,2,10,Monopoly products lack close substitutes.
+62,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Mutual Seller Dependence,A,2,10,Interdependence characterizes oligopoly firms.
+63,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,"Few Firms, Unequal Sizes",A,3,10,Oligopoly may contain few firms of unequal sizes.
+64,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Buyer-Specific Pricing,B,3,10,Monopoly permits different prices for the same product across buyers.
+65,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Rival Price Following,A,3,10,Oligopoly firms respond to price changes by rival firms.
+66,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Firm Equals Industry,B,3,10,In monopoly the sole firm constitutes the industry.
+67,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Sole Producer,B,1,10,Monopoly has only one producer.
+68,Economics,Forms of Market,SORT-005,oligopoly_monopoly,Oligopoly,Monopoly,Several Interdependent Sellers,A,3,10,Oligopoly involves interdependence among several sellers.
+69,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Few Dominant Firms,B,1,10,Oligopoly consists of few dominant firms.
+70,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Unrestricted Occupational Mobility,A,3,10,Perfect competition assumes unrestricted occupational mobility of labour.
+71,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Rival Cooperation Uncertainty,B,3,10,Oligopoly involves uncertainty about rival behaviour.
+72,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,"Restricted Entry, Easy Exit",B,3,10,Oligopoly has entry barriers but permits easy exit.
+73,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,"Few Firms, Unequal Sizes",B,3,10,Oligopoly may contain few firms of unequal sizes.
+74,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Laissez-Faire Policy,A,3,10,Perfect competition assumes absence of government intervention.
+75,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Zero Transport Charges,A,3,10,Perfect competition assumes no transport costs.
+76,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Rival Price Following,B,3,10,Oligopoly firms respond to price changes by rival firms.
+77,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Identical Product Designs,A,1,10,Perfect competition assumes homogeneous products.
+78,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Negligible Seller Share,A,2,10,Each seller is too small to influence price under perfect competition.
+79,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Mutual Seller Dependence,B,2,10,Interdependence characterizes oligopoly firms.
+80,Economics,Forms of Market,SORT-006,perfect_oligopoly,Perfect Competition,Oligopoly,Fully Informed Buyers,A,2,10,Perfect competition assumes buyers know market conditions.

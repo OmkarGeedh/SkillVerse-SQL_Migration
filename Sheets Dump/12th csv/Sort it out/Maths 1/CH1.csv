@@ -1,0 +1,211 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,Union of Truth Sets,B,1,10,Disjunction corresponds to union.
+2,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,True Unless Both Components False,B,3,10,Disjunction is true unless both components are false.
+3,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,False Antecedent Guarantees Truth,A,2,10,A conditional is true whenever its antecedent is false.
+4,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,One-Way Implication,A,3,10,A conditional expresses implication in one direction.
+5,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,At Least One Component Sufficient,B,2,10,Disjunction requires at least one true component.
+6,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,False Exactly When Both False,B,3,10,Disjunction fails exactly when both components are false.
+7,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,Antecedent Implies Consequent,A,1,10,A conditional expresses implication from antecedent to consequent.
+8,Mathematics & Statistics Part 1,Mathematical Logic,SORT-001,conditional_disjunction,Conditional,Disjunction,Fails Only on True-to-False,A,3,10,A conditional fails only for a true antecedent and false consequent.
+9,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Opposite Truth Values Force Failure,B,3,10,A biconditional is false when component truth values differ.
+10,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Antecedent Implies Consequent,A,1,10,A conditional expresses implication from antecedent to consequent.
+11,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,False Antecedent Guarantees Truth,A,2,10,A conditional is true whenever its antecedent is false.
+12,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Fails Only on True-to-False,A,3,10,A conditional fails only for a true antecedent and false consequent.
+13,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Matching Truth Values Required,B,1,10,A biconditional is true when component truth values match.
+14,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Mutual Implication,B,3,10,A biconditional requires implication in both directions.
+15,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,One-Way Implication,A,3,10,A conditional expresses implication in one direction.
+16,Mathematics & Statistics Part 1,Mathematical Logic,SORT-002,conditional_biconditional,Conditional,Biconditional,Necessary and Sufficient Condition,B,2,10,A biconditional expresses necessity and sufficiency.
+17,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,True Unless Both Components False,A,3,10,Disjunction is true unless both components are false.
+18,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,Reversal of Truth Value,B,2,10,Negation reverses the truth value.
+19,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,Single Component Truth Reversal,B,3,10,Negation operates on one statement and reverses its truth value.
+20,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,False Exactly When Both False,A,3,10,Disjunction fails exactly when both components are false.
+21,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,At Least One Component Sufficient,A,2,10,Disjunction requires at least one true component.
+22,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,Union of Truth Sets,A,1,10,Disjunction corresponds to union.
+23,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,Complement of Truth Set,B,1,10,Negation corresponds to the complement of a truth set.
+24,Mathematics & Statistics Part 1,Mathematical Logic,SORT-003,disjunction_negation,Disjunction,Negation,Denial of an Assertion,B,3,10,Negation denies the original assertion.
+25,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,Reverse Operand Order,B,2,10,The commutative law preserves truth under operand reversal.
+26,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,q ∨ (r ∧ s) ≡ (q ∨ r) ∧ (q ∨ s),A,3,10,Disjunction distributes over conjunction.
+27,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,(q ∨ r) ≡ (r ∨ q),B,3,10,The operands are interchanged without changing the connective.
+28,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,Factor Common Operand Across Groups,A,2,10,The distributive law permits factoring across different connectives.
+29,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,(p ∧ r) ≡ (r ∧ p),B,3,10,The operands are interchanged without changing the connective.
+30,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,p ∧ (r ∨ s) ≡ (p ∧ r) ∨ (p ∧ s),A,3,10,Conjunction distributes over disjunction.
+31,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,Expand Across Different Connectives,A,1,10,The distributive law expands one connective across another.
+32,Mathematics & Statistics Part 1,Mathematical Logic,SORT-004,distributive_commutative,Distributive Law,Commutative Law,Swap Two Operands,B,1,10,The commutative law permits operand interchange.
+33,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Antecedent Implies Consequent,A,1,10,A conditional expresses implication from antecedent to consequent.
+34,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,False Antecedent Guarantees Truth,A,2,10,A conditional is true whenever its antecedent is false.
+35,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Reversal of Truth Value,B,2,10,Negation reverses the truth value.
+36,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Complement of Truth Set,B,1,10,Negation corresponds to the complement of a truth set.
+37,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Denial of an Assertion,B,3,10,Negation denies the original assertion.
+38,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,One-Way Implication,A,3,10,A conditional expresses implication in one direction.
+39,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Single Component Truth Reversal,B,3,10,Negation operates on one statement and reverses its truth value.
+40,Mathematics & Statistics Part 1,Mathematical Logic,SORT-005,conditional_negation,Conditional,Negation,Fails Only on True-to-False,A,3,10,A conditional fails only for a true antecedent and false consequent.
+41,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Swap and Negate Both,A,1,10,The contrapositive reverses and negates both components.
+42,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,From p → q: ~q → ~p,A,3,10,The contrapositive swaps and negates both components.
+43,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Retain Direction With Both Denied,B,2,10,The inverse retains component order while negating both.
+44,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Reverse Direction With Both Denied,A,2,10,The contrapositive reverses implication and negates its components.
+45,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Original Antecedent Negated in Place,B,3,10,The inverse negates the antecedent and consequent in place.
+46,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,From p → q: ~p → ~q,B,3,10,The inverse negates both components in their original order.
+47,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Negate Both Without Swapping,B,1,10,The inverse negates both components without reversing them.
+48,Mathematics & Statistics Part 1,Mathematical Logic,SORT-006,contrapositive_inverse,Contrapositive,Inverse,Negated Consequent Implies Negated Antecedent,A,3,10,The contrapositive starts with the negated consequent.
+49,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,False Exactly When Both False,A,3,10,Disjunction fails exactly when both components are false.
+50,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,At Least One Component Sufficient,A,2,10,Disjunction requires at least one true component.
+51,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,Matching Truth Values Required,B,1,10,A biconditional is true when component truth values match.
+52,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,Union of Truth Sets,A,1,10,Disjunction corresponds to union.
+53,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,Opposite Truth Values Force Failure,B,3,10,A biconditional is false when component truth values differ.
+54,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,Necessary and Sufficient Condition,B,2,10,A biconditional expresses necessity and sufficiency.
+55,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,True Unless Both Components False,A,3,10,Disjunction is true unless both components are false.
+56,Mathematics & Statistics Part 1,Mathematical Logic,SORT-007,disjunction_biconditional,Disjunction,Biconditional,Mutual Implication,B,3,10,A biconditional requires implication in both directions.
+57,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Opposite Truth Values Force Failure,B,3,10,A biconditional is false when component truth values differ.
+58,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Three False Outputs of Four,A,3,10,Conjunction is false in three of four truth-table rows.
+59,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Mutual Implication,B,3,10,A biconditional requires implication in both directions.
+60,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Necessary and Sufficient Condition,B,2,10,A biconditional expresses necessity and sufficiency.
+61,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,False Unless Both Components True,A,3,10,Conjunction is false unless both components are true.
+62,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Matching Truth Values Required,B,1,10,A biconditional is true when component truth values match.
+63,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Intersection of Truth Sets,A,1,10,Conjunction corresponds to intersection.
+64,Mathematics & Statistics Part 1,Mathematical Logic,SORT-008,conjunction_biconditional,Conjunction,Biconditional,Both Components Required,A,2,10,Conjunction requires both components to be true.
+65,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Negated Always-False Pattern,B,3,10,Negating a contradiction gives a tautology.
+66,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Eight False Outputs of Eight,A,3,10,"Every output is false, making the pattern a contradiction."
+67,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Negated Always-True Pattern,A,3,10,Negating a tautology gives a contradiction.
+68,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,(p → p) ∧ (q → q),B,3,10,Both self-implications are always true.
+69,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Always False Pattern,A,1,10,A contradiction is false for every assignment.
+70,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,No False Truth-Table Entries,B,2,10,A tautology has no false output.
+71,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,(p ↔ p) ∨ q,B,3,10,"Self-equivalence is always true, making the disjunction always true."
+72,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Four True Outputs of Four,B,3,10,"Every output is true, making the pattern a tautology."
+73,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,~(p ↔ p) ∨ ~(q ↔ q),A,3,10,Both negated self-equivalences are always false.
+74,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,Always True Pattern,B,1,10,A tautology is true for every assignment.
+75,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,~(p → p) ∧ q,A,3,10,The negated self-implication is always false.
+76,Mathematics & Statistics Part 1,Mathematical Logic,SORT-009,contradiction_tautology,Contradiction,Tautology,No True Truth-Table Entries,A,2,10,A contradiction has no true output.
+77,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,Move Parentheses Without Reordering,A,2,10,The associative law permits regrouping with the same connective.
+78,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,q ∨ (r ∧ s) ≡ (q ∨ r) ∧ (q ∨ s),B,3,10,Disjunction distributes over conjunction.
+79,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,(p ∧ r) ∧ s ≡ p ∧ (r ∧ s),A,3,10,The grouping changes while the operand order stays fixed.
+80,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,p ∧ (r ∨ s) ≡ (p ∧ r) ∨ (p ∧ s),B,3,10,Conjunction distributes over disjunction.
+81,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,Factor Common Operand Across Groups,B,2,10,The distributive law permits factoring across different connectives.
+82,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,(q ∨ r) ∨ s ≡ q ∨ (r ∨ s),A,3,10,The grouping changes while the operand order stays fixed.
+83,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,Regroup Three Unchanged Operands,A,1,10,The associative law changes grouping without changing operand order.
+84,Mathematics & Statistics Part 1,Mathematical Logic,SORT-010,associative_distributive,Associative Law,Distributive Law,Expand Across Different Connectives,B,1,10,The distributive law expands one connective across another.
+85,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Quantified Open Sentence,A,3,10,A quantifier converts an open sentence into a statement.
+86,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Fixed Truth Value,A,1,10,A definite truth value makes a declarative sentence a statement.
+87,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Imperative Sentence,B,2,10,A command cannot be assigned a truth value.
+88,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,11 < 4,A,3,10,This inequality is false but has a definite truth value.
+89,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,y^2 < 9,B,3,10,The truth depends on the unspecified value of y.
+90,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,False Numerical Equality,A,3,10,A false equality still has a definite truth value.
+91,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,8 × 2 = 16,A,3,10,This equality has a definite truth value.
+92,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Exclamatory Sentence,B,3,10,An exclamation is not assigned a truth value.
+93,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Mathematical Identity,A,2,10,An identity is a true statement.
+94,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,x − 7 = 2,B,3,10,The unspecified variable prevents a definite truth value.
+95,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Unanswered Mathematical Question,B,1,10,A question has no truth value.
+96,Mathematics & Statistics Part 1,Mathematical Logic,SORT-011,statement_not_a_statement,Statement,Not a Statement,Unspecified Variable Equation,B,3,10,Its truth depends on the variable value.
+97,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Original Consequent Becomes Antecedent Unchanged,A,3,10,The converse moves the unchanged consequent to the antecedent.
+98,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Negate Both Without Swapping,B,1,10,The inverse negates both components without reversing them.
+99,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Swap Antecedent and Consequent,A,1,10,The converse interchanges antecedent and consequent.
+100,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Reverse Direction Without Denial,A,2,10,The converse reverses implication without negating components.
+101,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Original Antecedent Negated in Place,B,3,10,The inverse negates the antecedent and consequent in place.
+102,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,From p → q: ~p → ~q,B,3,10,The inverse negates both components in their original order.
+103,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,Retain Direction With Both Denied,B,2,10,The inverse retains component order while negating both.
+104,Mathematics & Statistics Part 1,Mathematical Logic,SORT-012,converse_inverse,Converse,Inverse,From p → q: q → p,A,3,10,The converse swaps the two components.
+105,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,Identical Membership,A,1,10,Equal sets contain exactly the same members.
+106,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,Mutual Subset Inclusion,A,2,10,Mutual inclusion establishes equality.
+107,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,"{2, 5} and {5, 2}",A,3,10,Order does not affect set equality.
+108,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,No Common Members,B,1,10,Disjoint sets have no common members.
+109,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,"{3, 6} and {3, 3, 6}",A,3,10,Repeated elements do not affect set equality.
+110,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,"{−2, −1} and {1, 2}",B,3,10,These sets have no common elements.
+111,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,"{1, 4} and {2, 6}",B,3,10,These sets share no members.
+112,Mathematics & Statistics Part 1,Mathematical Logic,SORT-013,equal_sets_disjoint_sets,Equal Sets,Disjoint Sets,Empty Intersection of Nonempty Sets,B,2,10,An empty intersection makes the sets disjoint.
+113,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,Swap Two Operands,A,1,10,The commutative law permits operand interchange.
+114,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,Move Parentheses Without Reordering,B,2,10,The associative law permits regrouping with the same connective.
+115,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,Reverse Operand Order,A,2,10,The commutative law preserves truth under operand reversal.
+116,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,(q ∨ r) ≡ (r ∨ q),A,3,10,The operands are interchanged without changing the connective.
+117,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,(q ∨ r) ∨ s ≡ q ∨ (r ∨ s),B,3,10,The grouping changes while the operand order stays fixed.
+118,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,(p ∧ r) ∧ s ≡ p ∧ (r ∧ s),B,3,10,The grouping changes while the operand order stays fixed.
+119,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,Regroup Three Unchanged Operands,B,1,10,The associative law changes grouping without changing operand order.
+120,Mathematics & Statistics Part 1,Mathematical Logic,SORT-014,commutative_associative,Commutative Law,Associative Law,(p ∧ r) ≡ (r ∧ p),A,3,10,The operands are interchanged without changing the connective.
+121,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,Both Components Required,B,2,10,Conjunction requires both components to be true.
+122,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,Union of Truth Sets,A,1,10,Disjunction corresponds to union.
+123,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,True Unless Both Components False,A,3,10,Disjunction is true unless both components are false.
+124,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,False Unless Both Components True,B,3,10,Conjunction is false unless both components are true.
+125,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,Intersection of Truth Sets,B,1,10,Conjunction corresponds to intersection.
+126,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,False Exactly When Both False,A,3,10,Disjunction fails exactly when both components are false.
+127,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,At Least One Component Sufficient,A,2,10,Disjunction requires at least one true component.
+128,Mathematics & Statistics Part 1,Mathematical Logic,SORT-015,disjunction_conjunction,Disjunction,Conjunction,Three False Outputs of Four,B,3,10,Conjunction is false in three of four truth-table rows.
+129,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Complement of Truth Set,A,1,10,Negation corresponds to the complement of a truth set.
+130,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Intersection of Truth Sets,B,1,10,Conjunction corresponds to intersection.
+131,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,False Unless Both Components True,B,3,10,Conjunction is false unless both components are true.
+132,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Three False Outputs of Four,B,3,10,Conjunction is false in three of four truth-table rows.
+133,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Denial of an Assertion,A,3,10,Negation denies the original assertion.
+134,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Both Components Required,B,2,10,Conjunction requires both components to be true.
+135,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Single Component Truth Reversal,A,3,10,Negation operates on one statement and reverses its truth value.
+136,Mathematics & Statistics Part 1,Mathematical Logic,SORT-016,negation_conjunction,Negation,Conjunction,Reversal of Truth Value,A,2,10,Negation reverses the truth value.
+137,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Reverse Direction With Both Denied,B,2,10,The contrapositive reverses implication and negates its components.
+138,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Negated Consequent Implies Negated Antecedent,B,3,10,The contrapositive starts with the negated consequent.
+139,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Swap and Negate Both,B,1,10,The contrapositive reverses and negates both components.
+140,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Reverse Direction Without Denial,A,2,10,The converse reverses implication without negating components.
+141,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,From p → q: q → p,A,3,10,The converse swaps the two components.
+142,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Swap Antecedent and Consequent,A,1,10,The converse interchanges antecedent and consequent.
+143,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,From p → q: ~q → ~p,B,3,10,The contrapositive swaps and negates both components.
+144,Mathematics & Statistics Part 1,Mathematical Logic,SORT-017,converse_contrapositive,Converse,Contrapositive,Original Consequent Becomes Antecedent Unchanged,A,3,10,The converse moves the unchanged consequent to the antecedent.
+145,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Disjunction of Two Falsehoods,B,2,10,Neither component is true.
+146,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Conjunction With One False Component,B,3,10,A false component makes a conjunction false.
+147,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Negation of Falsehood,A,3,10,Negation reverses the truth value.
+148,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,12 / 3 = 5,B,1,10,The quotient is 4 rather than 5.
+149,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,√16 = 4,A,2,10,The principal square root of 16 is 4.
+150,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Disjunction With One True Component,A,2,10,At least one true component makes the disjunction true.
+151,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,−8 > −1,B,3,10,Negative eight is less than negative one.
+152,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,4! = 12,B,3,10,The factorial equals 24.
+153,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Negation of Truth,B,3,10,Negation reverses the truth value.
+154,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,−7 < −2,A,3,10,Negative seven is less than negative two.
+155,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Implication With False Antecedent,A,1,10,A false antecedent makes an implication true.
+156,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Square of −3 = 9,A,1,10,Squaring −3 gives 9.
+157,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Biconditional With Opposite Truth Values,B,1,10,A biconditional requires matching truth values.
+158,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,3! = 6,A,3,10,The factorial equals 6.
+159,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,5^2 = 20,B,2,10,The square of 5 is 25.
+160,Mathematics & Statistics Part 1,Mathematical Logic,SORT-018,true_false,True,False,Conjunction of Two Truths,A,3,10,Both components are true.
+161,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Complement of Truth Set,A,1,10,Negation corresponds to the complement of a truth set.
+162,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Reversal of Truth Value,A,2,10,Negation reverses the truth value.
+163,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Denial of an Assertion,A,3,10,Negation denies the original assertion.
+164,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Necessary and Sufficient Condition,B,2,10,A biconditional expresses necessity and sufficiency.
+165,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Mutual Implication,B,3,10,A biconditional requires implication in both directions.
+166,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Opposite Truth Values Force Failure,B,3,10,A biconditional is false when component truth values differ.
+167,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Single Component Truth Reversal,A,3,10,Negation operates on one statement and reverses its truth value.
+168,Mathematics & Statistics Part 1,Mathematical Logic,SORT-019,negation_biconditional,Negation,Biconditional,Matching Truth Values Required,B,1,10,A biconditional is true when component truth values match.
+169,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,Three False Outputs of Four,B,3,10,Conjunction is false in three of four truth-table rows.
+170,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,Antecedent Implies Consequent,A,1,10,A conditional expresses implication from antecedent to consequent.
+171,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,False Unless Both Components True,B,3,10,Conjunction is false unless both components are true.
+172,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,One-Way Implication,A,3,10,A conditional expresses implication in one direction.
+173,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,Intersection of Truth Sets,B,1,10,Conjunction corresponds to intersection.
+174,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,Both Components Required,B,2,10,Conjunction requires both components to be true.
+175,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,False Antecedent Guarantees Truth,A,2,10,A conditional is true whenever its antecedent is false.
+176,Mathematics & Statistics Part 1,Mathematical Logic,SORT-020,conditional_conjunction,Conditional,Conjunction,Fails Only on True-to-False,A,3,10,A conditional fails only for a true antecedent and false consequent.
+177,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Some Real Numbers,A,2,10,Existential quantification asserts existence within the real numbers.
+178,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Every Member Must Satisfy,B,3,10,Universal quantification requires every member to satisfy the condition.
+179,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Nonempty Solution Set,A,3,10,Existential quantification holds when a satisfying value exists.
+180,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,At Least One Integer,A,1,10,Existential quantification requires at least one integer.
+181,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,For All Values,B,3,10,Universal quantification applies to the entire domain.
+182,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,There Exists a Value,A,3,10,Existential quantification asserts the existence of a value.
+183,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,One Witness Suffices,A,3,10,Existential quantification requires only one satisfying value.
+184,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Every Integer,B,1,10,The universal quantifier covers every integer.
+185,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Each Real Number,B,2,10,The universal quantifier covers every real number.
+186,Mathematics & Statistics Part 1,Mathematical Logic,SORT-021,existential_universal,Existential Quantifier,Universal Quantifier,Without Exception,B,3,10,Universal quantification permits no exceptions.
+187,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,~(p ↔ p) ∨ q,A,3,10,"The expression reduces to q, which can be true or false."
+188,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,(p ↔ p) ∨ q,B,3,10,"Self-equivalence is always true, making the disjunction always true."
+189,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,Always True Pattern,B,1,10,A tautology is true for every assignment.
+190,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,Mixed Truth-Table Outputs,A,1,10,A contingency has both true and false outputs.
+191,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,Truth Varies With Assignment,A,2,10,A contingency changes truth value across assignments.
+192,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,One False Output of Four,A,3,10,"The remaining outputs are true, so the pattern is a contingency."
+193,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,No False Truth-Table Entries,B,2,10,A tautology has no false output.
+194,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,Negated Always-False Pattern,B,3,10,Negating a contradiction gives a tautology.
+195,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,(p → p) ∧ q,A,3,10,"The expression reduces to q, which can be true or false."
+196,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,Four True Outputs of Four,B,3,10,"Every output is true, making the pattern a tautology."
+197,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,One True Output of Eight,A,3,10,"The remaining outputs are false, so the pattern is a contingency."
+198,Mathematics & Statistics Part 1,Mathematical Logic,SORT-022,contingency_tautology,Contingency,Tautology,(p → p) ∧ (q → q),B,3,10,Both self-implications are always true.
+199,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,(p → p) ∧ q,B,3,10,"The expression reduces to q, which can be true or false."
+200,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,~(p → p) ∧ q,A,3,10,The negated self-implication is always false.
+201,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,~(p ↔ p) ∨ q,B,3,10,"The expression reduces to q, which can be true or false."
+202,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,Always False Pattern,A,1,10,A contradiction is false for every assignment.
+203,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,Eight False Outputs of Eight,A,3,10,"Every output is false, making the pattern a contradiction."
+204,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,One True Output of Eight,B,3,10,"The remaining outputs are false, so the pattern is a contingency."
+205,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,~(p ↔ p) ∨ ~(q ↔ q),A,3,10,Both negated self-equivalences are always false.
+206,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,Mixed Truth-Table Outputs,B,1,10,A contingency has both true and false outputs.
+207,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,Truth Varies With Assignment,B,2,10,A contingency changes truth value across assignments.
+208,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,One False Output of Four,B,3,10,"The remaining outputs are true, so the pattern is a contingency."
+209,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,No True Truth-Table Entries,A,2,10,A contradiction has no true output.
+210,Mathematics & Statistics Part 1,Mathematical Logic,SORT-023,contradiction_contingency,Contradiction,Contingency,Negated Always-True Pattern,A,3,10,Negating a tautology gives a contradiction.

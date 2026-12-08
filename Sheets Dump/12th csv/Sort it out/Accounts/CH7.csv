@@ -1,0 +1,164 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Drawer signs payment order,A,2,5,The drawer signs the order contained in a bill of exchange.
+2,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Three principal parties,A,2,5,"A bill of exchange involves drawer, drawee and payee."
+3,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Promiser signs undertaking,B,1,3,The maker signs the promise in a promissory note.
+4,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Debtor makes instrument,B,1,3,The maker of a promissory note promises to pay.
+5,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Promisee receives payment,B,2,5,The promisee is entitled to receive payment under a promissory note.
+6,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Creditor draws instrument,A,1,3,A bill of exchange is generally drawn by the creditor.
+7,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Debtor accepts instrument,A,1,3,A bill of exchange requires acceptance by the drawee.
+8,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Unconditional payment order,A,1,3,A bill of exchange directs another person to make payment.
+9,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Two principal parties,B,2,5,A promissory note has a maker and a payee.
+10,Book-Keeping and Accountancy,Bills of Exchange,SORT-001,Instrument Feature,Bill of Exchange,Promissory Note,Unconditional payment promise,B,1,3,A promissory note contains an unconditional undertaking to pay.
+11,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Different payee required,A,2,5,Changing the named payee constitutes qualified acceptance as to parties.
+12,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,No altered terms,B,1,3,General acceptance leaves the stated terms unchanged.
+13,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Extended tenure requested,A,2,5,Changing the tenure constitutes qualified acceptance as to time.
+14,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Full amount unchanged,B,2,5,General acceptance agrees to the full amount without qualification.
+15,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Unconditional agreement,B,1,3,General acceptance has no attached conditions.
+16,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Shortened payment amount,A,1,3,Qualified acceptance may be for only part of the amount.
+17,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Payment subject to conditions,A,1,3,An attached condition makes acceptance qualified.
+18,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Payment place restricted,A,1,3,Qualified acceptance may restrict the place of payment.
+19,Book-Keeping and Accountancy,Bills of Exchange,SORT-002,Acceptance Feature,Qualified Acceptance,General Acceptance,Original tenure accepted,B,2,5,General acceptance does not change the stated term.
+20,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Acceptance starts tenure,B,1,3,An after sight bill measures its term from acceptance.
+21,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Two months from drawing,A,2,5,An after date bill measures the specified term from drawing.
+22,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Drawing starts tenure,A,1,3,The term of an after date bill runs from its drawing date.
+23,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Acceptance date determines maturity,B,1,3,The due date of an after sight bill is based on acceptance.
+24,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Acceptance date immaterial to tenure,A,2,5,An after date bill uses its drawing date to calculate the term.
+25,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Issue date determines maturity,A,1,3,An after date bill is calculated from the date of drawing.
+26,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Two months from acceptance,B,2,5,An after sight bill counts two months from acceptance.
+27,Book-Keeping and Accountancy,Bills of Exchange,SORT-003,Maturity Basis,After Date Bill,After Sight Bill,Drawing date not tenure start,B,2,5,The after sight term begins when the bill is accepted.
+28,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Drawing-based due date,A,2,5,An after date bill calculates maturity from drawing.
+29,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,No grace period,B,1,3,A demand bill does not receive days of grace.
+30,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Payment upon request,B,2,5,A demand bill is payable when presented for payment.
+31,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Three extra days allowed,A,1,3,An after date bill is allowed three days of grace.
+32,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Immediately upon presentation,B,1,3,A demand bill is payable immediately on presentation.
+33,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,No stated tenure,B,1,3,A demand bill does not specify a term.
+34,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Specified month-long tenure,A,2,5,An after date bill may specify a term in months.
+35,Book-Keeping and Accountancy,Bills of Exchange,SORT-004,Payment Timing,After Date Bill,Demand Bill,Fixed period from drawing,A,1,3,An after date bill has a fixed term measured from drawing.
+36,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Fixed term after signing,B,2,5,An after sight bill matures after the stated term from acceptance.
+37,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Acceptance-based waiting period,B,1,3,An after sight bill runs for a term after acceptance.
+38,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Grace days excluded,A,2,5,Days of grace do not apply to a demand bill.
+39,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,No waiting period,A,1,3,A demand bill has no specified credit term.
+40,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Three-day grace allowance,B,1,3,After sight bills receive three days of grace.
+41,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Payable on presentation,A,1,3,A demand bill is payable immediately when presented.
+42,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Immediate payment required,A,1,3,Demand bills require payment when presented.
+43,Book-Keeping and Accountancy,Bills of Exchange,SORT-005,Payment Timing,Demand Bill,After Sight Bill,Tenure begins on acceptance,B,1,3,An after sight bill counts its term from acceptance.
+44,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,No underlying trade,A,2,5,Accommodation bills do not arise from genuine trade transactions.
+45,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Mutual financial assistance,A,1,3,An accommodation bill provides financial accommodation.
+46,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Creditor draws on debtor,B,2,5,A trade bill arises from a creditor drawing on a debtor for trade.
+47,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Actual trading debt,B,1,3,A trade bill represents a genuine trade debt.
+48,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Genuine goods transaction,B,1,3,A trade bill arises from a genuine trade transaction.
+49,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Valuable consideration exchanged,B,1,3,A trade bill is drawn for valuable consideration.
+50,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,No valuable consideration,A,1,3,Accommodation bills are drawn without valuable consideration.
+51,Book-Keeping and Accountancy,Bills of Exchange,SORT-006,Bill Purpose,Accommodation Bill,Trade Bill,Helping a friend financially,A,2,5,An accommodation bill is intended to oblige another party.
+52,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Drawn and paid abroad,B,2,5,A foreign bill is drawn in one country and payable in another.
+53,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Different payment country,B,1,3,A foreign bill has a payment country different from its drawing country.
+54,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,International bill settlement,B,2,5,A foreign bill involves payment in another country.
+55,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Both parties same country,A,1,3,An inland bill involves parties in the same country.
+56,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,No cross-border payment,A,2,5,An inland bill remains payable in its own country.
+57,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Payable in same country,A,1,3,An inland bill is payable within the same country.
+58,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Domestic drawing and payment,A,2,5,An inland bill is drawn and payable domestically.
+59,Book-Keeping and Accountancy,Bills of Exchange,SORT-007,Geographical Feature,Inland Bill,Foreign Bill,Cross-border payment,B,1,3,A foreign bill is payable in another country.
+60,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Term ends today,B,2,5,The date at the end of the term is the nominal due date.
+61,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Before grace addition,B,1,3,Nominal due date is calculated before adding days of grace.
+62,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Tenure only,B,1,3,Nominal due date excludes the three grace days.
+63,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Drawing plus stated period,B,2,5,Nominal due date adds the specified term without grace days.
+64,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Nominal date plus three,A,1,3,Legal due date is three days after nominal due date.
+65,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Payment maturity after grace,A,2,5,Legal due date follows the statutory grace allowance.
+66,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Grace days included,A,1,3,Legal due date includes three days of grace.
+67,Book-Keeping and Accountancy,Bills of Exchange,SORT-008,Maturity Calculation,Legal Due Date,Nominal Due Date,Term plus grace allowance,A,2,5,Legal due date includes both tenure and grace days.
+68,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Payment default,B,1,3,Dishonour occurs when the acceptor fails to pay.
+69,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Notary records refusal,B,2,5,The notary records a dishonoured bill after refusal.
+70,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Timely settlement,A,1,3,Honour is settlement when payment falls due.
+71,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Unpaid at maturity,B,1,3,Non-payment on the due date is dishonour.
+72,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Acceptance fully discharged,A,2,5,Payment of the bill discharges the acceptance.
+73,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Payment on due date,A,1,3,Honour occurs when the acceptor pays on the due date.
+74,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Holder receives amount,A,1,3,Honour means the holder receives the amount due.
+75,Book-Keeping and Accountancy,Bills of Exchange,SORT-009,Bill Outcome,Honour,Dishonour,Refusal to accept,B,1,3,Non-acceptance is a form of dishonour.
+76,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Reasons recorded,B,1,3,Noting records reasons for dishonour.
+77,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Formal certificate issued,A,1,3,Protesting produces a formal certificate of dishonour.
+78,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Authenticated certificate,A,1,3,A protest is the notary’s certificate authenticating dishonour.
+79,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Formal demand recorded,B,2,5,Noting follows the notary’s formal demand and refusal.
+80,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Dishonour date recorded,B,1,3,Noting records the date of dishonour.
+81,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Document attesting dishonour,A,2,5,A protest formally attests that the bill was dishonoured.
+82,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Recording refusal,B,1,3,Noting records the refusal to accept or pay.
+83,Book-Keeping and Accountancy,Bills of Exchange,SORT-010,Dishonour Procedure,Protesting,Noting,Certification after recording,A,2,5,Protesting follows noting of the dishonour.
+84,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Creditor expects collection,A,1,3,The creditor holds a right to receive the bill amount.
+85,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Holder entitled to receive,A,2,5,The holder has a claim to receive the bill amount.
+86,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Debit on acceptance received,A,2,5,The drawer debits Bills Receivable when acceptance is received.
+87,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Credit on acceptance given,B,2,5,The drawee credits Bills Payable when giving acceptance.
+88,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Drawer’s asset,A,1,3,The drawer treats the accepted bill as an asset.
+89,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Acceptor must pay,B,1,3,The acceptor is liable to pay at maturity.
+90,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Debtor owes settlement,B,1,3,The debtor must pay the accepted bill.
+91,Book-Keeping and Accountancy,Bills of Exchange,SORT-011,Accounting Perspective,Bills Receivable,Bills Payable,Drawee’s liability,B,1,3,The drawee owes the amount of the accepted bill.
+92,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Service collection fees,A,2,5,The bank charges collection fees for this service.
+93,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Bank acts for holder,A,1,3,The bank collects payment on the holder’s behalf.
+94,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Bank presents at maturity,A,1,3,For collection the bank presents the bill on the due date.
+95,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Present value realised,B,2,5,Discounting converts a future bill into its present value.
+96,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Cash before maturity,B,1,3,Discounting gives the holder cash before maturity.
+97,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Bank deducts discount,B,1,3,The bank deducts discount when purchasing the bill.
+98,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Temporary collection account,A,2,5,The drawer uses a temporary account for bills sent for collection.
+99,Book-Keeping and Accountancy,Bills of Exchange,SORT-012,Bank Transaction,Collection,Discounting,Discount expense debited,B,2,5,The drawer debits discount expense on discounting.
+100,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Signs bill reverse,A,1,3,The endorser signs the back of the bill.
+101,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Collects endorsed amount,B,2,5,The endorsee may collect the bill on maturity.
+102,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Receives endorsed instrument,B,1,3,The endorsee obtains the endorsed bill.
+103,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,New bill holder,B,1,3,The endorsee becomes the holder after transfer.
+104,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Receives transferred title,B,1,3,The endorsee receives the bill by endorsement.
+105,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Original transferring holder,A,2,5,The holder transferring the instrument is the endorser.
+106,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Transfers bill title,A,1,3,The endorser transfers title to the bill.
+107,Book-Keeping and Accountancy,Bills of Exchange,SORT-013,Transfer Role,Endorser,Endorsee,Settles own creditor,A,2,5,The endorser may transfer a bill to settle a debt.
+108,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Payment before maturity,A,1,3,Retirement is payment before the due date.
+109,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Extended credit period,B,1,3,Renewal gives the drawee more time to pay.
+110,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Fresh acceptance drawn,B,1,3,Renewal involves drawing and accepting a new bill.
+111,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Unexpired term discounted,A,2,5,Retirement rebate relates to the unexpired period.
+112,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Early acceptance settlement,A,2,5,Retirement settles an accepted bill before maturity.
+113,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Old bill cancelled,B,1,3,Renewal begins by cancelling the original bill.
+114,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Interest for extension,B,2,5,Interest may be charged for the extended credit period.
+115,Book-Keeping and Accountancy,Bills of Exchange,SORT-014,Bill Settlement,Retirement,Renewal,Rebate allowed,A,1,3,The holder allows a rebate on early payment.
+116,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Creates payment order,A,1,3,The drawer makes and signs the bill.
+117,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Sells goods on credit,A,1,3,The drawer is the creditor in the credit sale.
+118,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Buys goods on credit,B,1,3,The drawee is the debtor in the credit purchase.
+119,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Owes bill amount,B,1,3,The drawee must pay the accepted bill.
+120,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Records payable liability,B,2,5,The drawee records the accepted bill as payable.
+121,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Holds receivable asset,A,2,5,The drawer records the accepted bill as receivable.
+122,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Receives accepted draft,A,2,5,The drawer receives the bill after acceptance.
+123,Book-Keeping and Accountancy,Bills of Exchange,SORT-015,Party Responsibility,Drawer,Drawee,Accepts payment order,B,1,3,The drawee accepts the bill drawn upon them.
+124,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Receives original acceptance,B,2,5,The drawer initially receives the accepted bill.
+125,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Can present endorsed bill,A,2,5,The endorsee may present the transferred bill for payment.
+126,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Originally draws bill,B,1,3,The drawer originates the bill of exchange.
+127,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Signs initial order,B,1,3,The drawer signs the original payment order.
+128,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Receives transfer from holder,A,1,3,The endorsee is the recipient of a transferred bill.
+129,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Subsequent entitled holder,A,2,5,The endorsee becomes entitled to receive the bill amount.
+130,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Acquires by endorsement,A,1,3,The endorsee obtains the bill through endorsement.
+131,Book-Keeping and Accountancy,Bills of Exchange,SORT-016,Bill Participant,Endorsee,Drawer,Credit seller role,B,2,5,The drawer is the creditor who initially draws on the debtor.
+132,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Orders debtor payment,A,2,5,The drawer directs the drawee to pay.
+133,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Named payment recipient,B,1,3,The payee is the person to whom payment is made.
+134,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Signs payment direction,A,1,3,The drawer signs the order to pay.
+135,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Person named for payment,B,1,3,The bill names the payee as recipient.
+136,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Receives specified sum,B,1,3,The payee is entitled to the sum specified in the bill.
+137,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Issues bill draft,A,2,5,The drawer prepares the draft before acceptance.
+138,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Beneficiary of payment order,B,2,5,The payee benefits from the order to pay.
+139,Book-Keeping and Accountancy,Bills of Exchange,SORT-017,Bill Participant,Drawer,Payee,Makes original instrument,A,1,3,The drawer creates the bill.
+140,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Receives directed payment,A,1,3,The payee is the designated recipient of payment.
+141,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Debtor on instrument,B,1,3,The drawee is the debtor on whom the bill is drawn.
+142,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Person entitled to sum,A,2,5,The payee is entitled to the specified payment.
+143,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Payment destination party,A,2,5,The payee is the person to whom the amount is paid.
+144,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Named beneficiary,A,1,3,The payee is named as the beneficiary of the bill.
+145,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Signs acceptance,B,2,5,The drawee signs the acceptance on the bill.
+146,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Person asked to accept,B,1,3,The drawee is asked to accept the bill.
+147,Book-Keeping and Accountancy,Bills of Exchange,SORT-018,Bill Participant,Payee,Drawee,Payment obligation bearer,B,1,3,The drawee is liable for the payment.
+148,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Reward for early payment,B,1,3,Rebate is allowed for retiring a bill early.
+149,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Renewal income to drawer,A,2,5,Interest charged on renewal is income to the drawer.
+150,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Retirement expense to drawer,B,2,5,Rebate on retirement is an expense to the drawer.
+151,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Income to acceptor,B,2,5,Rebate received on retirement is income to the acceptor.
+152,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Extension consideration,A,1,3,The drawee pays interest for the additional credit period.
+153,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Expense to acceptor,A,2,5,Interest on renewal is an expense to the acceptor.
+154,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Charge for extra time,A,1,3,Interest compensates the drawer for extended credit on renewal.
+155,Book-Keeping and Accountancy,Bills of Exchange,SORT-019,Financial Adjustment,Interest,Rebate,Unexpired period allowance,B,1,3,Rebate is allowed for the remaining period of the bill.
+156,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Acceptor credits shortfall,A,2,5,The drawee credits the remaining amount to deficiency.
+157,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Unpaid debtor balance,A,1,3,The insolvent drawee records the unpaid balance as deficiency.
+158,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Debtor settlement shortfall,A,2,5,The shortfall after settlement is deficiency in the drawee’s books.
+159,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Liability remaining unpaid,A,1,3,The insolvent debtor’s unpaid amount is deficiency.
+160,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Receivable amount written off,B,2,5,The unrecoverable amount is written off as bad debts.
+161,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Drawer writes off loss,B,1,3,The drawer debits bad debts for the amount not recovered.
+162,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Loss after final dividend,B,2,5,The unpaid balance after final dividend is bad debts for the drawer.
+163,Book-Keeping and Accountancy,Bills of Exchange,SORT-020,Insolvency Treatment,Deficiency,Bad Debts,Unrecoverable creditor balance,B,1,3,The drawer writes off the unrecoverable balance as bad debts.

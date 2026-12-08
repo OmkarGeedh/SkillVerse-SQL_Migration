@@ -1,0 +1,217 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Legal Advice,B,1,10,Professional legal advice creates service utility.
+2,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Wood Carved into Bowls,A,2,10,Carving changes the structure of wood and creates form utility.
+3,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Architectural Consultation,B,2,10,Professional architectural advice creates service utility.
+4,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Clay Shaped into Pots,A,1,10,Reshaping clay into pots creates form utility.
+5,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Metal Shaped into Utensils,A,3,10,Shaping metal into utensils creates form utility.
+6,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Stone Carved into Statues,A,2,10,Carving stone changes its shape and creates form utility.
+7,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Private Tutoring,B,3,10,Professional tutoring creates service utility.
+8,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Cotton Woven into Cloth,A,3,10,Weaving changes the structure of cotton and creates form utility.
+9,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Medical Consultation,B,2,10,Personal medical consultation creates service utility.
+10,Economics,Utility Analysis,SORT-001,form_service,Form Utility,Service Utility,Professional Nursing,B,3,10,Personal nursing care creates service utility.
+11,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Professional Nursing,A,3,10,Personal nursing care creates service utility.
+12,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Architectural Consultation,A,2,10,Professional architectural advice creates service utility.
+13,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Understanding Remote Controls,B,2,10,Understanding how controls work creates knowledge utility.
+14,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Medical Consultation,A,2,10,Personal medical consultation creates service utility.
+15,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Discovering Camera Settings,B,1,10,Learning camera functions creates knowledge utility.
+16,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Understanding Appliance Controls,B,2,10,Understanding appliance controls creates knowledge utility.
+17,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Legal Advice,A,1,10,Professional legal advice creates service utility.
+18,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Learning Software Functions,B,3,10,Learning software functions creates knowledge utility.
+19,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Discovering Printer Features,B,3,10,Discovering printer features creates knowledge utility.
+20,Economics,Utility Analysis,SORT-002,service_knowledge,Service Utility,Knowledge Utility,Private Tutoring,A,3,10,Professional tutoring creates service utility.
+21,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Selling a Camera,B,3,10,Selling a camera transfers ownership and creates possession utility.
+22,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Legal Advice,A,1,10,Professional legal advice creates service utility.
+23,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Buying Shoes,B,1,10,Buying shoes transfers ownership and creates possession utility.
+24,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Private Tutoring,A,3,10,Professional tutoring creates service utility.
+25,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Gifting a Watch,B,3,10,Gifting a watch transfers ownership and creates possession utility.
+26,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Architectural Consultation,A,2,10,Professional architectural advice creates service utility.
+27,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Professional Nursing,A,3,10,Personal nursing care creates service utility.
+28,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Donating a Coat,B,2,10,Donating a coat transfers ownership and creates possession utility.
+29,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Medical Consultation,A,2,10,Personal medical consultation creates service utility.
+30,Economics,Utility Analysis,SORT-003,service_possession,Service Utility,Possession Utility,Purchasing a Bicycle,B,2,10,Purchasing a bicycle transfers ownership and creates possession utility.
+31,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹6, Price ₹8",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+32,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹12, Price ₹12",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+33,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹2, Price ₹7",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+34,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹4, Price ₹9",A,1,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+35,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹19, Price ₹19",B,2,10,"The added monetary benefit is equal to the price, defining marginal unit."
+36,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹8, Price ₹8",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+37,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹3, Price ₹3",B,1,10,"The added monetary benefit is equal to the price, defining marginal unit."
+38,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹18, Price ₹19",A,2,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+39,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹11, Price ₹15",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+40,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹7, Price ₹12",A,2,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+41,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹7, Price ₹7",B,2,10,"The added monetary benefit is equal to the price, defining marginal unit."
+42,Economics,Utility Analysis,SORT-004,extra_marginal_marginal,Extra-marginal Units,Marginal Unit,"Added Benefit ₹16, Price ₹16",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+43,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Stored Seeds During Sowing,B,2,10,Keeping seeds until sowing season creates time utility.
+44,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Grain Moved to Markets,A,3,10,Moving grain to markets where it is needed creates place utility.
+45,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Fish Delivered Inland,A,2,10,Moving fish inland to consumers who want it creates place utility.
+46,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Fans During Summer,B,3,10,Fans gain time utility when summer arrives.
+47,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Stored Grain During Shortages,B,1,10,Using stored grain during shortages creates time utility.
+48,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Medicines Sent to Villages,A,3,10,Moving medicines to villages where they are needed creates place utility.
+49,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Raincoats During Monsoon,B,3,10,Raincoats gain time utility when the rainy season arrives.
+50,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Reserved Fuel During Scarcity,B,2,10,Keeping fuel until scarcity creates time utility.
+51,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Sand Delivered to Builders,A,2,10,Moving sand to where builders need it creates place utility.
+52,Economics,Utility Analysis,SORT-005,place_time,Place Utility,Time Utility,Fruit Shipped to Cities,A,1,10,Moving fruit to markets where it is wanted creates place utility.
+53,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Buying Shoes,B,1,10,Buying shoes transfers ownership and creates possession utility.
+54,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Selling a Camera,B,3,10,Selling a camera transfers ownership and creates possession utility.
+55,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Purchasing a Bicycle,B,2,10,Purchasing a bicycle transfers ownership and creates possession utility.
+56,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Metal Shaped into Utensils,A,3,10,Shaping metal into utensils creates form utility.
+57,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Stone Carved into Statues,A,2,10,Carving stone changes its shape and creates form utility.
+58,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Donating a Coat,B,2,10,Donating a coat transfers ownership and creates possession utility.
+59,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Cotton Woven into Cloth,A,3,10,Weaving changes the structure of cotton and creates form utility.
+60,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Wood Carved into Bowls,A,2,10,Carving changes the structure of wood and creates form utility.
+61,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Gifting a Watch,B,3,10,Gifting a watch transfers ownership and creates possession utility.
+62,Economics,Utility Analysis,SORT-006,form_possession,Form Utility,Possession Utility,Clay Shaped into Pots,A,1,10,Reshaping clay into pots creates form utility.
+63,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Uninterrupted Consumption,B,2,10,Continuity requires consumption without time gaps.
+64,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Collecting Rare Coins,A,1,10,Collecting rare coins can increase marginal utility as the collection grows.
+65,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Satisfaction Maximising Behaviour,B,2,10,Rationality requires maximisation of satisfaction.
+66,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Identical Consumption Units,B,1,10,Homogeneity requires identical units.
+67,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Collecting Rare Paintings,A,2,10,Collecting rare paintings may increase marginal utility with each acquisition.
+68,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Miserly Hoarding,A,2,10,Miserly hoarding is an apparent exception because satisfaction may increase with accumulated money.
+69,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Reasonably Sized Units,B,3,10,Reasonability requires appropriately sized units.
+70,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Growing Lust for Power,A,3,10,The desire for power may increase as power accumulates.
+71,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Stable Consumer Preferences,B,3,10,Constancy requires unchanged preferences.
+72,Economics,Utility Analysis,SORT-007,exceptions_assumptions,Exceptions,Assumptions,Compulsive Intoxication,A,3,10,Addiction can create an illusion of increasing marginal utility.
+73,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Fish Delivered Inland,A,2,10,Moving fish inland to consumers who want it creates place utility.
+74,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Sand Delivered to Builders,A,2,10,Moving sand to where builders need it creates place utility.
+75,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Gifting a Watch,B,3,10,Gifting a watch transfers ownership and creates possession utility.
+76,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Buying Shoes,B,1,10,Buying shoes transfers ownership and creates possession utility.
+77,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Selling a Camera,B,3,10,Selling a camera transfers ownership and creates possession utility.
+78,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Grain Moved to Markets,A,3,10,Moving grain to markets where it is needed creates place utility.
+79,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Purchasing a Bicycle,B,2,10,Purchasing a bicycle transfers ownership and creates possession utility.
+80,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Donating a Coat,B,2,10,Donating a coat transfers ownership and creates possession utility.
+81,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Medicines Sent to Villages,A,3,10,Moving medicines to villages where they are needed creates place utility.
+82,Economics,Utility Analysis,SORT-008,place_possession,Place Utility,Possession Utility,Fruit Shipped to Cities,A,1,10,Moving fruit to markets where it is wanted creates place utility.
+83,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Stored Grain During Shortages,B,1,10,Using stored grain during shortages creates time utility.
+84,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Raincoats During Monsoon,B,3,10,Raincoats gain time utility when the rainy season arrives.
+85,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Stone Carved into Statues,A,2,10,Carving stone changes its shape and creates form utility.
+86,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Stored Seeds During Sowing,B,2,10,Keeping seeds until sowing season creates time utility.
+87,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Fans During Summer,B,3,10,Fans gain time utility when summer arrives.
+88,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Metal Shaped into Utensils,A,3,10,Shaping metal into utensils creates form utility.
+89,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Reserved Fuel During Scarcity,B,2,10,Keeping fuel until scarcity creates time utility.
+90,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Cotton Woven into Cloth,A,3,10,Weaving changes the structure of cotton and creates form utility.
+91,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Clay Shaped into Pots,A,1,10,Reshaping clay into pots creates form utility.
+92,Economics,Utility Analysis,SORT-009,form_time,Form Utility,Time Utility,Wood Carved into Bowls,A,2,10,Carving changes the structure of wood and creates form utility.
+93,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Professional Nursing,A,3,10,Personal nursing care creates service utility.
+94,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Raincoats During Monsoon,B,3,10,Raincoats gain time utility when the rainy season arrives.
+95,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Stored Seeds During Sowing,B,2,10,Keeping seeds until sowing season creates time utility.
+96,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Legal Advice,A,1,10,Professional legal advice creates service utility.
+97,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Private Tutoring,A,3,10,Professional tutoring creates service utility.
+98,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Stored Grain During Shortages,B,1,10,Using stored grain during shortages creates time utility.
+99,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Reserved Fuel During Scarcity,B,2,10,Keeping fuel until scarcity creates time utility.
+100,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Architectural Consultation,A,2,10,Professional architectural advice creates service utility.
+101,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Fans During Summer,B,3,10,Fans gain time utility when summer arrives.
+102,Economics,Utility Analysis,SORT-010,service_time,Service Utility,Time Utility,Medical Consultation,A,2,10,Personal medical consultation creates service utility.
+103,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹15, Price ₹11",B,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+104,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹9, Price ₹4",B,1,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+105,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹18, Price ₹19",A,2,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+106,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹4, Price ₹9",A,1,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+107,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹7, Price ₹12",A,2,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+108,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹19, Price ₹18",B,2,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+109,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹6, Price ₹8",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+110,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹11, Price ₹15",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+111,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹8, Price ₹6",B,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+112,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹12, Price ₹7",B,2,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+113,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹7, Price ₹2",B,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+114,Economics,Utility Analysis,SORT-011,extra_marginal_intra_marginal,Extra-marginal Units,Intra-marginal Units,"Added Benefit ₹2, Price ₹7",A,3,10,"The added monetary benefit is less than the price, defining extra-marginal units."
+115,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Unrealistic Uniform Conditions,A,2,10,Critics argue that maintaining all required conditions is unrealistic.
+116,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Indivisible Bulky Goods,A,2,10,Indivisible goods limit the applicability of the law.
+117,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Reasonably Sized Units,B,3,10,Reasonability requires units of suitable size.
+118,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Simultaneous Multiple Wants,A,3,10,Multiple simultaneous wants challenge the single want assumption.
+119,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Changing Purchasing Power,A,3,10,Price changes undermine the assumption of constant marginal utility of money.
+120,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Satisfaction Maximising Behaviour,B,2,10,Rationality assumes consumers seek maximum satisfaction.
+121,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Identical Consumption Units,B,1,10,Homogeneity is an assumption of diminishing marginal utility.
+122,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Immeasurable Psychological Benefit,A,1,10,Critics argue that psychological utility cannot be measured numerically.
+123,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Uninterrupted Consumption,B,2,10,Continuity is an assumption of diminishing marginal utility.
+124,Economics,Utility Analysis,SORT-012,criticisms_assumptions,Criticisms,Assumptions,Stable Consumer Preferences,B,3,10,Constancy assumes consumer preferences remain unchanged.
+125,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Stone Carved into Statues,B,2,10,Carving stone changes its shape and creates form utility.
+126,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Understanding Remote Controls,A,2,10,Understanding how controls work creates knowledge utility.
+127,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Wood Carved into Bowls,B,2,10,Carving changes the structure of wood and creates form utility.
+128,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Learning Software Functions,A,3,10,Learning software functions creates knowledge utility.
+129,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Discovering Printer Features,A,3,10,Discovering printer features creates knowledge utility.
+130,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Understanding Appliance Controls,A,2,10,Understanding appliance controls creates knowledge utility.
+131,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Clay Shaped into Pots,B,1,10,Reshaping clay into pots creates form utility.
+132,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Discovering Camera Settings,A,1,10,Learning camera functions creates knowledge utility.
+133,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Cotton Woven into Cloth,B,3,10,Weaving changes the structure of cotton and creates form utility.
+134,Economics,Utility Analysis,SORT-013,knowledge_form,Knowledge Utility,Form Utility,Metal Shaped into Utensils,B,3,10,Shaping metal into utensils creates form utility.
+135,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Fish Delivered Inland,B,2,10,Moving fish inland to consumers who want it creates place utility.
+136,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Medicines Sent to Villages,B,3,10,Moving medicines to villages where they are needed creates place utility.
+137,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Metal Shaped into Utensils,A,3,10,Shaping metal into utensils creates form utility.
+138,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Stone Carved into Statues,A,2,10,Carving stone changes its shape and creates form utility.
+139,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Sand Delivered to Builders,B,2,10,Moving sand to where builders need it creates place utility.
+140,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Wood Carved into Bowls,A,2,10,Carving changes the structure of wood and creates form utility.
+141,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Cotton Woven into Cloth,A,3,10,Weaving changes the structure of cotton and creates form utility.
+142,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Fruit Shipped to Cities,B,1,10,Moving fruit to markets where it is wanted creates place utility.
+143,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Clay Shaped into Pots,A,1,10,Reshaping clay into pots creates form utility.
+144,Economics,Utility Analysis,SORT-014,form_place,Form Utility,Place Utility,Grain Moved to Markets,B,3,10,Moving grain to markets where it is needed creates place utility.
+145,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Buying Shoes,A,1,10,Buying shoes transfers ownership and creates possession utility.
+146,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Raincoats During Monsoon,B,3,10,Raincoats gain time utility when the rainy season arrives.
+147,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Reserved Fuel During Scarcity,B,2,10,Keeping fuel until scarcity creates time utility.
+148,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Purchasing a Bicycle,A,2,10,Purchasing a bicycle transfers ownership and creates possession utility.
+149,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Donating a Coat,A,2,10,Donating a coat transfers ownership and creates possession utility.
+150,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Selling a Camera,A,3,10,Selling a camera transfers ownership and creates possession utility.
+151,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Stored Grain During Shortages,B,1,10,Using stored grain during shortages creates time utility.
+152,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Stored Seeds During Sowing,B,2,10,Keeping seeds until sowing season creates time utility.
+153,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Gifting a Watch,A,3,10,Gifting a watch transfers ownership and creates possession utility.
+154,Economics,Utility Analysis,SORT-015,possession_time,Possession Utility,Time Utility,Fans During Summer,B,3,10,Fans gain time utility when summer arrives.
+155,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Purchasing a Bicycle,A,2,10,Purchasing a bicycle transfers ownership and creates possession utility.
+156,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Discovering Printer Features,B,3,10,Discovering printer features creates knowledge utility.
+157,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Buying Shoes,A,1,10,Buying shoes transfers ownership and creates possession utility.
+158,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Understanding Appliance Controls,B,2,10,Understanding appliance controls creates knowledge utility.
+159,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Gifting a Watch,A,3,10,Gifting a watch transfers ownership and creates possession utility.
+160,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Donating a Coat,A,2,10,Donating a coat transfers ownership and creates possession utility.
+161,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Selling a Camera,A,3,10,Selling a camera transfers ownership and creates possession utility.
+162,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Learning Software Functions,B,3,10,Learning software functions creates knowledge utility.
+163,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Understanding Remote Controls,B,2,10,Understanding how controls work creates knowledge utility.
+164,Economics,Utility Analysis,SORT-016,possession_knowledge,Possession Utility,Knowledge Utility,Discovering Camera Settings,B,1,10,Learning camera functions creates knowledge utility.
+165,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Fruit Shipped to Cities,A,1,10,Moving fruit to markets where it is wanted creates place utility.
+166,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Understanding Appliance Controls,B,2,10,Understanding appliance controls creates knowledge utility.
+167,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Discovering Camera Settings,B,1,10,Learning camera functions creates knowledge utility.
+168,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Fish Delivered Inland,A,2,10,Moving fish inland to consumers who want it creates place utility.
+169,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Sand Delivered to Builders,A,2,10,Moving sand to where builders need it creates place utility.
+170,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Discovering Printer Features,B,3,10,Discovering printer features creates knowledge utility.
+171,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Understanding Remote Controls,B,2,10,Understanding how controls work creates knowledge utility.
+172,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Learning Software Functions,B,3,10,Learning software functions creates knowledge utility.
+173,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Grain Moved to Markets,A,3,10,Moving grain to markets where it is needed creates place utility.
+174,Economics,Utility Analysis,SORT-017,place_knowledge,Place Utility,Knowledge Utility,Medicines Sent to Villages,A,3,10,Moving medicines to villages where they are needed creates place utility.
+175,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹16, Price ₹16",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+176,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹19, Price ₹18",A,2,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+177,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹15, Price ₹11",A,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+178,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹9, Price ₹4",A,1,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+179,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹7, Price ₹7",B,2,10,"The added monetary benefit is equal to the price, defining marginal unit."
+180,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹12, Price ₹12",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+181,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹8, Price ₹8",B,3,10,"The added monetary benefit is equal to the price, defining marginal unit."
+182,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹7, Price ₹2",A,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+183,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹3, Price ₹3",B,1,10,"The added monetary benefit is equal to the price, defining marginal unit."
+184,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹19, Price ₹19",B,2,10,"The added monetary benefit is equal to the price, defining marginal unit."
+185,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹12, Price ₹7",A,2,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+186,Economics,Utility Analysis,SORT-018,intra_marginal_marginal,Intra-marginal Units,Marginal Unit,"Added Benefit ₹8, Price ₹6",A,3,10,"The added monetary benefit is greater than the price, defining intra-marginal units."
+187,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Combined Satisfaction from Consumption,A,1,10,Total utility combines satisfaction from all consumed units.
+188,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Sum of Individual Benefits,A,2,10,Total utility is the sum of individual unit benefits.
+189,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Increment from Extra Consumption,B,3,10,Marginal utility measures the increment from an additional unit.
+190,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Difference Between Successive Totals,B,2,10,Marginal utility equals the difference between successive total utilities.
+191,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Accumulated Consumption Benefit,A,3,10,Total utility measures accumulated benefit from consumption.
+192,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Benefit from Latest Unit,B,1,10,Marginal utility measures the benefit of the latest unit.
+193,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Downward Curve Throughout,B,2,10,The marginal utility curve slopes downward under diminishing marginal utility.
+194,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Value in Use,A,2,10,Total utility determines value in use.
+195,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Peak at Satiety,A,3,10,Total utility reaches its maximum at satiety.
+196,Economics,Utility Analysis,SORT-019,total_marginal,Total Utility,Marginal Utility,Zero at Satiety,B,3,10,Marginal utility becomes zero at satiety.
+197,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Stored Seeds During Sowing,B,2,10,Keeping seeds until sowing season creates time utility.
+198,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Understanding Remote Controls,A,2,10,Understanding how controls work creates knowledge utility.
+199,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Reserved Fuel During Scarcity,B,2,10,Keeping fuel until scarcity creates time utility.
+200,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Learning Software Functions,A,3,10,Learning software functions creates knowledge utility.
+201,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Discovering Camera Settings,A,1,10,Learning camera functions creates knowledge utility.
+202,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Fans During Summer,B,3,10,Fans gain time utility when summer arrives.
+203,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Understanding Appliance Controls,A,2,10,Understanding appliance controls creates knowledge utility.
+204,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Stored Grain During Shortages,B,1,10,Using stored grain during shortages creates time utility.
+205,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Raincoats During Monsoon,B,3,10,Raincoats gain time utility when the rainy season arrives.
+206,Economics,Utility Analysis,SORT-020,knowledge_time,Knowledge Utility,Time Utility,Discovering Printer Features,A,3,10,Discovering printer features creates knowledge utility.
+207,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Private Tutoring,A,3,10,Professional tutoring creates service utility.
+208,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Medicines Sent to Villages,B,3,10,Moving medicines to villages where they are needed creates place utility.
+209,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Sand Delivered to Builders,B,2,10,Moving sand to where builders need it creates place utility.
+210,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Fruit Shipped to Cities,B,1,10,Moving fruit to markets where it is wanted creates place utility.
+211,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Medical Consultation,A,2,10,Personal medical consultation creates service utility.
+212,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Fish Delivered Inland,B,2,10,Moving fish inland to consumers who want it creates place utility.
+213,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Professional Nursing,A,3,10,Personal nursing care creates service utility.
+214,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Architectural Consultation,A,2,10,Professional architectural advice creates service utility.
+215,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Grain Moved to Markets,B,3,10,Moving grain to markets where it is needed creates place utility.
+216,Economics,Utility Analysis,SORT-021,service_place,Service Utility,Place Utility,Legal Advice,A,1,10,Professional legal advice creates service utility.

@@ -1,0 +1,241 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,(x + 2)/(x^2 + 3),B,3,10,The ratio has two nonconstant functions.
+2,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Logarithm Over Polynomial,B,3,10,The quotient rule uses both derivatives and the squared denominator.
+3,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Addition of Separate Function Terms,A,2,10,The sum rule differentiates each added term separately.
+4,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,x^4 + log(x),A,3,10,"The outermost operation is addition, so the sum rule applies."
+5,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,One Function Divided By Another,B,1,10,The quotient rule differentiates a ratio of functions.
+6,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,e^x/√x,B,3,10,Both numerator and denominator vary with x.
+7,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Polynomial Over Logarithm,B,2,10,The quotient rule accounts for both numerator and denominator.
+8,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Two Functions Added Together,A,1,10,The derivative of an addition is the addition of the derivatives.
+9,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,log(x + 2) + 3^x,A,3,10,The outermost addition requires the sum rule.
+10,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,x^4/log(x),B,3,10,The outermost division calls for the quotient rule.
+11,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Adding Polynomial and Logarithm,A,2,10,The sum rule combines the derivatives of the added functions.
+12,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Exponential Over Root,B,2,10,The quotient rule handles the two varying expressions.
+13,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,log(x + 4)/3^x,B,3,10,The outermost division is handled by the quotient rule.
+14,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,e^x + 1/x,A,3,10,The outermost operation is addition.
+15,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,√x + x^3,A,3,10,The two function derivatives are added.
+16,Mathematics & Statistics Part 1,Differentiation,SORT-001,sum_quotient,Sum Rule,Quotient Rule,Adding Exponential and Reciprocal,A,3,10,The derivatives of the two added terms are added.
+17,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,(x + 2)/(x^2 + 3),A,3,10,The ratio has two nonconstant functions.
+18,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,e^x × √x,B,3,10,The derivative uses both factors through the product rule.
+19,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Exponential Times Root,B,2,10,Both multiplied factors contribute to the derivative.
+20,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,e^x/√x,A,3,10,Both numerator and denominator vary with x.
+21,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,x^4 × log(x),B,3,10,The outermost operation multiplies two functions.
+22,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,One Function Divided By Another,A,1,10,The quotient rule differentiates a ratio of functions.
+23,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,(x + 2) × (x^2 + 3),B,3,10,The outermost multiplication calls for the product rule.
+24,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,x^4/log(x),A,3,10,The outermost division calls for the quotient rule.
+25,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Logarithm Over Polynomial,A,3,10,The quotient rule uses both derivatives and the squared denominator.
+26,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Reciprocal Times Logarithm,B,3,10,The product rule combines the two factor derivatives.
+27,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Two Variable Functions Multiplied,B,1,10,The product rule differentiates two multiplied functions.
+28,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,log(x + 4)/3^x,A,3,10,The outermost division is handled by the quotient rule.
+29,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Exponential Over Root,A,2,10,The quotient rule handles the two varying expressions.
+30,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Polynomial Times Logarithm,B,2,10,The product rule accounts for changes in both factors.
+31,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,Polynomial Over Logarithm,A,2,10,The quotient rule accounts for both numerator and denominator.
+32,Mathematics & Statistics Part 1,Differentiation,SORT-002,quotient_product,Quotient Rule,Product Rule,log(x + 4) × 3^x,B,3,10,The two nonconstant factors require the product rule.
+33,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Reciprocal Times Logarithm,B,3,10,The product rule combines the two factor derivatives.
+34,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,log(x + 4) × 3^x,B,3,10,The two nonconstant factors require the product rule.
+35,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,(x + 2) × (x^2 + 3),B,3,10,The outermost multiplication calls for the product rule.
+36,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,e^x − 1/x,A,3,10,The difference rule subtracts the reciprocal derivative.
+37,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,x^3 − log(x),A,3,10,The outermost operation is subtraction.
+38,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,√x − x^4,A,3,10,The outermost subtraction determines the rule.
+39,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Exponential Times Root,B,2,10,Both multiplied factors contribute to the derivative.
+40,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Subtracting Root From Power,A,3,10,The derivative of the root is subtracted from the power derivative.
+41,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Polynomial Times Logarithm,B,2,10,The product rule accounts for changes in both factors.
+42,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Subtracting Two Functions,A,1,10,The difference rule subtracts the derivative of the subtracted function.
+43,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Subtracting Reciprocal From Exponential,A,2,10,The difference rule preserves the subtraction between derivatives.
+44,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,e^x × √x,B,3,10,The derivative uses both factors through the product rule.
+45,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Subtracting Logarithm From Polynomial,A,2,10,The logarithmic derivative is subtracted from the polynomial derivative.
+46,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,x^4 × log(x),B,3,10,The outermost operation multiplies two functions.
+47,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,Two Variable Functions Multiplied,B,1,10,The product rule differentiates two multiplied functions.
+48,Mathematics & Statistics Part 1,Differentiation,SORT-003,difference_product,Difference Rule,Product Rule,log(x + 3) − 2^x,A,3,10,The outermost operation subtracts two functions.
+49,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,x^3 + 2 → 6,B,3,10,The result follows after 3 successive differentiation steps.
+50,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,4x^4 → 96x,B,3,10,The result follows after 3 successive differentiation steps.
+51,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Differentiate Initial Rate of Change,A,2,10,This describes 2 successive differentiation steps.
+52,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,3log(x) → -3/x^2,A,3,10,The result follows after 2 successive differentiation steps.
+53,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Differentiate After Two Differentiations,B,2,10,This describes 3 successive differentiation steps.
+54,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Differentiate Original Function Twice,A,1,10,This describes 2 successive differentiation steps.
+55,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,x^5 → 60x^2,B,3,10,The result follows after 3 successive differentiation steps.
+56,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,x^4 + 2x → 24x,B,3,10,The result follows after 3 successive differentiation steps.
+57,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,5/x → 10/x^3,A,3,10,The result follows after 2 successive differentiation steps.
+58,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Rate of Change of Initial Derivative,A,2,10,This describes 2 successive differentiation steps.
+59,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Rate of Change After Two Differentiations,B,3,10,This describes 3 successive differentiation steps.
+60,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,2√x → -1/(2x^(3/2)),A,3,10,The result follows after 2 successive differentiation steps.
+61,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Differentiate Original Function Three Times,B,1,10,This describes 3 successive differentiation steps.
+62,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Differentiate Initial Derivative Again,A,3,10,This describes 2 successive differentiation steps.
+63,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,x^4 − x → 12x^2,A,3,10,The result follows after 2 successive differentiation steps.
+64,Mathematics & Statistics Part 1,Differentiation,SORT-004,second_order_third_order,Second Order,Third Order,Three Successive Differentiations,B,1,10,This describes 3 successive differentiation steps.
+65,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Addition of Separate Function Terms,B,2,10,The sum rule differentiates each added term separately.
+66,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,(x^2 + 4)^3,A,3,10,The outer power and inner polynomial derivatives are multiplied.
+67,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,√(e^x + 4),A,3,10,The outer root derivative multiplies the inner expression derivative.
+68,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,log(√(x + 3)),A,3,10,The chain rule connects the nested logarithm and root.
+69,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,log(x + 2) + 3^x,B,3,10,The outermost addition requires the sum rule.
+70,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,x^4 + log(x),B,3,10,"The outermost operation is addition, so the sum rule applies."
+71,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Adding Exponential and Reciprocal,B,3,10,The derivatives of the two added terms are added.
+72,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Root of Polynomial,A,3,10,The chain rule combines the outer root and inner polynomial derivatives.
+73,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,√x + x^3,B,3,10,The two function derivatives are added.
+74,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Adding Polynomial and Logarithm,B,2,10,The sum rule combines the derivatives of the added functions.
+75,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,e^x + 1/x,B,3,10,The outermost operation is addition.
+76,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,e^(x^3 + 2),A,3,10,The exponent derivative multiplies the exponential derivative.
+77,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Exponential of Reciprocal,A,2,10,The chain rule includes the derivative of the exponent.
+78,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Logarithm of Polynomial,A,2,10,The chain rule includes the derivative of the logarithm argument.
+79,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Two Functions Added Together,B,1,10,The derivative of an addition is the addition of the derivatives.
+80,Mathematics & Statistics Part 1,Differentiation,SORT-005,chain_sum,Chain Rule,Sum Rule,Function Nested Inside Another,A,1,10,The chain rule multiplies derivatives through nested functions.
+81,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,e^x − 1/x,B,3,10,The difference rule subtracts the reciprocal derivative.
+82,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Adding Exponential and Reciprocal,A,3,10,The derivatives of the two added terms are added.
+83,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,√x − x^4,B,3,10,The outermost subtraction determines the rule.
+84,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,x^4 + log(x),A,3,10,"The outermost operation is addition, so the sum rule applies."
+85,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Subtracting Reciprocal From Exponential,B,2,10,The difference rule preserves the subtraction between derivatives.
+86,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Addition of Separate Function Terms,A,2,10,The sum rule differentiates each added term separately.
+87,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Subtracting Root From Power,B,3,10,The derivative of the root is subtracted from the power derivative.
+88,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,log(x + 3) − 2^x,B,3,10,The outermost operation subtracts two functions.
+89,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,x^3 − log(x),B,3,10,The outermost operation is subtraction.
+90,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,√x + x^3,A,3,10,The two function derivatives are added.
+91,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Adding Polynomial and Logarithm,A,2,10,The sum rule combines the derivatives of the added functions.
+92,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Subtracting Two Functions,B,1,10,The difference rule subtracts the derivative of the subtracted function.
+93,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Two Functions Added Together,A,1,10,The derivative of an addition is the addition of the derivatives.
+94,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,log(x + 2) + 3^x,A,3,10,The outermost addition requires the sum rule.
+95,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,e^x + 1/x,A,3,10,The outermost operation is addition.
+96,Mathematics & Statistics Part 1,Differentiation,SORT-006,sum_difference,Sum Rule,Difference Rule,Subtracting Logarithm From Polynomial,B,2,10,The logarithmic derivative is subtracted from the polynomial derivative.
+97,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,(x − 1)^2 + (y + 2)^2 = 9,B,3,10,The shifted circle cannot globally specify either variable uniquely.
+98,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^2 + 4y^2 = 25,B,2,10,The ellipse relation allows multiple values for either variable.
+99,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^4 + y^4 = 17,B,3,10,"Both variables occur in even powers, allowing multiple branches."
+100,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = e^(x − 3),A,2,10,The exponential expression directly defines y.
+101,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^2 + xy + y^2 = 4,B,3,10,The quadratic relation has multiple branches in both variables.
+102,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^2 + y^2 = 16,B,1,10,The circle relation does not specify a unique y or x globally.
+103,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = 4/(x + 2),A,3,10,The quotient directly specifies y on its domain.
+104,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = 3x + 8,A,1,10,The dependent variable is isolated as a function of x.
+105,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = √(x + 9),A,3,10,The principal square root gives a single value of y.
+106,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^2y^2 = 36,B,3,10,Both signs of either variable can satisfy the relation.
+107,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = log(x^2 + 8),A,3,10,The dependent variable is already isolated.
+108,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = log(x + 7),A,2,10,The logarithmic expression directly defines y.
+109,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,x^2 − y^2 = 9,B,2,10,The relation permits multiple branches rather than a single global function.
+110,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = (x + 6)^x,A,3,10,"Despite the variable exponent, y is directly specified for positive bases."
+111,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,y = 2x^3 − 4,A,1,10,The equation directly gives y in terms of x.
+112,Mathematics & Statistics Part 1,Differentiation,SORT-007,explicit_implicit,Explicit Function,Implicit Function,4x^2 − y^2 = 12,B,3,10,The hyperbola relation does not isolate either variable uniquely.
+113,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Root of Polynomial,B,3,10,The chain rule combines the outer root and inner polynomial derivatives.
+114,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,(x + 2) × (x^2 + 3),A,3,10,The outermost multiplication calls for the product rule.
+115,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,log(x + 4) × 3^x,A,3,10,The two nonconstant factors require the product rule.
+116,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,√(e^x + 4),B,3,10,The outer root derivative multiplies the inner expression derivative.
+117,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Polynomial Times Logarithm,A,2,10,The product rule accounts for changes in both factors.
+118,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Function Nested Inside Another,B,1,10,The chain rule multiplies derivatives through nested functions.
+119,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Exponential Times Root,A,2,10,Both multiplied factors contribute to the derivative.
+120,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,x^4 × log(x),A,3,10,The outermost operation multiplies two functions.
+121,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,(x^2 + 4)^3,B,3,10,The outer power and inner polynomial derivatives are multiplied.
+122,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,e^(x^3 + 2),B,3,10,The exponent derivative multiplies the exponential derivative.
+123,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,e^x × √x,A,3,10,The derivative uses both factors through the product rule.
+124,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,log(√(x + 3)),B,3,10,The chain rule connects the nested logarithm and root.
+125,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Two Variable Functions Multiplied,A,1,10,The product rule differentiates two multiplied functions.
+126,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Logarithm of Polynomial,B,2,10,The chain rule includes the derivative of the logarithm argument.
+127,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Exponential of Reciprocal,B,2,10,The chain rule includes the derivative of the exponent.
+128,Mathematics & Statistics Part 1,Differentiation,SORT-008,product_chain,Product Rule,Chain Rule,Reciprocal Times Logarithm,A,3,10,The product rule combines the two factor derivatives.
+129,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,x^4 + log(x),B,3,10,"The outermost operation is addition, so the sum rule applies."
+130,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Polynomial Times Logarithm,A,2,10,The product rule accounts for changes in both factors.
+131,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,(x + 2) × (x^2 + 3),A,3,10,The outermost multiplication calls for the product rule.
+132,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Adding Exponential and Reciprocal,B,3,10,The derivatives of the two added terms are added.
+133,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,e^x × √x,A,3,10,The derivative uses both factors through the product rule.
+134,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,√x + x^3,B,3,10,The two function derivatives are added.
+135,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,x^4 × log(x),A,3,10,The outermost operation multiplies two functions.
+136,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,log(x + 2) + 3^x,B,3,10,The outermost addition requires the sum rule.
+137,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Adding Polynomial and Logarithm,B,2,10,The sum rule combines the derivatives of the added functions.
+138,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Exponential Times Root,A,2,10,Both multiplied factors contribute to the derivative.
+139,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Addition of Separate Function Terms,B,2,10,The sum rule differentiates each added term separately.
+140,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Reciprocal Times Logarithm,A,3,10,The product rule combines the two factor derivatives.
+141,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Two Variable Functions Multiplied,A,1,10,The product rule differentiates two multiplied functions.
+142,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,Two Functions Added Together,B,1,10,The derivative of an addition is the addition of the derivatives.
+143,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,e^x + 1/x,B,3,10,The outermost operation is addition.
+144,Mathematics & Statistics Part 1,Differentiation,SORT-009,product_sum,Product Rule,Sum Rule,log(x + 4) × 3^x,A,3,10,The two nonconstant factors require the product rule.
+145,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,4x^4 → 16x^3,A,3,10,The result follows after 1 successive differentiation step.
+146,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,3x^2 → 6x,A,3,10,The result follows after 1 successive differentiation step.
+147,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,x^4 − x → 12x^2,B,3,10,The result follows after 2 successive differentiation steps.
+148,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Rate of Change of Original Output,A,2,10,This describes 1 successive differentiation step.
+149,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Differentiate Initial Rate of Change,B,2,10,This describes 2 successive differentiation steps.
+150,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,5/x → 10/x^3,B,3,10,The result follows after 2 successive differentiation steps.
+151,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Derivative of Original Polynomial,A,3,10,This describes 1 successive differentiation step.
+152,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,3log(x) → -3/x^2,B,3,10,The result follows after 2 successive differentiation steps.
+153,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,e^(3x) → 3exp(3x),A,3,10,The result follows after 1 successive differentiation step.
+154,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,2√x → -1/(2x^(3/2)),B,3,10,The result follows after 2 successive differentiation steps.
+155,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Differentiate Initial Derivative Again,B,3,10,This describes 2 successive differentiation steps.
+156,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,x^3 + 2 → 3x^2,A,3,10,The result follows after 1 successive differentiation step.
+157,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Rate of Change of Initial Derivative,B,2,10,This describes 2 successive differentiation steps.
+158,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Differentiate Original Function Once,A,1,10,This describes 1 successive differentiation step.
+159,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,One Differentiation From Original Function,A,1,10,This describes 1 successive differentiation step.
+160,Mathematics & Statistics Part 1,Differentiation,SORT-010,first_order_second_order,First Order,Second Order,Differentiate Original Function Twice,B,1,10,This describes 2 successive differentiation steps.
+161,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Derivative of Original Polynomial,B,3,10,This describes 1 successive differentiation step.
+162,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,4x^4 → 96x,A,3,10,The result follows after 3 successive differentiation steps.
+163,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,One Differentiation From Original Function,B,1,10,This describes 1 successive differentiation step.
+164,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,e^(3x) → 3exp(3x),B,3,10,The result follows after 1 successive differentiation step.
+165,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Differentiate Original Function Three Times,A,1,10,This describes 3 successive differentiation steps.
+166,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,x^3 + 2 → 3x^2,B,3,10,The result follows after 1 successive differentiation step.
+167,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Rate of Change After Two Differentiations,A,3,10,This describes 3 successive differentiation steps.
+168,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Rate of Change of Original Output,B,2,10,This describes 1 successive differentiation step.
+169,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,x^3 + 2 → 6,A,3,10,The result follows after 3 successive differentiation steps.
+170,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,3x^2 → 6x,B,3,10,The result follows after 1 successive differentiation step.
+171,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,x^4 + 2x → 24x,A,3,10,The result follows after 3 successive differentiation steps.
+172,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,x^5 → 60x^2,A,3,10,The result follows after 3 successive differentiation steps.
+173,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Three Successive Differentiations,A,1,10,This describes 3 successive differentiation steps.
+174,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Differentiate Original Function Once,B,1,10,This describes 1 successive differentiation step.
+175,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,Differentiate After Two Differentiations,A,2,10,This describes 3 successive differentiation steps.
+176,Mathematics & Statistics Part 1,Differentiation,SORT-011,third_order_first_order,Third Order,First Order,4x^4 → 16x^3,B,3,10,The result follows after 1 successive differentiation step.
+177,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,x^4/log(x),B,3,10,The outermost division calls for the quotient rule.
+178,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Logarithm Over Polynomial,B,3,10,The quotient rule uses both derivatives and the squared denominator.
+179,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,√(e^x + 4),A,3,10,The outer root derivative multiplies the inner expression derivative.
+180,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,(x^2 + 4)^3,A,3,10,The outer power and inner polynomial derivatives are multiplied.
+181,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,One Function Divided By Another,B,1,10,The quotient rule differentiates a ratio of functions.
+182,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Root of Polynomial,A,3,10,The chain rule combines the outer root and inner polynomial derivatives.
+183,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Exponential of Reciprocal,A,2,10,The chain rule includes the derivative of the exponent.
+184,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Polynomial Over Logarithm,B,2,10,The quotient rule accounts for both numerator and denominator.
+185,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,e^x/√x,B,3,10,Both numerator and denominator vary with x.
+186,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,log(x + 4)/3^x,B,3,10,The outermost division is handled by the quotient rule.
+187,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,e^(x^3 + 2),A,3,10,The exponent derivative multiplies the exponential derivative.
+188,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,log(√(x + 3)),A,3,10,The chain rule connects the nested logarithm and root.
+189,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,(x + 2)/(x^2 + 3),B,3,10,The ratio has two nonconstant functions.
+190,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Logarithm of Polynomial,A,2,10,The chain rule includes the derivative of the logarithm argument.
+191,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Exponential Over Root,B,2,10,The quotient rule handles the two varying expressions.
+192,Mathematics & Statistics Part 1,Differentiation,SORT-012,chain_quotient,Chain Rule,Quotient Rule,Function Nested Inside Another,A,1,10,The chain rule multiplies derivatives through nested functions.
+193,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,x^4/log(x),A,3,10,The outermost division calls for the quotient rule.
+194,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Exponential Over Root,A,2,10,The quotient rule handles the two varying expressions.
+195,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,x^3 − log(x),B,3,10,The outermost operation is subtraction.
+196,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Subtracting Reciprocal From Exponential,B,2,10,The difference rule preserves the subtraction between derivatives.
+197,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,e^x/√x,A,3,10,Both numerator and denominator vary with x.
+198,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,One Function Divided By Another,A,1,10,The quotient rule differentiates a ratio of functions.
+199,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Subtracting Logarithm From Polynomial,B,2,10,The logarithmic derivative is subtracted from the polynomial derivative.
+200,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Subtracting Two Functions,B,1,10,The difference rule subtracts the derivative of the subtracted function.
+201,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Subtracting Root From Power,B,3,10,The derivative of the root is subtracted from the power derivative.
+202,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,log(x + 4)/3^x,A,3,10,The outermost division is handled by the quotient rule.
+203,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,(x + 2)/(x^2 + 3),A,3,10,The ratio has two nonconstant functions.
+204,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,log(x + 3) − 2^x,B,3,10,The outermost operation subtracts two functions.
+205,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,√x − x^4,B,3,10,The outermost subtraction determines the rule.
+206,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Polynomial Over Logarithm,A,2,10,The quotient rule accounts for both numerator and denominator.
+207,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,Logarithm Over Polynomial,A,3,10,The quotient rule uses both derivatives and the squared denominator.
+208,Mathematics & Statistics Part 1,Differentiation,SORT-013,quotient_difference,Quotient Rule,Difference Rule,e^x − 1/x,B,3,10,The difference rule subtracts the reciprocal derivative.
+209,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Root of Polynomial,B,3,10,The chain rule combines the outer root and inner polynomial derivatives.
+210,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Function Nested Inside Another,B,1,10,The chain rule multiplies derivatives through nested functions.
+211,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,e^x − 1/x,A,3,10,The difference rule subtracts the reciprocal derivative.
+212,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Exponential of Reciprocal,B,2,10,The chain rule includes the derivative of the exponent.
+213,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,√x − x^4,A,3,10,The outermost subtraction determines the rule.
+214,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Logarithm of Polynomial,B,2,10,The chain rule includes the derivative of the logarithm argument.
+215,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Subtracting Logarithm From Polynomial,A,2,10,The logarithmic derivative is subtracted from the polynomial derivative.
+216,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,√(e^x + 4),B,3,10,The outer root derivative multiplies the inner expression derivative.
+217,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,log(x + 3) − 2^x,A,3,10,The outermost operation subtracts two functions.
+218,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Subtracting Two Functions,A,1,10,The difference rule subtracts the derivative of the subtracted function.
+219,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Subtracting Root From Power,A,3,10,The derivative of the root is subtracted from the power derivative.
+220,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,(x^2 + 4)^3,B,3,10,The outer power and inner polynomial derivatives are multiplied.
+221,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,e^(x^3 + 2),B,3,10,The exponent derivative multiplies the exponential derivative.
+222,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,x^3 − log(x),A,3,10,The outermost operation is subtraction.
+223,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,Subtracting Reciprocal From Exponential,A,2,10,The difference rule preserves the subtraction between derivatives.
+224,Mathematics & Statistics Part 1,Differentiation,SORT-014,difference_chain,Difference Rule,Chain Rule,log(√(x + 3)),B,3,10,The chain rule connects the nested logarithm and root.
+225,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,y = (x + 4)^3,B,3,10,The dependent variable is isolated despite the nested expression.
+226,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,y = e^(x^2 + 1),B,3,10,The nested exponential directly expresses y as a function of x.
+227,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,"x = e^t, y = 7t + 2",A,3,10,The two coordinate functions share a parameter.
+228,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,"x = 3t, y = t^3",A,2,10,Both variables are functions of t.
+229,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,y = log(2x + 9),B,3,10,The logarithmic expression directly specifies y.
+230,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,"x = log(t), y = t^4",A,3,10,Both coordinate expressions depend on t.
+231,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Single Output Formula in x,B,2,10,The function directly specifies its output using x.
+232,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Differentiate Coordinates With Respect to t,A,2,10,Parametric differentiation begins with derivatives of both coordinates.
+233,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Separate Coordinate Formulas Using t,A,1,10,Both coordinates are defined through the same parameter.
+234,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,y = 7x − 2,B,2,10,The formula directly expresses y using x.
+235,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Direct Formula for y Using x,B,1,10,An explicit formula gives y directly in terms of x.
+236,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Divide Coordinate Rates Using t,A,3,10,The ratio of coordinate derivatives gives the parametric derivative.
+237,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Differentiate Isolated y Formula Directly,B,3,10,An explicit expression can be differentiated directly with respect to x.
+238,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Dependent Variable Already Isolated,B,1,10,The dependent variable is directly expressed through the independent variable.
+239,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,Both Coordinates Given Through t,A,1,10,A shared parameter specifies both coordinates.
+240,Mathematics & Statistics Part 1,Differentiation,SORT-015,parametric_explicit,Parametric Function,Explicit Function,"x = t^2 + 1, y = 5t",A,3,10,A common parameter defines both coordinates.

@@ -41,3 +41,39 @@ mental_maths,1,Easy: Addition & Subtraction
 mental_maths,2,Medium: Multiplication
 mental_maths,3,Hard: Division & 2-digit × 1-digit
 mental_maths,4,Mixed: All Operations
+accounts12,1,Introduction to Partnership and Partnership Final Accounts
+accounts12,2,Accounts of Not-for-Profit Concerns
+accounts12,3,Reconstitution of Partnership: Admission of a Partner
+accounts12,4,Reconstitution of Partnership: Retirement of a Partner
+accounts12,5,Reconstitution of Partnership: Death of a Partner
+accounts12,6,Dissolution of Partnership Firm
+accounts12,7,Bills of Exchange
+accounts12,8,Company Accounts: Issue of Shares
+accounts12,9,Analysis of Financial Statements
+accounts12,10,Computer in Accounting
+economics12,1,Introduction to Micro and Macro Economics
+economics12,2,Utility Analysis
+economics12,3,Demand Analysis and Elasticity of Demand
+economics12,4,Supply Analysis
+economics12,5,Forms of Market
+economics12,6,Index Numbers
+economics12,7,National Income
+economics12,8,Public Finance in India
+economics12,9,Money Market and Capital Market in India
+economics12,10,Foreign Trade of India
+maths1_12,1,Mathematical Logic
+maths1_12,2,Matrices
+maths1_12,3,Differentiation
+maths1_12,4,Applications of Derivatives
+maths1_12,5,Integration
+maths1_12,6,Definite Integration
+maths1_12,7,Applications of Definite Integration
+maths1_12,8,Differential Equations and Applications
+maths2_12,1,Commission Brokerage and Discount
+maths2_12,2,Insurance and Annuity
+maths2_12,3,Linear Regression
+maths2_12,4,Time Series
+maths2_12,5,Index Numbers
+maths2_12,6,Linear Programming
+maths2_12,7,Assignment Problem and Sequencing
+maths2_12,8,Probability Distributions

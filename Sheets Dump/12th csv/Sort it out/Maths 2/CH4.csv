@@ -1,0 +1,223 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Two-Unit Recentering of Even Windows,A,3,10,Even-period moving averages require an additional two-unit average.
+2,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Minimizing Squared Residuals,B,3,10,Least squares minimizes the sum of squared deviations.
+3,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Sliding Fixed-Length Data Window,A,1,10,Moving averages use successive fixed-length observation windows.
+4,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Polynomial Coefficient Estimation,B,1,10,Least squares estimates unknown polynomial coefficients.
+5,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Earlier Estimates Unchanged After Extension,A,2,10,Appending observations preserves previously calculated moving averages.
+6,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Simultaneous Normal Equations,B,2,10,Least squares estimates coefficients using normal equations.
+7,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Unavailable Endpoint Trend Estimates,A,3,10,Moving averages leave some endpoint trend values unavailable.
+8,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,"Drop Oldest, Include Next Observation",A,2,10,Moving averages advance by replacing the oldest observation.
+9,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Time-Value Cross-Product Totals,B,3,10,Least squares normal equations use time-value cross-products.
+10,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Arithmetic Means of Consecutive Observations,A,3,10,Moving averages calculate means of consecutive observations.
+11,Mathematics & Statistics Part 2,Time Series,SORT-001,moving_least_squares,Moving Averages,Least Squares,Estimating Intercept and Slope,B,3,10,Least squares estimates the coefficients of a linear trend.
+12,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Fit Guided by Visual Judgment,A,3,10,The graphical method relies on visual judgment.
+13,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Two-Unit Recentering of Even Windows,B,3,10,Even-period moving averages require an additional two-unit average.
+14,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Arithmetic Means of Consecutive Observations,B,2,10,Moving averages calculate means of consecutive observations.
+15,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,"Drop Oldest, Include Next Observation",B,1,10,Moving averages advance by replacing the oldest observation.
+16,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,No Arithmetic Required,A,3,10,The graphical method requires no mathematical calculation.
+17,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Unavailable Endpoint Trend Estimates,B,3,10,Moving averages leave some endpoint trend values unavailable.
+18,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Subjective Hand-Drawn Fit,A,1,10,The graphical method relies on a hand-drawn fit.
+19,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Sliding Fixed-Length Data Window,B,2,10,Moving averages use successive fixed-length observation windows.
+20,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Forecast Reliability Depends on Drafter,A,2,10,Graphical forecasting depends on the drafter’s skill.
+21,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,"Different Researchers, Different Curves",A,2,10,Graphical estimates can vary between researchers.
+22,Mathematics & Statistics Part 2,Time Series,SORT-002,graphical_moving,Graphical Method,Moving Averages,Earlier Estimates Unchanged After Extension,B,3,10,Appending observations preserves previously calculated moving averages.
+23,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Contraction Between Peak and Trough,A,3,10,Recession occurs between prosperity and depression.
+24,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Lowest Point of Business Wave,B,1,10,Depression marks the lowest point of the business wave.
+25,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Business Activity Falling From Peak,A,1,10,Recession is the falling phase after prosperity.
+26,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Business Activity at Lower Turning Point,B,2,10,Depression occupies the lower turning point.
+27,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,End of Business Contraction,B,3,10,Depression marks the end of the falling phase.
+28,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Trough Before Expansion,B,3,10,Depression precedes recovery at the business trough.
+29,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Downward Slope of Business Wave,A,3,10,Recession occupies the downward slope.
+30,Mathematics & Statistics Part 2,Time Series,SORT-003,recession_depression,Recession,Depression,Descent Toward Business Trough,A,2,10,Recession leads toward the business trough.
+31,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Descent Toward Business Trough,A,2,10,Recession leads toward the business trough.
+32,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Business Activity Rising From Trough,B,2,10,Recovery is the rising phase after depression.
+33,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Contraction Between Peak and Trough,A,3,10,Recession occurs between prosperity and depression.
+34,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Upward Slope of Business Wave,B,3,10,Recovery occupies the upward slope.
+35,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Ascent Toward Business Peak,B,1,10,Recovery leads toward the business peak.
+36,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Business Activity Falling From Peak,A,1,10,Recession is the falling phase after prosperity.
+37,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Expansion Between Trough and Peak,B,3,10,Recovery occurs between depression and prosperity.
+38,Mathematics & Statistics Part 2,Time Series,SORT-004,recession_recovery,Recession,Recovery,Downward Slope of Business Wave,A,3,10,Recession occupies the downward slope.
+39,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Initial Mean Between Observed Times,B,3,10,Even-period moving averages initially fall between observed times.
+40,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Window Spanning 6 Observations,B,2,10,Six observations have two middle observations.
+41,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Window Spanning 7 Observations,A,1,10,Seven observations have one middle observation.
+42,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Window With Single Middle Observation,A,2,10,An odd-period window has one middle observation.
+43,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Additional Two-Unit Centering Required,B,3,10,Even-period moving averages require two-unit centering.
+44,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,No Additional Centering Needed,A,3,10,Odd-period moving averages need no additional centering.
+45,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Initial Mean at Observed Time,A,3,10,Odd-period moving averages align with observed times.
+46,Mathematics & Statistics Part 2,Time Series,SORT-005,odd_even_period,Odd Period,Even Period,Window With Two Middle Observations,B,1,10,An even-period window has two middle observations.
+47,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,"Trend Values: 7, 7, 7, 7",B,1,10,Constant trend values indicate a stationary level.
+48,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Falling Long-Term Baseline,A,3,10,A falling baseline indicates a downward trend.
+49,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Trend Change per Year: −3,A,2,10,A negative annual change indicates a downward trend.
+50,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,No Sustained Direction of Change,B,3,10,A stationary series lacks a sustained increasing or decreasing pattern.
+51,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Trend Change per Year: 0,B,3,10,Zero annual trend change indicates a stationary level.
+52,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,"Trend Values: 18, 14, 10, 6",A,2,10,Successive trend values decrease by 4.
+53,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Persistent Decline Despite Brief Peaks,A,3,10,Sustained decline indicates a downward trend.
+54,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Trend Equation: 19 − t,A,1,10,"The slope is negative, indicating a downward trend."
+55,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Trend Equation: 9 + 0t,B,2,10,A zero slope indicates a stationary level.
+56,Mathematics & Statistics Part 2,Time Series,SORT-006,downward_stationary,Downward Trend,Stationary,Fluctuations Around Unchanging Mean,B,3,10,A stationary series fluctuates around an unchanged mean.
+57,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Unexpected War Disruption,B,3,10,Unexpected wars cause irregular variation.
+58,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Successive Business Waves of Unequal Size,A,2,10,Cyclical variation permits changing amplitudes.
+59,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Patternless Random Disturbances,B,2,10,Random disturbances represent irregular variation.
+60,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Unforeseen Strike Disruption,B,1,10,Unforeseen strikes cause irregular variation.
+61,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Decades of Steady Population Growth,A,1,10,Long-term population growth represents secular trend.
+62,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Sudden Earthquake Damage,B,3,10,Earthquake shocks cause irregular variation.
+63,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Daily Rush-Hour Passenger Peaks,A,3,10,Recurring daily passenger peaks represent seasonal variation.
+64,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Persistent Fall in Annual Demand,A,2,10,A sustained decrease in demand represents secular trend.
+65,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Unexpected Flood Losses,B,2,10,Unexpected flood losses represent irregular variation.
+66,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Weekly Library Borrowing Pattern,A,3,10,A repeating weekly borrowing pattern represents seasonal variation.
+67,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Unanticipated Famine Shock,B,3,10,Unanticipated famines cause irregular variation.
+68,Mathematics & Statistics Part 2,Time Series,SORT-007,systematic_nonsystematic,Systematic,Non-Systematic,Alternating Prosperity and Depression,A,3,10,Alternating business phases represent cyclical variation.
+69,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Smooth Decline Across Decades,A,3,10,A sustained smooth decline represents secular trend.
+70,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Gradual Rise Across Many Years,A,3,10,A gradual long-term increase represents secular trend.
+71,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Unanticipated Famine Shock,B,3,10,Unanticipated famines cause irregular variation.
+72,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Unforeseen Strike Disruption,B,1,10,Unforeseen strikes cause irregular variation.
+73,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Persistent Fall in Annual Demand,A,2,10,A sustained decrease in demand represents secular trend.
+74,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Patternless Random Disturbances,B,2,10,Random disturbances represent irregular variation.
+75,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Decades of Steady Population Growth,A,1,10,Long-term population growth represents secular trend.
+76,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Unexpected Flood Losses,B,2,10,Unexpected flood losses represent irregular variation.
+77,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Sudden Earthquake Damage,B,3,10,Earthquake shocks cause irregular variation.
+78,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Slowly Changing Long-Term Influences,A,3,10,Slowly changing influences produce secular trend.
+79,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Underlying Movement Without Fluctuations,A,2,10,Secular trend isolates the underlying long-term movement.
+80,Mathematics & Statistics Part 2,Time Series,SORT-008,trend_irregular,Secular Trend,Irregular Variation,Unexpected War Disruption,B,3,10,Unexpected wars cause irregular variation.
+81,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Measurements Only During Unexpected Failures,B,2,10,Unpredictable observation times do not form a regular time series.
+82,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Annual Records With Random Gaps,B,3,10,Random gaps violate the regular observation interval requirement.
+83,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Observations Every Three Hours,A,1,10,Equal three-hour intervals form a time series.
+84,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,"Readings at Minutes 1, 3, 5",A,3,10,The observations have equal two-minute spacing.
+85,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Measurements Each Calendar Quarter,A,3,10,Quarterly observations have regular time intervals.
+86,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,"Readings on Days 1, 2, 6",B,1,10,The gaps of one and four days are unequal.
+87,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Records at Randomly Selected Times,B,3,10,Randomly selected times lack required regular spacing.
+88,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,"Readings on Days 2, 5, 8",A,2,10,The observations have equal three-day spacing.
+89,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Annual Records Without Missing Years,A,2,10,Consecutive annual records have regular time intervals.
+90,Mathematics & Statistics Part 2,Time Series,SORT-009,time_series_not_time_series,Time Series,Not Time Series,Observations Whenever Convenient,B,3,10,Arbitrary observation times do not form a time series.
+91,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Business Activity at Lower Turning Point,A,1,10,Depression occupies the lower turning point.
+92,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Lowest Point of Business Wave,A,2,10,Depression marks the lowest point of the business wave.
+93,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Business Activity Rising From Trough,B,2,10,Recovery is the rising phase after depression.
+94,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Expansion Between Trough and Peak,B,3,10,Recovery occurs between depression and prosperity.
+95,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Ascent Toward Business Peak,B,1,10,Recovery leads toward the business peak.
+96,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,End of Business Contraction,A,3,10,Depression marks the end of the falling phase.
+97,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Trough Before Expansion,A,3,10,Depression precedes recovery at the business trough.
+98,Mathematics & Statistics Part 2,Time Series,SORT-010,depression_recovery,Depression,Recovery,Upward Slope of Business Wave,B,3,10,Recovery occupies the upward slope.
+99,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Fit Guided by Visual Judgment,A,3,10,The graphical method relies on visual judgment.
+100,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,No Arithmetic Required,A,3,10,The graphical method requires no mathematical calculation.
+101,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Minimizing Squared Residuals,B,3,10,Least squares minimizes the sum of squared deviations.
+102,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Subjective Hand-Drawn Fit,A,1,10,The graphical method relies on a hand-drawn fit.
+103,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Time-Value Cross-Product Totals,B,3,10,Least squares normal equations use time-value cross-products.
+104,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Polynomial Coefficient Estimation,B,1,10,Least squares estimates unknown polynomial coefficients.
+105,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Estimating Intercept and Slope,B,3,10,Least squares estimates the coefficients of a linear trend.
+106,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Forecast Reliability Depends on Drafter,A,2,10,Graphical forecasting depends on the drafter’s skill.
+107,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,Simultaneous Normal Equations,B,2,10,Least squares estimates coefficients using normal equations.
+108,Mathematics & Statistics Part 2,Time Series,SORT-011,graphical_least_squares,Graphical Method,Least Squares,"Different Researchers, Different Curves",A,2,10,Graphical estimates can vary between researchers.
+109,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Slowly Changing Long-Term Influences,B,2,10,Slowly changing influences produce secular trend.
+110,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Eight-Year Economic Ups and Downs,A,3,10,Multi-year economic oscillations represent cyclical variation.
+111,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Multi-Year Business Boom and Slump,A,1,10,Business booms and slumps represent cyclical variation.
+112,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Decades of Steady Population Growth,B,2,10,Long-term population growth represents secular trend.
+113,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Recurring Recessions and Recoveries,A,3,10,Recurring recessions and recoveries represent cyclical variation.
+114,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Gradual Rise Across Many Years,B,3,10,A gradual long-term increase represents secular trend.
+115,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Smooth Decline Across Decades,B,3,10,A sustained smooth decline represents secular trend.
+116,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Successive Business Waves of Unequal Size,A,2,10,Cyclical variation permits changing amplitudes.
+117,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Unequal-Length Trade Oscillations,A,2,10,Cyclical variation permits unequal oscillation lengths.
+118,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Persistent Fall in Annual Demand,B,1,10,A sustained decrease in demand represents secular trend.
+119,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Alternating Prosperity and Depression,A,3,10,Alternating business phases represent cyclical variation.
+120,Mathematics & Statistics Part 2,Time Series,SORT-012,cyclical_trend,Cyclical Variation,Secular Trend,Underlying Movement Without Fluctuations,B,3,10,Secular trend isolates the underlying long-term movement.
+121,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Ascent Toward Business Peak,B,1,10,Recovery leads toward the business peak.
+122,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Expansion Between Trough and Peak,B,3,10,Recovery occurs between depression and prosperity.
+123,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Peak Before Contraction,A,2,10,Prosperity precedes recession at the business peak.
+124,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Highest Point of Business Wave,A,3,10,Prosperity marks the high point of the business wave.
+125,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Business Activity at Upper Turning Point,A,1,10,Prosperity occupies the upper turning point.
+126,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Upward Slope of Business Wave,B,3,10,Recovery occupies the upward slope.
+127,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,Business Activity Rising From Trough,B,2,10,Recovery is the rising phase after depression.
+128,Mathematics & Statistics Part 2,Time Series,SORT-013,prosperity_recovery,Prosperity,Recovery,End of Business Expansion,A,3,10,Prosperity marks the end of the rising phase.
+129,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Underlying Movement Without Fluctuations,A,2,10,Secular trend isolates the underlying long-term movement.
+130,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Persistent Fall in Annual Demand,A,2,10,A sustained decrease in demand represents secular trend.
+131,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Annual Festival Sales Peaks,B,1,10,Recurring festival peaks represent seasonal variation.
+132,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Recurring Winter Clothing Demand,B,2,10,Winter demand recurring annually represents seasonal variation.
+133,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Slowly Changing Long-Term Influences,A,3,10,Slowly changing influences produce secular trend.
+134,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Decades of Steady Population Growth,A,1,10,Long-term population growth represents secular trend.
+135,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Weekly Library Borrowing Pattern,B,3,10,A repeating weekly borrowing pattern represents seasonal variation.
+136,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Smooth Decline Across Decades,A,3,10,A sustained smooth decline represents secular trend.
+137,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Gradual Rise Across Many Years,A,3,10,A gradual long-term increase represents secular trend.
+138,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Monthly Recurring Cash Withdrawals,B,3,10,Recurring monthly withdrawal patterns represent seasonal variation.
+139,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Repeated Summer Cooling Demand,B,2,10,Recurring summer demand represents seasonal variation.
+140,Mathematics & Statistics Part 2,Time Series,SORT-014,trend_seasonal,Secular Trend,Seasonal Variation,Daily Rush-Hour Passenger Peaks,B,3,10,Recurring daily passenger peaks represent seasonal variation.
+141,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Weekly Library Borrowing Pattern,A,3,10,A repeating weekly borrowing pattern represents seasonal variation.
+142,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Unexpected War Disruption,B,3,10,Unexpected wars cause irregular variation.
+143,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Unexpected Flood Losses,B,2,10,Unexpected flood losses represent irregular variation.
+144,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Sudden Earthquake Damage,B,3,10,Earthquake shocks cause irregular variation.
+145,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Annual Festival Sales Peaks,A,2,10,Recurring festival peaks represent seasonal variation.
+146,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Unforeseen Strike Disruption,B,1,10,Unforeseen strikes cause irregular variation.
+147,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Unanticipated Famine Shock,B,3,10,Unanticipated famines cause irregular variation.
+148,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Monthly Recurring Cash Withdrawals,A,2,10,Recurring monthly withdrawal patterns represent seasonal variation.
+149,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Repeated Summer Cooling Demand,A,3,10,Recurring summer demand represents seasonal variation.
+150,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Recurring Winter Clothing Demand,A,1,10,Winter demand recurring annually represents seasonal variation.
+151,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Patternless Random Disturbances,B,2,10,Random disturbances represent irregular variation.
+152,Mathematics & Statistics Part 2,Time Series,SORT-015,seasonal_irregular,Seasonal Variation,Irregular Variation,Daily Rush-Hour Passenger Peaks,A,3,10,Recurring daily passenger peaks represent seasonal variation.
+153,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,"Seasonal Swing 3 at Levels 10,20",A,2,10,An unchanged seasonal swing supports the additive model.
+154,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Fluctuation Size Proportional to Level,B,3,10,The multiplicative model allows seasonal magnitude to scale with series level.
+155,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Constant Absolute Fluctuation Size,A,3,10,The additive model keeps seasonal fluctuation magnitude independent of series level.
+156,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Component Dependence Permitted,B,2,10,The multiplicative model permits dependent components.
+157,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Components Combined by Summation,A,3,10,The additive model combines components through summation.
+158,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,"Trend in Rupees, Others Unitless",B,1,10,The multiplicative model expresses nontrend components as relative values.
+159,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,"Seasonal Swing 2,4 at Levels 10,20",B,3,10,A seasonal swing scaling with the series supports the multiplicative model.
+160,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,All Components in Rupees,A,2,10,The additive model expresses all components in common units.
+161,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Independent Component Assumption,A,1,10,The additive model assumes component independence.
+162,Mathematics & Statistics Part 2,Time Series,SORT-016,additive_multiplicative,Additive Model,Multiplicative Model,Components Combined by Product,B,3,10,The multiplicative model combines components through multiplication.
+163,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Rising Long-Term Baseline,A,3,10,A rising baseline indicates an upward trend.
+164,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Falling Long-Term Baseline,B,3,10,A falling baseline indicates a downward trend.
+165,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Persistent Decline Despite Brief Peaks,B,3,10,Sustained decline indicates a downward trend.
+166,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Trend Equation: 7 + 2t,A,1,10,"The slope is 2, indicating an upward trend."
+167,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,"Trend Values: 2, 5, 8, 11",A,2,10,Successive trend values increase by 3.
+168,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Trend Equation: 19 − t,B,2,10,"The slope is negative, indicating a downward trend."
+169,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Trend Change per Year: −3,B,3,10,A negative annual change indicates a downward trend.
+170,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Trend Change per Year: +4,A,2,10,A positive annual change indicates an upward trend.
+171,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,Persistent Growth Despite Brief Dips,A,3,10,Sustained growth indicates an upward trend.
+172,Mathematics & Statistics Part 2,Time Series,SORT-017,upward_downward,Upward Trend,Downward Trend,"Trend Values: 18, 14, 10, 6",B,1,10,Successive trend values decrease by 4.
+173,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Unanticipated Famine Shock,A,3,10,Unanticipated famines cause irregular variation.
+174,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Sudden Earthquake Damage,A,3,10,Earthquake shocks cause irregular variation.
+175,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Alternating Prosperity and Depression,B,2,10,Alternating business phases represent cyclical variation.
+176,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Patternless Random Disturbances,A,3,10,Random disturbances represent irregular variation.
+177,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Unequal-Length Trade Oscillations,B,1,10,Cyclical variation permits unequal oscillation lengths.
+178,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Unforeseen Strike Disruption,A,2,10,Unforeseen strikes cause irregular variation.
+179,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Multi-Year Business Boom and Slump,B,2,10,Business booms and slumps represent cyclical variation.
+180,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Recurring Recessions and Recoveries,B,3,10,Recurring recessions and recoveries represent cyclical variation.
+181,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Unexpected Flood Losses,A,1,10,Unexpected flood losses represent irregular variation.
+182,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Unexpected War Disruption,A,2,10,Unexpected wars cause irregular variation.
+183,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Eight-Year Economic Ups and Downs,B,3,10,Multi-year economic oscillations represent cyclical variation.
+184,Mathematics & Statistics Part 2,Time Series,SORT-018,irregular_cyclical,Irregular Variation,Cyclical Variation,Successive Business Waves of Unequal Size,B,3,10,Cyclical variation permits changing amplitudes.
+185,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Successive Business Waves of Unequal Size,A,2,10,Cyclical variation permits changing amplitudes.
+186,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Multi-Year Business Boom and Slump,A,1,10,Business booms and slumps represent cyclical variation.
+187,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Weekly Library Borrowing Pattern,B,3,10,A repeating weekly borrowing pattern represents seasonal variation.
+188,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Recurring Winter Clothing Demand,B,2,10,Winter demand recurring annually represents seasonal variation.
+189,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Annual Festival Sales Peaks,B,1,10,Recurring festival peaks represent seasonal variation.
+190,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Alternating Prosperity and Depression,A,3,10,Alternating business phases represent cyclical variation.
+191,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Eight-Year Economic Ups and Downs,A,3,10,Multi-year economic oscillations represent cyclical variation.
+192,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Monthly Recurring Cash Withdrawals,B,3,10,Recurring monthly withdrawal patterns represent seasonal variation.
+193,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Repeated Summer Cooling Demand,B,2,10,Recurring summer demand represents seasonal variation.
+194,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Daily Rush-Hour Passenger Peaks,B,3,10,Recurring daily passenger peaks represent seasonal variation.
+195,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Recurring Recessions and Recoveries,A,3,10,Recurring recessions and recoveries represent cyclical variation.
+196,Mathematics & Statistics Part 2,Time Series,SORT-019,cyclical_seasonal,Cyclical Variation,Seasonal Variation,Unequal-Length Trade Oscillations,A,2,10,Cyclical variation permits unequal oscillation lengths.
+197,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Trough Before Expansion,B,3,10,Depression precedes recovery at the business trough.
+198,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,End of Business Contraction,B,3,10,Depression marks the end of the falling phase.
+199,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Business Activity at Upper Turning Point,A,1,10,Prosperity occupies the upper turning point.
+200,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,End of Business Expansion,A,3,10,Prosperity marks the end of the rising phase.
+201,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Lowest Point of Business Wave,B,1,10,Depression marks the lowest point of the business wave.
+202,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Highest Point of Business Wave,A,3,10,Prosperity marks the high point of the business wave.
+203,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Peak Before Contraction,A,2,10,Prosperity precedes recession at the business peak.
+204,Mathematics & Statistics Part 2,Time Series,SORT-020,prosperity_depression,Prosperity,Depression,Business Activity at Lower Turning Point,B,2,10,Depression occupies the lower turning point.
+205,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Business Activity at Upper Turning Point,A,1,10,Prosperity occupies the upper turning point.
+206,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Descent Toward Business Trough,B,1,10,Recession leads toward the business trough.
+207,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Contraction Between Peak and Trough,B,3,10,Recession occurs between prosperity and depression.
+208,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Business Activity Falling From Peak,B,2,10,Recession is the falling phase after prosperity.
+209,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,End of Business Expansion,A,3,10,Prosperity marks the end of the rising phase.
+210,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Highest Point of Business Wave,A,3,10,Prosperity marks the high point of the business wave.
+211,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Peak Before Contraction,A,2,10,Prosperity precedes recession at the business peak.
+212,Mathematics & Statistics Part 2,Time Series,SORT-021,prosperity_recession,Prosperity,Recession,Downward Slope of Business Wave,B,3,10,Recession occupies the downward slope.
+213,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Trend Change per Year: 0,B,3,10,Zero annual trend change indicates a stationary level.
+214,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,"Trend Values: 2, 5, 8, 11",A,2,10,Successive trend values increase by 3.
+215,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Persistent Growth Despite Brief Dips,A,3,10,Sustained growth indicates an upward trend.
+216,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Trend Equation: 7 + 2t,A,1,10,"The slope is 2, indicating an upward trend."
+217,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Trend Equation: 9 + 0t,B,2,10,A zero slope indicates a stationary level.
+218,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,"Trend Values: 7, 7, 7, 7",B,1,10,Constant trend values indicate a stationary level.
+219,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Rising Long-Term Baseline,A,3,10,A rising baseline indicates an upward trend.
+220,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,No Sustained Direction of Change,B,3,10,A stationary series lacks a sustained increasing or decreasing pattern.
+221,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Fluctuations Around Unchanging Mean,B,3,10,A stationary series fluctuates around an unchanged mean.
+222,Mathematics & Statistics Part 2,Time Series,SORT-022,upward_stationary,Upward Trend,Stationary,Trend Change per Year: +4,A,2,10,A positive annual change indicates an upward trend.

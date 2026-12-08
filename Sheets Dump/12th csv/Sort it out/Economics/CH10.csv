@@ -1,0 +1,39 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Regional Import Distribution,B,3,10,The geographical distribution of imports describes trade direction.
+2,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Imported Product Categories,A,1,10,Imported product categories describe trade composition.
+3,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Export Destination Countries,B,1,10,Export destination countries identify the direction of trade.
+4,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Exported Service Types,A,3,10,The types of exported services form part of trade composition.
+5,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Petroleum Import Share,A,3,10,Petroleum's share of imports measures trade composition.
+6,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Engineering Export Share,A,2,10,The engineering sector's export share describes trade composition.
+7,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Trading Partner Rankings,B,3,10,Trading partner rankings describe trade direction by country.
+8,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Regional Export Shares,B,3,10,Regional export shares describe the geographical distribution of exports.
+9,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Overseas Trading Partners,B,1,10,Overseas trading partners determine the direction of trade.
+10,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Garment Share of Exports,A,2,10,The garment share measures the commodity composition of exports.
+11,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Commodity Mix,A,1,10,The commodity mix describes the composition of traded goods.
+12,Economics,Foreign Trade of India,SORT-001,composition_direction,Trade Composition,Trade Direction,Import Source Nations,B,2,10,Import source nations identify the geographical origin of trade.
+13,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Unprocessed Foodgrains,B,2,10,Unprocessed foodgrains are primary agricultural products.
+14,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Readymade Clothing,A,1,10,Readymade clothing is manufactured from textiles.
+15,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Unprocessed Cashew Nuts,B,3,10,Unprocessed cashew nuts are primary agricultural products.
+16,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Automobile Components,A,2,10,Automobile components are manufactured engineering products.
+17,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Cotton Yarn,A,3,10,Cotton yarn is manufactured by processing cotton fibres.
+18,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Crude Petroleum,B,3,10,Crude petroleum is an unrefined primary resource.
+19,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Oilseeds,B,2,10,Oilseeds are primary agricultural products.
+20,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Refined Petroleum Products,A,3,10,Petroleum refinery products are manufactured through processing petroleum.
+21,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Unprocessed Tea Leaves,B,3,10,Unprocessed tea leaves are primary agricultural produce.
+22,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Computer Hardware,A,1,10,Computer hardware is a manufactured electronic product.
+23,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Iron Ore,B,2,10,Iron ore is a primary mineral product.
+24,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Raw Jute,B,1,10,Raw jute is a primary agricultural fibre.
+25,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Electrical Equipment,A,2,10,Electrical equipment is produced through manufacturing.
+26,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Leather Articles,A,2,10,Leather manufactures are processed products made from leather.
+27,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Industrial Machinery,A,1,10,Industrial machinery is manufactured equipment.
+28,Economics,Foreign Trade of India,SORT-002,manufactured_primary,Manufactured Goods,Primary Products,Raw Cotton,B,1,10,Raw cotton is an agricultural primary product.
+29,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Interstate Goods Sales,A,1,10,Interstate goods sales within one nation constitute internal trade.
+30,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Intracity Goods Sales,A,3,10,Intracity goods sales within one nation constitute internal trade.
+31,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Same-country Retail Sales,A,1,10,Domestic retail transactions occur within the same country.
+32,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Services Sold Abroad,B,3,10,Services sold abroad constitute foreign trade.
+33,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Cross-border Machinery Sales,B,1,10,Cross-border machinery sales constitute foreign trade.
+34,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Within-country Service Sales,A,2,10,Service purchases within one country constitute internal trade.
+35,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Intercountry Commodity Exchange,B,1,10,Commodity exchange between countries constitutes foreign trade.
+36,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Intrastate Wholesale Sales,A,2,10,Intrastate wholesale sales occur within national boundaries.
+37,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,International Service Purchases,B,2,10,Service purchases between countries constitute foreign trade.
+38,Economics,Foreign Trade of India,SORT-003,internal_foreign,Internal Trade,Foreign Trade,Overseas Garment Sales,B,2,10,Goods sold to buyers in another country constitute foreign trade.

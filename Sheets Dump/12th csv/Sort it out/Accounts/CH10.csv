@@ -1,0 +1,153 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Digital transaction records,B,1,3,Computerized accounting stores business transactions digitally.
+2,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Hand-prepared statements,A,1,3,Manual accounting prepares financial statements manually.
+3,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Physical journals,A,1,3,Manual accounting keeps journals in physical registers.
+4,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Automatic ledger posting,B,1,3,Computerized accounting posts entered vouchers to ledgers automatically.
+5,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Software-generated reports,B,1,3,Computerized accounting generates reports using software.
+6,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Manual balance carryforward,A,2,5,Manual accounting carries balances into the next year by hand.
+7,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Hand-calculated balances,A,1,3,Manual accounting requires calculating ledger balances by hand.
+8,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Hand-posted adjustments,A,2,5,Manual accounting posts adjustment entries individually.
+9,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Auto-updated statements,B,2,5,Computerized accounting updates financial statements after voucher entries.
+10,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Calculated account balances,B,1,3,Computerized accounting calculates ledger balances automatically.
+11,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Handwritten ledgers,A,1,3,Manual accounting maintains ledger accounts in registers.
+12,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Journal-based posting,A,2,5,Manual accounting posts entries from journals to ledgers manually.
+13,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Automatic year-end carryforward,B,2,5,Computerized accounting carries balances forward automatically.
+14,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Manual trial balance,A,1,3,Manual accounting collects ledger balances into a trial balance by hand.
+15,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Instant trial balance,B,1,3,Computerized accounting produces the trial balance automatically.
+16,Book-Keeping and Accountancy,Computer in Accounting,SORT-001,Accounting Process,Manual Accounting,Computerized Accounting,Single-entry data storage,B,2,5,Computerized accounting stores financial records after one entry.
+17,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Customized application,A,2,5,A customized application is software modified for user requirements.
+18,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,External storage device,B,2,5,An external storage device is physical equipment used for backups.
+19,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Disk drive,B,1,3,A disk drive is electronic equipment.
+20,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Inventory management application,A,2,5,An inventory management application is a program integrated with accounting.
+21,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Network connections,B,2,5,A network links computer equipment for information sharing.
+22,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Transaction editing program,A,2,5,Software edits transaction data.
+23,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Data storage program,A,2,5,Software stores accounting transactions and data.
+24,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Server computer,B,2,5,A server is a physical computer storing programs and data.
+25,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Report generation program,A,1,3,Software generates accounting reports.
+26,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Monitor,B,1,3,A monitor is physical computer equipment.
+27,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Accounting program,A,1,3,An accounting program directs a computer to perform accounting tasks.
+28,Book-Keeping and Accountancy,Computer in Accounting,SORT-002,System Component,Software,Hardware,Printer,B,1,3,A printer is a physical output device.
+29,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Transaction date,A,2,5,A transaction date is required input information.
+30,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Creditors statement,B,2,5,A creditors statement is an output report.
+31,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Balance sheet,B,1,3,A balance sheet is a generated financial report.
+32,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Income statement,B,1,3,An income statement is an accounting output report.
+33,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Voucher details,A,2,5,Voucher details are entered into the system for recording.
+34,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Debtors statement,B,2,5,A debtors statement is an output report.
+35,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Bank deposit slip,A,1,3,A bank deposit slip supplies accounting input data.
+36,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Account number,A,2,5,An account number is critical information for transaction input.
+37,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Purchase order,A,1,3,A purchase order is a source document used for input.
+38,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Inventory report,B,2,5,An inventory report is an output for decision making.
+39,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Sales receipt,A,1,3,A sales receipt is a source document supplying input data.
+40,Book-Keeping and Accountancy,Computer in Accounting,SORT-003,Accounting Information,Input,Output,Trial balance,B,1,3,A trial balance is a report generated from recorded transactions.
+41,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Better data secrecy,A,2,5,Customized software can maintain better data secrecy.
+42,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Added software contents,A,2,5,Customization can add to software contents.
+43,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Relatively low secrecy,B,2,5,Ready-to-use software has relatively low data secrecy.
+44,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Little system linking,B,2,5,Ready-to-use software offers little linkage with other information systems.
+45,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Vendor modifications,A,1,3,Customized software involves modifications made for user requirements.
+46,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Simple user training,B,1,3,Ready-to-use software has simple training needs.
+47,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Limited users,B,1,3,Ready-to-use software supports a limited number of users.
+48,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Specified user authentication,A,2,5,Customized software can provide user authentication for specified users.
+49,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Low installation cost,B,1,3,Ready-to-use software generally has low installation costs.
+50,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Small transaction volume,B,1,3,Ready-to-use software suits businesses with few transactions.
+51,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Medium business suitability,A,1,3,Customized software suits medium and large businesses.
+52,Book-Keeping and Accountancy,Computer in Accounting,SORT-004,Software Feature,Customized,Ready-to-Use,Higher maintenance cost,A,2,5,Customized software has relatively high maintenance costs.
+53,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Core management information,B,2,5,Tailored software forms an important part of organizational management information systems.
+54,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Vendor customization fees,A,2,5,Customized software incurs vendor fees for modifications.
+55,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Higher training costs,A,2,5,Customized software has high user training costs.
+56,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Scattered business locations,B,1,3,Tailored software suits geographically scattered business locations.
+57,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Specialized user training,B,1,3,Tailored software requires specialized user training.
+58,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Modified standard package,A,1,3,Customized software modifies a standardized package for special requirements.
+59,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Linked information systems,A,1,3,Customized software can link with other information systems.
+60,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Robust authenticity checks,B,1,3,Tailored software offers robust authenticity checks.
+61,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Organization-specific design,B,1,3,Tailored software is designed for specific organizational requirements.
+62,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Added package options,A,2,5,Customized software can add features to existing software.
+63,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Specified user count,A,2,5,Customization provides for a specified number of users.
+64,Book-Keeping and Accountancy,Computer in Accounting,SORT-005,Software Feature,Customized,Tailored,Highly flexible user count,B,2,5,Tailored software offers high flexibility in user numbers.
+65,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Specific organization requirements,A,2,5,Tailored software is designed around specific organizational requirements.
+66,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Few software users,B,1,3,Ready-to-use software has a limited number of users.
+67,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Specialist training,A,1,3,Tailored software requires specialized training.
+68,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Low secrecy level,B,2,5,Ready-to-use software has relatively low secrecy.
+69,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Easy to learn,B,1,3,Ready-to-use software is relatively easy to learn.
+70,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Robust secrecy checks,A,1,3,Tailored software provides robust secrecy checks.
+71,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Multiple dispersed sites,A,1,3,Tailored software suits geographically scattered locations.
+72,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Flexible user numbers,A,2,5,Tailored software accommodates flexible user numbers.
+73,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Minimal installation expense,B,2,5,Ready-to-use software generally costs less to install.
+74,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Few transactions,B,1,3,Ready-to-use software suits low transaction volumes.
+75,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Large enterprise design,A,2,5,Tailored software is generally used by large business organizations.
+76,Book-Keeping and Accountancy,Computer in Accounting,SORT-006,Software Feature,Tailored,Ready-to-Use,Simple training needs,B,1,3,Ready-to-use software needs simple user training.
+77,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Cracked copy,B,1,3,Pirated software is a cracked software copy.
+78,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Statutory updates,A,2,5,Legal accounting software can be updated for statutory changes.
+79,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Permitted transactions,A,1,3,Legal software is recommended for accounting transactions.
+80,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Nearly complete functionality,B,3,10,Pirated software can be nearly fully functional despite being illegal.
+81,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Illegal usage,B,1,3,Using pirated accounting software is illegal.
+82,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Authorized full functionality,A,2,5,Legal software is fully functional and authorized.
+83,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Unsafe accounting data,B,2,5,Pirated software presents risks to data safety.
+84,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Unauthorized cracked program,B,2,5,A cracked program used illegally is pirated software.
+85,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Lawful usage,A,1,3,Legal software may be used lawfully.
+86,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Safe accounting use,A,1,3,Legal accounting software is described as safe.
+87,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Data corruption risk,B,1,3,Pirated software may corrupt accounting data.
+88,Book-Keeping and Accountancy,Computer in Accounting,SORT-007,Software Status,Legal Software,Pirated Software,Compliant tax changes,A,2,5,Legal software can receive updates for changes such as GST.
+89,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Cash-to-cash transfer,B,2,5,A transfer between cash accounts uses a contra voucher.
+90,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Bank-to-bank transfer,B,1,3,A transfer between banks is recorded by a contra voucher.
+91,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Bank expense paid,A,1,3,A payment made through a bank uses a payment voucher.
+92,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Expense settled by bank,A,2,5,A payment voucher records bank payments.
+93,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Cash expense paid,A,1,3,A cash payment is recorded using a payment voucher.
+94,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Cash deposited in bank,B,1,3,A cash deposit into a bank is entered using a contra voucher.
+95,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Cash withdrawn from bank,B,1,3,Cash withdrawn from a bank is a contra transaction.
+96,Book-Keeping and Accountancy,Computer in Accounting,SORT-008,Voucher Transaction,Payment,Contra,Expense settled in cash,A,2,5,A payment voucher records cash payments.
+97,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Bank funds paid,B,1,3,A bank payment is entered using a payment voucher.
+98,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Cash received,A,1,3,Cash received is entered using a receipt voucher.
+99,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Cash paid,B,1,3,A cash payment is entered using a payment voucher.
+100,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Cash inflow recorded,A,2,5,A cash receipt is recorded in a receipt voucher.
+101,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Cash outflow recorded,B,2,5,Payment vouchers record payments made in cash.
+102,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Bank outflow recorded,B,2,5,Payment vouchers record payments made through banks.
+103,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Funds received by bank,A,1,3,Money received through a bank is entered using a receipt voucher.
+104,Book-Keeping and Accountancy,Computer in Accounting,SORT-009,Voucher Transaction,Receipt,Payment,Bank inflow recorded,A,2,5,A bank receipt is recorded in a receipt voucher.
+105,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Noncash transfer entry,B,2,5,A journal voucher is used for non-cash transfer entries.
+106,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Fixed asset credit purchase,B,2,5,A fixed asset purchased on credit is recorded using a journal voucher.
+107,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Voucher-mode goods sold,A,2,5,Sales transactions can be entered in voucher mode.
+108,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Cash goods sold,A,1,3,A sales voucher records cash sales.
+109,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Invoice-mode goods sold,A,2,5,A sales voucher can be entered in invoice mode.
+110,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Provision entry,B,1,3,A journal voucher records provisions.
+111,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Depreciation entry,B,1,3,A journal voucher records non-cash depreciation.
+112,Book-Keeping and Accountancy,Computer in Accounting,SORT-010,Voucher Transaction,Sales,Journal,Credit goods sold,A,1,3,A sales voucher records credit sales.
+113,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods bought on credit,B,2,5,Goods bought on credit are entered through a purchase voucher.
+114,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods sold on account,A,1,3,Sales vouchers record credit sales.
+115,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods acquired on account,B,1,3,Purchase vouchers record credit purchases.
+116,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods sold immediately,A,1,3,Sales vouchers record cash sales.
+117,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods bought for cash,B,2,5,Goods bought for cash are entered through a purchase voucher.
+118,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Immediate goods acquisition,B,1,3,Purchase vouchers record cash purchases.
+119,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods sold on credit,A,2,5,Goods sold on credit are entered through a sales voucher.
+120,Book-Keeping and Accountancy,Computer in Accounting,SORT-011,Voucher Transaction,Sales,Purchase,Goods sold for cash,A,2,5,Goods sold for cash are entered through a sales voucher.
+121,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Amounts owed,A,2,5,Liabilities are grouped on the credit side in the accounting diagram.
+122,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Resources owned,B,2,5,Assets are grouped on the debit side in the accounting diagram.
+123,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Business earnings,A,2,5,Income is grouped on the credit side in the accounting diagram.
+124,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Expenditure group,B,1,3,Expenditure appears under the debit side in the ledger grouping diagram.
+125,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Business expenses,B,2,5,Expenditure is grouped on the debit side in the accounting diagram.
+126,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Income group,A,1,3,Income appears under the credit side in the ledger grouping diagram.
+127,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Asset group,B,1,3,Assets appear under the debit side in the ledger grouping diagram.
+128,Book-Keeping and Accountancy,Computer in Accounting,SORT-012,Ledger Group,Credit,Debit,Liability group,A,1,3,Liabilities appear under the credit side in the ledger grouping diagram.
+129,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Few feature restrictions,B,1,3,Demo software has a few restrictions.
+130,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Unrestricted full functionality,A,1,3,Legal software is described as fully functional without restrictions.
+131,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Demonstration purpose,B,1,3,Demo software is intended for demonstration.
+132,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Authorized regular use,A,2,5,Legal software is suitable for regular accounting use.
+133,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Safe licensed operation,A,1,3,Legal accounting software is safe for business use.
+134,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Trial feature access,B,2,5,Demo software provides access to major features for demonstration.
+135,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Major features available,B,3,10,Demo software offers major features but retains some restrictions.
+136,Book-Keeping and Accountancy,Computer in Accounting,SORT-013,Software Status,Legal Software,Demo Software,Statutory change updates,A,2,5,Legal software can be updated for statutory changes.
+137,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Major feature preview,B,2,5,Demo software provides major features for demonstration.
+138,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Restricted demonstration use,B,2,5,Demo software has restrictions for demonstration use.
+139,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Data safety risk,A,1,3,Pirated software risks data safety.
+140,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Limited feature restrictions,B,1,3,Demo software has a few restrictions.
+141,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Demonstration access,B,1,3,Demo software is used for demonstration.
+142,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Potential data corruption,A,2,5,Pirated accounting software may corrupt data.
+143,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Cracked functionality,A,1,3,Pirated software is cracked and nearly fully functional.
+144,Book-Keeping and Accountancy,Computer in Accounting,SORT-014,Software Status,Pirated Software,Demo Software,Unlawful operation,A,1,3,Pirated software is illegal to use.
+145,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Incoming cash funds,B,2,5,Receipt vouchers record cash receipts.
+146,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Money received by bank,B,1,3,Bank receipts are recorded using a receipt voucher.
+147,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Cash moved to bank,A,1,3,Moving cash to a bank is a contra transaction.
+148,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Cash collection,B,1,3,Cash received is entered in a receipt voucher.
+149,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Transfer between banks,A,2,5,Transfers between banks are recorded as contra transactions.
+150,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Transfer between cash accounts,A,2,5,Transfers between cash accounts are contra transactions.
+151,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Incoming bank funds,B,2,5,Receipt vouchers record bank receipts.
+152,Book-Keeping and Accountancy,Computer in Accounting,SORT-015,Voucher Transaction,Contra,Receipt,Bank cash withdrawal,A,1,3,Withdrawing cash from a bank uses a contra voucher.
