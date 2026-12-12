@@ -1,0 +1,75 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Covariance = −7,A,3,10,Negative covariance gives negative correlation.
+2,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Downward Linear Trend,A,1,10,A downward linear trend indicates negative correlation.
+3,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,"X: 2,4,6; Y: 1,3,5",B,3,10,"Both sets increase together, giving positive correlation."
+4,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Y=3X−8,B,3,10,The increasing linear relationship has positive correlation.
+5,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Opposite Movement,A,1,10,Opposite movement indicates negative correlation.
+6,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Falling Output with Falling Input,B,2,10,Both quantities decreasing together indicates positive correlation.
+7,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Upward Linear Trend,B,1,10,An upward linear trend indicates positive correlation.
+8,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Same-Direction Movement,B,1,10,Same-direction movement indicates positive correlation.
+9,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,"X: 1,2,3; Y: 9,6,3",A,3,10,"As X increases, Y decreases, giving negative correlation."
+10,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Falling Output with Rising Input,A,2,10,Opposite changes indicate negative correlation.
+11,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Covariance = 11,B,3,10,Positive covariance gives positive correlation.
+12,Mathematics & Statistics Part 2,Linear Regression,SORT-001,negative_positive_corr,Negative Correlation,Positive Correlation,Y=12−2X,A,3,10,This decreasing linear relationship has negative correlation.
+13,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Unknown Output,A,2,10,The dependent variable is the output being predicted.
+14,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Quantity Being Forecast,A,1,10,The forecast quantity is the dependent variable.
+15,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Quantity Multiplied by Slope,B,3,10,The slope multiplies the independent variable in the prediction equation.
+16,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Given Value for Forecasting,B,2,10,The given input is the independent variable.
+17,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Variable Supplying Slope Denominator,B,3,10,The regression coefficient divides covariance by the independent variable variance.
+18,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Quantity with Prediction Error,A,3,10,Residuals measure errors in predicting the dependent variable.
+19,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Specified Input,B,1,10,The independent variable supplies the known input.
+20,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Variable with Predicted Values,A,3,10,The dependent variable receives predicted values.
+21,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Predictor,B,1,10,A predictor is an independent variable.
+22,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Response,A,1,10,The response is the dependent variable.
+23,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Target of Fitted Equation,A,2,10,The dependent variable is the target of the fitted equation.
+24,Mathematics & Statistics Part 2,Linear Regression,SORT-002,dependent_independent,Dependent Variable,Independent Variable,Explanatory Quantity,B,2,10,An explanatory quantity is an independent variable.
+25,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Symmetric Standardized Association,A,3,10,Correlation is symmetric between the two variables.
+26,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Least Squares Line Fitting,B,2,10,Regression analysis uses least squares to fit a line.
+27,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Covariance Divided by Input Variance,B,3,10,This ratio gives the regression coefficient.
+28,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Strength of Linear Association,A,1,10,Correlation analysis measures association strength.
+29,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Covariance / (σX × σY),A,3,10,Dividing covariance by both standard deviations gives correlation.
+30,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Minimizing Squared Forecast Errors,B,2,10,Least squares regression minimizes squared prediction errors.
+31,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Fitting a Prediction Equation,B,1,10,Regression analysis fits a prediction equation.
+32,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Estimating Output from Known Input,B,1,10,Regression analysis predicts output from known input.
+33,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Coefficient Bounded by ±1,A,3,10,The correlation coefficient lies between minus one and one.
+34,Mathematics & Statistics Part 2,Linear Regression,SORT-003,correlation_regression,Correlation Analysis,Regression Analysis,Direction of Association,A,1,10,Correlation analysis measures the direction of association.
+35,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Output=2u+3v,B,3,10,Two input variables enter the model.
+36,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Bivariate Linear Model,A,2,10,Simple linear regression relates two variables.
+37,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Single Explanatory Quantity,A,1,10,Simple regression uses one explanatory variable.
+38,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Output=8+u−v+w,B,3,10,Three distinct inputs enter the model.
+39,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Four Slope Parameters,B,2,10,Four slope parameters represent four predictors.
+40,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Several Explanatory Quantities,B,1,10,Multiple regression uses several explanatory variables.
+41,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Output=7+3u,A,3,10,Only u contributes as an input.
+42,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,"Three Inputs, One Output",B,1,10,Multiple regression uses three predictors here.
+43,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Output=9−u,A,3,10,The model uses one input.
+44,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,"One Input, One Output",A,1,10,Simple regression has one input variable.
+45,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,Joint Effect of Two Inputs,B,2,10,Multiple regression incorporates two input variables.
+46,Mathematics & Statistics Part 2,Linear Regression,SORT-004,simple_multiple,Simple Regression,Multiple Regression,One Slope Parameter,A,2,10,Simple linear regression has one slope parameter.
+47,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: −2, −3",B,3,10,Their product exceeds one despite matching signs.
+48,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: −1/2, 1/4",B,2,10,Regression coefficients cannot have opposite signs.
+49,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 3, 1/3",A,3,10,"The product equals one, which permits perfect correlation."
+50,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 0, 2",B,3,10,"If either regression coefficient is zero, both must vanish."
+51,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 1, 2",B,3,10,"The product is two, exceeding the maximum squared correlation."
+52,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: −2, −1/4",A,3,10,Both signs match and the product is one half.
+53,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 1/2, 1/2",A,2,10,The coefficients have matching signs and product below one.
+54,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 2, 3",B,1,10,"The product exceeds one, which is impossible."
+55,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: 0, 0",A,1,10,Both regression coefficients vanish when correlation is zero.
+56,Mathematics & Statistics Part 2,Linear Regression,SORT-005,valid_invalid_coefficients,Valid Coefficients,Invalid Coefficients,"Coefficients: −1, −1",A,3,10,Both coefficients can equal minus one.
+57,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,X→4X,B,3,10,Multiplication by four changes the scale.
+58,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Subtracting Fixed Baseline,A,2,10,Subtracting a fixed baseline changes the origin.
+59,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Uniform Multiplicative Resizing,B,1,10,Multiplication changes the scale.
+60,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Coefficients Unchanged by Translation,A,3,10,Translation leaves regression coefficients unchanged.
+61,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Uniform Additive Shift,A,1,10,Adding a constant changes the origin.
+62,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Reversing One Coordinate Axis,B,3,10,Multiplication by minus one changes the scale.
+63,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,"X→X/2, Y→3Y",B,3,10,Both variables undergo multiplicative rescaling.
+64,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,"X→X−3, Y→Y+7",A,3,10,Both variables undergo additive shifts.
+65,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,Division by Nonunit Constant,B,2,10,Division by a nonunit constant changes the scale.
+66,Mathematics & Statistics Part 2,Linear Regression,SORT-006,origin_scale,Change of Origin,Change of Scale,X→X+8,A,3,10,Adding eight shifts the origin.
+67,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Output Change per Input Unit,B,1,10,The slope measures output change per input unit.
+68,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Y=8−3X; X Multiplier,B,3,10,The multiplier minus three is the slope.
+69,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Baseline Level of Prediction,A,2,10,The intercept sets the baseline prediction.
+70,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Rate of Fitted Line Increase,B,2,10,The slope determines the rate of increase.
+71,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Covariance Over Input Variance,B,3,10,Covariance divided by input variance gives the slope in prediction coordinates.
+72,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Y=6+2X; Constant,A,3,10,The constant six is the intercept.
+73,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Constant Term of Fitted Line,A,2,10,The constant term is the intercept.
+74,Mathematics & Statistics Part 2,Linear Regression,SORT-007,intercept_slope,Intercept,Slope,Output at Zero Input,A,1,10,The intercept is the output at zero input.

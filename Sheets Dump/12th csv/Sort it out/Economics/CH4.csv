@@ -1,0 +1,64 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Price-Dependent Sale Quantity,B,3,10,Supply varies with the price at which goods are offered.
+2,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Goods Available at Noon,A,3,10,Stock measures goods available at a particular instant.
+3,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Monthly Sale Offers,B,2,10,Supply is a flow measured over a period such as a month.
+4,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Quantity Offered at ₹12,B,2,10,Supply relates the quantity offered for sale to its price.
+5,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Fixed Available Quantity,A,3,10,Stock is fixed at a particular point in time.
+6,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Potential Sale Quantity,A,2,10,Stock represents the quantity potentially available for sale.
+7,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Weekly Market Offerings,B,1,10,Supply measures goods offered for sale over a week.
+8,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Entire Available Inventory,A,1,10,Stock includes the entire quantity available for sale.
+9,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Willing and Able Offerings,B,3,10,Supply requires willingness and ability to offer goods for sale.
+10,Economics,Supply Analysis,SORT-001,stock_supply,Stock,Supply,Source of Market Offerings,A,3,10,Stock provides the goods from which sellers make market offerings.
+11,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Stable Weather Conditions,A,2,10,Unchanged weather conditions are assumed under the law of supply.
+12,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Stable Alternative Goods Prices,A,3,10,The law of supply assumes unchanged prices of other goods.
+13,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Backward-Bending Labour Curve,B,3,10,Backward-bending labour supply contradicts the usual positive price and quantity relationship.
+14,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Urgent Cash Requirement,B,2,10,Urgent cash requirements may force sellers to sell below market prices.
+15,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,No Expected Price Changes,A,3,10,The law of supply assumes sellers anticipate no future price changes.
+16,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Rare Goods,B,1,10,Rare goods have supply that cannot respond to rising prices.
+17,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Constant Transport Costs,A,2,10,The law of supply assumes constant transport costs.
+18,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Seasonal Agricultural Production,B,3,10,Seasonal agricultural production limits the response of supply to higher prices.
+19,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Perishable Goods,B,1,10,Perishable goods may be offered in greater quantities at lower prices to avoid losses.
+20,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Unchanged Tax Policy,A,3,10,Constant government policy is assumed under the law of supply.
+21,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Stable Production Techniques,A,2,10,The law of supply assumes unchanged production techniques.
+22,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Leisure Preference at High Wages,B,3,10,Workers may choose leisure over additional work when wages rise sufficiently.
+23,Economics,Supply Analysis,SORT-002,assumptions_exceptions,Assumptions,Exceptions,Unchanged Production Costs,A,1,10,Constant production costs are assumed under the law of supply.
+24,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Land Expenditure,A,3,10,Land expenditure belongs to fixed production cost.
+25,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Sales Proceeds ÷ Units Sold,B,3,10,Dividing sales proceeds by units sold gives average revenue.
+26,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Fuel Expenses,A,2,10,Fuel expenses form part of variable production cost.
+27,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Income From Commodity Sales,B,1,10,Income from commodity sales constitutes revenue.
+28,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Labour Payments,A,1,10,Labour payments are expenditure on production inputs.
+29,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Receipts per Unit Sold,B,2,10,Receipts per unit sold represent average revenue.
+30,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Extra Sale Receipts,B,3,10,Additional receipts from selling another unit represent marginal revenue.
+31,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Gross Sales Proceeds,B,1,10,Gross sales proceeds constitute total revenue.
+32,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Expenditure on Machinery,A,2,10,Machinery expenditure belongs to fixed production cost.
+33,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Payments for Raw Materials,A,1,10,Payments for raw materials form part of production cost.
+34,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Power Expenses,A,3,10,Power expenses are incurred on variable production factors.
+35,Economics,Supply Analysis,SORT-003,cost_revenue,Cost,Revenue,Price × Quantity Sold,B,3,10,Multiplying selling price by quantity sold gives total revenue.
+36,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,"Higher Price, More Offered",A,3,10,"With other determinants constant, higher prices cause expansion of supply."
+37,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Changed Taxation Policy,B,3,10,Changed taxation policy affects supply independently of the selling price.
+38,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Own-Price Rise Alone,A,1,10,A rise in selling price alone causes expansion along the existing supply curve.
+39,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Improved Production Technique,B,2,10,Improved production techniques shift the supply curve outward at unchanged prices.
+40,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,"Lower Price, Less Offered",A,3,10,"With other determinants constant, lower prices cause contraction of supply."
+41,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Shift of Entire Curve,B,1,10,Changes in supply involve shifting the entire supply curve.
+42,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Movement Along Existing Curve,A,2,10,Variations occur through movement along an unchanged supply curve.
+43,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Altered Future Price Expectations,B,3,10,Altered price expectations affect current supply independently of current selling prices.
+44,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Rising Factor Prices,B,3,10,Rising factor prices shift the supply curve inward at unchanged selling prices.
+45,Economics,Supply Analysis,SORT-004,variation_change,Variations in Supply,Changes in Supply,Own-Price Fall Alone,A,1,10,A fall in selling price alone causes contraction along the existing supply curve.
+46,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Improved Power Facilities,B,3,10,Improved power facilities support production and increase supply.
+47,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Favourable Climate,B,1,10,Favourable climatic conditions improve agricultural production and increase supply.
+48,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Expected Price Rise,A,3,10,Expectations of higher future prices encourage withholding goods and decrease current supply.
+49,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Worker Strikes,A,2,10,Worker strikes disrupt production and decrease supply.
+50,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Power Shortages,A,3,10,Power shortages restrict production and decrease supply.
+51,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Lower Tax Rates,B,2,10,Lower tax rates encourage production and increase supply.
+52,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Higher Input Prices,A,2,10,Higher input prices raise production costs and decrease supply.
+53,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Expected Price Fall,B,3,10,Expectations of lower future prices encourage greater current supply.
+54,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Favourable Industrial Policy,B,3,10,Favourable industrial policy encourages production and increases supply.
+55,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Unfavourable Weather,A,1,10,Unfavourable weather reduces agricultural production and supply.
+56,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Cheaper Inputs,B,2,10,Cheaper inputs reduce production costs and increase supply.
+57,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Technological Upgradation,B,1,10,Technological upgradation improves production and increases supply.
+58,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Higher Tax Rates,A,2,10,Higher tax rates discourage production and decrease supply.
+59,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Flood Damage,A,3,10,Flood damage disrupts production and decreases supply.
+60,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Outdated Technology,A,1,10,Outdated technology restricts production and decreases supply.
+61,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Better Transport Facilities,B,3,10,Better transport facilities enable greater supply at unchanged prices.
+62,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Transport Shortages,A,3,10,Transport shortages restrict distribution and decrease supply.
+63,Economics,Supply Analysis,SORT-005,decrease_increase,Decrease in Supply,Increase in Supply,Good Monsoon,B,2,10,A good monsoon improves agricultural production and increases supply.

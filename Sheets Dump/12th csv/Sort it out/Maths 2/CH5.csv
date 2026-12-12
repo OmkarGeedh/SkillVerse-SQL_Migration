@@ -1,0 +1,81 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Money Purchasing Power Doubled,B,3,10,Doubling purchasing power corresponds to a halving of the price level.
+2,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Index of 101,A,3,10,An index just above 100 indicates a small price rise.
+3,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Index of 99,B,3,10,An index just below 100 indicates a small price fall.
+4,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Money Purchasing Power Halved,A,3,10,Halving purchasing power corresponds to a doubling of the price level.
+5,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Index of 108,A,1,10,An index of 108 indicates an 8% price rise.
+6,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Unit Rate: ₹4 → ₹7,A,2,10,The unit price rises from 4 to 7.
+7,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Unit Rate: ₹9 → ₹5,B,2,10,The unit price falls from 9 to 5.
+8,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Total Halved,B,2,10,Halving the price total produces an index of 50.
+9,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Total Doubled,A,2,10,Doubling the price total produces an index of 200.
+10,Mathematics & Statistics Part 2,Index Numbers,SORT-001,rise_fall_prices,Price Rise,Price Fall,Price Index of 92,B,1,10,An index of 92 indicates an 8% price fall.
+11,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Unit Rate: ₹8 → ₹6,B,3,10,The price index is 75 because the unit rate falls from 8 to 6.
+12,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Sum of Commodity Worths Compared,A,3,10,A value index compares aggregate monetary values.
+13,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Change in Total Sales Revenue,A,1,10,A value index compares total monetary sales values.
+14,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Unit Rate × Units Sold Compared,A,2,10,A value index compares products of price and quantity.
+15,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Inflation Measurement,B,2,10,A price index measures changes in the general price level.
+16,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Retail Rates for Consumer Basket,B,3,10,A consumer price index measures changes in retail prices for a consumer class.
+17,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Sales: ₹3×4 → ₹4×3,A,3,10,The value index is 100 because both sales totals equal 12.
+18,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Combined Rate and Volume Change,A,3,10,A value index incorporates changes in both price and quantity.
+19,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Change in Unit Selling Rates,B,1,10,A price index tracks changes in selling rates per unit.
+20,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Sum of Unit Rates Compared,B,3,10,A simple price index compares sums of unit prices.
+21,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Total Monetary Output Compared,A,2,10,A value index compares the monetary worth of production.
+22,Mathematics & Statistics Part 2,Index Numbers,SORT-002,value_price,Value Index,Price Index,Rupees per Litre Over Time,B,2,10,A price index compares monetary rates per litre.
+23,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Unadjusted Physical Amounts Summed,A,2,10,The simple aggregate quantity index sums quantities directly.
+24,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Raw Unit Rates Summed,A,2,10,The simple aggregate price index sums prices without importance factors.
+25,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Laspeyre’s Method,B,1,10,Laspeyre’s method uses base year quantities as weights.
+26,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Commodity Importance Ignored,A,3,10,The simple aggregate method does not distinguish commodities by relative importance.
+27,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Walsh’s Method,B,3,10,Walsh’s method uses geometric means of quantities as weights.
+28,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Equal Importance for Every Commodity,A,1,10,The simple aggregate method treats all commodities as equally important.
+29,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Marshall-Edgeworth’s Method,B,3,10,Marshall-Edgeworth’s method uses sums of quantities as weights.
+30,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Different Importance Factors Applied,B,3,10,The weighted aggregate method accounts for differing commodity importance.
+31,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Ratio of Unweighted Price Totals,A,3,10,The simple aggregate price index compares unweighted price totals.
+32,Mathematics & Statistics Part 2,Index Numbers,SORT-003,simple_weighted_aggregate,Simple Aggregate,Weighted Aggregate,Paasche’s Method,B,1,10,Paasche’s method uses current year quantities as weights.
+33,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,"Indices 2, 8; Result 5",B,3,10,Dorbish-Bowley’s method gives the arithmetic mean of 2 and 8.
+34,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Square Root of Index Product,A,2,10,Fisher’s method takes the square root of the product of both indices.
+35,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Half the Sum of Indices,B,2,10,Dorbish-Bowley’s method divides the sum of both indices by two.
+36,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Twice Result Equals Index Sum,B,3,10,Doubling Dorbish-Bowley’s index gives the sum of its component indices.
+37,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Squared Result Equals Index Product,A,3,10,Squaring Fisher’s index gives the product of its component indices.
+38,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,"Indices 4, 9; Result 6",A,3,10,"Fisher’s method gives the square root of 36, which is 6."
+39,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Arithmetic Mean of Component Indices,B,1,10,Dorbish-Bowley’s method takes the arithmetic mean of Laspeyre’s and Paasche’s indices.
+40,Mathematics & Statistics Part 2,Index Numbers,SORT-004,fisher_dorbish_bowley,Fisher’s Method,Dorbish-Bowley’s Method,Geometric Mean of Component Indices,A,1,10,Fisher’s method takes the geometric mean of Laspeyre’s and Paasche’s indices.
+41,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Period Represented by Denominator,B,3,10,The base period supplies the denominator in a simple index ratio.
+42,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Measured Year in 2026/2023,A,3,10,The current period in this comparison is 2026.
+43,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Period Represented by Numerator,A,3,10,The current period supplies the numerator in a simple index ratio.
+44,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Reference for Comparison,B,1,10,The base period provides the reference for comparisons.
+45,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Benchmark Normalised to 100,B,2,10,The base period is assigned an index of 100.
+46,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Reference Year in 2027/2024,B,3,10,The base period in this comparison is 2024.
+47,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Present Observation Year,A,2,10,The current period is the present observation period.
+48,Mathematics & Statistics Part 2,Index Numbers,SORT-005,current_base_period,Current Period,Base Period,Period Being Evaluated,A,1,10,The current period is the period being evaluated against the reference.
+49,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,2024/2022; 2025/2022,A,3,10,Both comparisons use 2022 as the fixed base year.
+50,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,Each Month Against Previous Month,B,2,10,The chain base method uses the preceding month as reference.
+51,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,2024/2023; 2025/2024,B,3,10,Each comparison uses its preceding year as the chain base.
+52,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,Rolling Comparison Denominator,B,3,10,The chain base method updates the reference period for successive comparisons.
+53,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,Unchanging Comparison Denominator,A,3,10,The fixed base method keeps the reference period unchanged.
+54,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,All Months Against January,A,2,10,The fixed base method compares each month with the same January reference.
+55,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,Same Reference Every Year,A,1,10,The fixed base method retains one reference year.
+56,Mathematics & Statistics Part 2,Index Numbers,SORT-006,fixed_chain_base,Fixed Base Method,Chain Base Method,Reference Updated Each Year,B,1,10,The chain base method changes the reference year.
+57,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Combined Rate and Volume Change,B,3,10,A value index incorporates changes in both price and quantity.
+58,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Output: 12 → 9 Units,A,3,10,The quantity index is 75 because output falls from 12 to 9 units.
+59,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Total Kilograms Purchased Compared,A,3,10,A quantity index compares amounts purchased in kilograms.
+60,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Total Monetary Output Compared,B,2,10,A value index compares the monetary worth of production.
+61,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Litres Consumed Over Time,A,2,10,A quantity index tracks changes in consumption volume.
+62,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Physical Output Without Monetary Rates,A,3,10,A quantity index measures physical output independently of prices.
+63,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Sum of Commodity Worths Compared,B,3,10,A value index compares aggregate monetary values.
+64,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Change in Units Produced,A,1,10,A quantity index measures changes in physical production.
+65,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Sales: ₹3×4 → ₹4×3,B,3,10,The value index is 100 because both sales totals equal 12.
+66,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Unit Rate × Units Sold Compared,B,2,10,A value index compares products of price and quantity.
+67,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Number of Goods Sold Compared,A,2,10,A quantity index compares physical sales volumes.
+68,Mathematics & Statistics Part 2,Index Numbers,SORT-007,quantity_value,Quantity Index,Value Index,Change in Total Sales Revenue,B,1,10,A value index compares total monetary sales values.
+69,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Retail Rates for Consumer Basket,A,3,10,A consumer price index measures changes in retail prices for a consumer class.
+70,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Physical Output Without Monetary Rates,B,3,10,A quantity index measures physical output independently of prices.
+71,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Change in Units Produced,B,1,10,A quantity index measures changes in physical production.
+72,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Sum of Unit Rates Compared,A,3,10,A simple price index compares sums of unit prices.
+73,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Litres Consumed Over Time,B,2,10,A quantity index tracks changes in consumption volume.
+74,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Number of Goods Sold Compared,B,2,10,A quantity index compares physical sales volumes.
+75,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Rupees per Litre Over Time,A,2,10,A price index compares monetary rates per litre.
+76,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Total Kilograms Purchased Compared,B,3,10,A quantity index compares amounts purchased in kilograms.
+77,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Change in Unit Selling Rates,A,1,10,A price index tracks changes in selling rates per unit.
+78,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Output: 12 → 9 Units,B,3,10,The quantity index is 75 because output falls from 12 to 9 units.
+79,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Inflation Measurement,A,2,10,A price index measures changes in the general price level.
+80,Mathematics & Statistics Part 2,Index Numbers,SORT-008,price_quantity,Price Index,Quantity Index,Unit Rate: ₹8 → ₹6,A,3,10,The price index is 75 because the unit rate falls from 8 to 6.

@@ -1,0 +1,37 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,∫ 3x^2 dx,B,3,10,Without limits the result is x^3 + C.
+2,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Primitive Function With Free Constant,B,2,10,The free constant characterizes an indefinite integral.
+3,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Unspecified Integration Endpoints,B,1,10,An indefinite integral has no specified integration limits.
+4,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,"∫[5,2] 1 dx",A,3,10,Reversed limits still define a definite integral.
+5,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,∫ 2 dx,B,3,10,Without limits the result is 2x + C.
+6,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Two Specified Integration Limits,A,1,10,Specified limits define a definite integral.
+7,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Antiderivative Endpoint Difference,A,2,10,A definite integral equals the difference of endpoint antiderivative values.
+8,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Family of Antiderivatives,B,1,10,An indefinite integral represents a family of antiderivatives.
+9,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,∫ 1/x dx,B,3,10,Without limits the result is log|x| + C.
+10,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,"∫[3,3] x dx",A,3,10,Identical limits give a definite integral of zero.
+11,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Antiderivative Plus Arbitrary Constant,B,2,10,The arbitrary constant represents the family of antiderivatives.
+12,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,"∫[1,4] 2 dx",A,3,10,The specified limits give the numerical value 6.
+13,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,"∫[0,2] 3x dx",A,3,10,Evaluating at the specified endpoints gives 6.
+14,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,"Integral Over [3, 7]",A,2,10,The interval specifies both integration limits.
+15,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,∫ 0 dx,B,3,10,Without limits the result is an arbitrary constant.
+16,Mathematics & Statistics Part 1,Definite Integration,SORT-001,definite_indefinite,Definite Integral,Indefinite Integral,Integral From 2 to 5,A,1,10,Both endpoints are specified.
+17,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,1/(2 + x^4),A,3,10,The denominator is unchanged under input negation.
+18,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x^3 + 2x,B,3,10,Both terms reverse sign when x is negated.
+19,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Constant Function 7,A,1,10,A nonzero constant is unchanged by negating the input.
+20,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Cube of Identity Function,B,2,10,Cubing opposite inputs produces opposite outputs.
+21,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Reciprocal of 1 + x^2,A,3,10,The denominator is unchanged when x is negated.
+22,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Nonzero Line Through Origin,B,1,10,Negating the input reverses the output sign.
+23,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Absolute Value of Input,A,2,10,Opposite inputs have equal absolute values.
+24,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Nonzero Polynomial Symmetric About Origin,B,1,10,Origin symmetry reverses the output when the input is negated.
+25,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x^2 + 3,A,3,10,Both terms are unchanged when x is negated.
+26,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Fifth Power of Input,B,2,10,The fifth power reverses sign when the input is negated.
+27,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x/(2 + x^2),B,3,10,Only the numerator reverses sign.
+28,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Fourth Power of Input,A,2,10,Raising opposite inputs to the fourth power gives equal values.
+29,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Negative of Identity Function,B,2,10,The negative identity reverses sign under input negation.
+30,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x(1 + x^2),B,3,10,The linear factor reverses sign while the other factor is unchanged.
+31,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x^7 − x,B,3,10,Both powers reverse sign under input negation.
+32,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Nonzero Function Symmetric About Y-axis,A,1,10,Reflection across the vertical axis preserves its values.
+33,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,Square of Identity Function,A,2,10,Squaring the input makes opposite inputs yield equal values.
+34,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x^3/(3 + x^4),B,3,10,The numerator reverses sign while the denominator remains unchanged.
+35,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,x^6 − x^2,A,3,10,Both powers are even.
+36,Mathematics & Statistics Part 1,Definite Integration,SORT-002,even_odd,Even Function,Odd Function,(x^3 + x)^2,A,3,10,The squared expression is unchanged when x is negated.

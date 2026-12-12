@@ -1,0 +1,81 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Derivative Over Its Function,A,2,10,The derivative divided by its function integrates to the logarithm of its absolute value.
+2,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Square of Variable,B,1,10,Integration increases the exponent from two to three.
+3,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ 6/(3x+8) dx,A,3,10,The primitive is twice the logarithm of the absolute denominator plus a constant.
+4,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Reciprocal of Linear Expression,A,2,10,The reciprocal of a linear expression integrates to a scaled logarithm.
+5,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ 4x(x^2+9)^3 dx,B,3,10,Substitution gives a fourth power primitive.
+6,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Reciprocal With Constant Multiplier,A,2,10,A constant multiplier preserves the logarithmic integration form.
+7,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ 8x dx,B,1,10,The primitive is 4x^2 plus a constant.
+8,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Cube of Linear Expression,B,2,10,The primitive has exponent four with an appropriate constant divisor.
+9,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Reciprocal of Variable,A,1,10,Integrating the reciprocal produces the logarithm of the absolute variable.
+10,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ x^3/x^4 dx,A,3,10,"Cancellation leaves the reciprocal of the variable, giving a logarithmic primitive."
+11,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ 7/x dx,A,1,10,The primitive is seven times the logarithm of the absolute variable plus a constant.
+12,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Reciprocal of Squared Variable,B,2,10,Integration changes exponent negative two to negative one.
+13,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ x^5/x^3 dx,B,3,10,"Cancellation leaves x^2, whose primitive is x^3/3 plus a constant."
+14,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,Square Root of Linear Expression,B,2,10,Integration increases the exponent from one half to three halves.
+15,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ x/(x^2+8) dx,A,3,10,"The numerator is half the denominator derivative, giving a logarithmic primitive."
+16,Mathematics & Statistics Part 1,Integration,SORT-001,log_power_integral,Logarithmic Integral,Power Integral,∫ 6/x^3 dx,B,3,10,The primitive is -3/x^2 plus a constant.
+17,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^2-8x,A,3,10,Factoring gives x and x-8 with different roots.
+18,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x-4)^3,B,1,10,The same linear factor occurs three times.
+19,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+6)(x-4),A,1,10,The two linear factors have different roots.
+20,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+6)^2,B,1,10,The same linear factor occurs twice.
+21,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^3+6x^2+9x,B,3,10,Factoring gives x(x+3)^2 with a repeated factor.
+22,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+3)(3x+1),A,3,10,The linear factors have different roots.
+23,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^2(x+7),B,2,10,The factor x occurs twice.
+24,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^2+7x+10,A,3,10,The factors are x+2 and x+5.
+25,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^2-49,A,3,10,Factoring gives two different linear factors.
+26,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+5)(2x+10),B,3,10,Both factors have the same root.
+27,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator 4x^2+4x+1,B,3,10,The polynomial is the square of 2x+1.
+28,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x(x+8),A,2,10,The roots zero and negative eight are distinct.
+29,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator x^2+12x+36,B,3,10,The polynomial is the square of x+6.
+30,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+2)(x+7)(x-5),A,2,10,All three linear factors have different roots.
+31,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (x+8)^2(x-3),B,2,10,The factor x+8 occurs twice.
+32,Mathematics & Statistics Part 1,Integration,SORT-002,distinct_repeated_factors,Distinct Linear Factors,Repeated Linear Factors,Denominator (2x+1)(x+4),A,2,10,The two linear factors have different roots.
+33,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Linear Over Linear,B,2,10,Equal polynomial degrees make the rational function improper.
+34,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x^2+8)/(x+6),B,3,10,The numerator degree is two and the denominator degree is one.
+35,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,1/(x^2+7),A,3,10,The constant numerator has lower degree than the quadratic denominator.
+36,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x^3+4)/(x^3+7),B,3,10,Equal cubic degrees make the rational function improper.
+37,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Quartic Over Quadratic,B,1,10,Degree four exceeds degree two.
+38,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Cubic Over Quintic,A,2,10,Degree three is less than degree five.
+39,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Linear Over Quartic,A,1,10,The numerator degree is smaller than the denominator degree.
+40,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Quadratic Over Cubic,A,2,10,Degree two is less than degree three.
+41,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x+9)^2/(x^2+3),B,3,10,Both polynomials have degree two.
+42,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(2x^2+1)/(x+4)^3,A,3,10,The denominator has degree three while the numerator has degree two.
+43,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x+8)/(x^3+2),A,3,10,The numerator degree is one and the denominator degree is three.
+44,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x^4+1)/(x^5+x),A,3,10,The leading powers give degrees four and five respectively.
+45,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,(x^5+x)/(x^4+2),B,3,10,The numerator degree exceeds the denominator degree by one.
+46,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Quadratic Over Constant,B,2,10,The numerator degree exceeds the zero denominator degree.
+47,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Constant Over Cubic,A,1,10,The numerator degree is zero and the denominator degree is three.
+48,Mathematics & Statistics Part 1,Integration,SORT-003,proper_improper,Proper Rational,Improper Rational,Cubic Over Linear,B,1,10,The numerator degree exceeds the denominator degree.
+49,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x-5)(x^2-6x+10),B,3,10,The quadratic factor equals (x-3)^2+1.
+50,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+7)(2x^2+3),B,2,10,The quadratic factor has no real zero.
+51,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+9)(x-6),A,1,10,The denominator consists entirely of linear factors.
+52,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+7)^2,A,1,10,The denominator is a repeated linear factor.
+53,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x(x^2+4),B,2,10,The quadratic factor is positive for every real variable.
+54,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x^2-10x+25,A,3,10,The denominator is the square of x-5.
+55,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x^2+9x+20,A,3,10,The denominator factors into x+4 and x+5.
+56,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x-3)(x^2-2x+5),B,3,10,The quadratic factor equals (x-1)^2+4.
+57,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+1)(x^2+4x+5),B,3,10,The quadratic factor equals (x+2)^2+1.
+58,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+2)(x^2+x+3),B,3,10,The quadratic factor has negative discriminant.
+59,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x^3-9x,A,3,10,"The denominator factors into x, x-3 and x+3."
+60,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x-6)(x^2+9),B,1,10,The quadratic factor cannot split into real linear factors.
+61,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x^2-64,A,3,10,The difference of squares splits into linear factors.
+62,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (x+4)(x^2+7),B,1,10,The quadratic factor has no real roots.
+63,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator x(x-8)(x+2),A,2,10,All denominator factors are linear.
+64,Mathematics & Statistics Part 1,Integration,SORT-004,linear_quadratic_factors,Linear Factors Only,Non Factorizable Quadratic,Denominator (3x+2)(x-7),A,2,10,Both denominator factors are linear.
+65,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,7^x,B,2,10,The fixed base seven is raised to the variable exponent.
+66,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,e^(4x+7),B,3,10,The natural base has a variable linear exponent.
+67,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,(x+6)^4,A,3,10,The exponent is fixed and the base is polynomial.
+68,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Cube Root of Quadratic,A,2,10,Taking a fixed root of a polynomial gives an algebraic function.
+69,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,5^(x-8),B,3,10,The fixed base five has a shifted variable exponent.
+70,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,(x^2+3)/(x+7),A,3,10,The quotient of two polynomials is algebraic.
+71,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,3^(-x),B,3,10,The fixed base three has a negative variable exponent.
+72,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Square Root of Variable,A,1,10,A square root is an algebraic function.
+73,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Scaled Natural Base Power,B,2,10,Constant multiplication preserves the exponential form.
+74,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Natural Base With Linear Exponent,B,1,10,A natural base raised to a linear exponent is exponential.
+75,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,1/(x^3+9),A,3,10,The reciprocal of a polynomial is algebraic.
+76,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Reciprocal of e^x,B,3,10,The reciprocal changes the sign of the exponent and remains exponential.
+77,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Fourth Power of Linear Expression,A,1,10,A fixed whole number power of a linear expression is algebraic.
+78,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,√(x^2+8),A,3,10,The radical of a polynomial is algebraic.
+79,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Reciprocal of Cubic Polynomial,A,2,10,A quotient of polynomials is algebraic.
+80,Mathematics & Statistics Part 1,Integration,SORT-005,algebraic_exponential,Algebraic Function,Exponential Function,Constant Base Raised to Variable,B,1,10,A fixed positive base other than one raised to a variable is exponential.

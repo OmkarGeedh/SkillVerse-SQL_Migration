@@ -1,0 +1,103 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Undistributed Company Profits,A,3,10,Undistributed company profits are included when aggregating factor incomes.
+2,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Capital Interest Received,A,2,10,Interest received for productive capital is counted as factor income.
+3,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Business Profit Earned,A,2,10,Business profit earned through production is counted as factor income.
+4,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,New Business Capital Spending,B,3,10,New capital spending by private businesses forms part of investment expenditure.
+5,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Self-Employment Earnings,A,3,10,Mixed income of self-employed producers is counted under the income method.
+6,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Household Food Spending,B,1,10,Household food spending is private final consumption expenditure.
+7,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Public Bridge Spending,B,3,10,Government spending on bridge construction forms part of investment expenditure.
+8,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Wages Received,A,1,10,Wages received by workers are counted as factor income.
+9,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Land Rent Received,A,1,10,Rent received by landowners is counted as factor income.
+10,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Household Medical Spending,B,2,10,Household medical spending is consumption expenditure on services.
+11,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Business Equipment Replacement,B,3,10,Replacement spending by private businesses forms part of investment expenditure.
+12,Economics,National Income,SORT-001,income_expenditure,Income Method,Expenditure Method,Household Transport Spending,B,2,10,Household transport spending is consumption expenditure on services.
+13,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Road Construction,A,1,10,Government road construction creates infrastructure and constitutes investment expenditure.
+14,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,National Defence Services,B,2,10,Government defence services constitute final consumption expenditure.
+15,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Bridge Construction,A,1,10,Government bridge construction is investment in infrastructure.
+16,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Law Enforcement,B,1,10,Government law enforcement is an administrative service counted as consumption expenditure.
+17,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Education Services,B,3,10,Government education services are classified as final consumption expenditure.
+18,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Health Services,B,3,10,Government health services constitute final consumption expenditure.
+19,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Railway Construction,A,2,10,Government railway construction creates infrastructure for productive activity.
+20,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Administration Services,B,3,10,Government administrative services are classified as final consumption expenditure.
+21,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Canal Construction,A,3,10,Government canal construction is investment expenditure on infrastructure.
+22,Economics,National Income,SORT-002,gov_investment_consumption,Government Investment,Government Consumption,Public Dam Construction,A,2,10,Government dam construction creates infrastructural facilities.
+23,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Duplicate Output Counting,B,2,10,Double counting of output is classified as a practical measurement difficulty.
+24,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Foreign Firm Income Attribution,A,3,10,Attributing foreign firm income to the appropriate country is a conceptual difficulty.
+25,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Nonuniform Depreciation Rates,B,3,10,The absence of uniform depreciation rates complicates statistical estimation.
+26,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Public Service Market Valuation,A,3,10,The absence of known market values for government services creates a conceptual difficulty.
+27,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Transfer Payment Inclusion,A,1,10,Determining whether transfers represent national income is a conceptual difficulty.
+28,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Seasonal Occupation Classification,B,3,10,Seasonal changes in occupations complicate the statistical classification of workers.
+29,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Missing Production Records,B,1,10,Missing production records obstruct the collection of reliable statistical data.
+30,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Illegal Earnings Inclusion,A,2,10,Deciding the treatment of illegal earnings is a conceptual difficulty.
+31,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Inventory Measurement Errors,B,3,10,Errors in measuring inventories distort estimates of final production.
+32,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Unreliable Cost Data,B,1,10,Unreliable cost data create practical difficulties in estimating national income.
+33,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Unpaid Service Inclusion,A,2,10,Deciding whether unpaid services belong in national income is a conceptual difficulty.
+34,Economics,National Income,SORT-003,theoretical_practical,Theoretical Difficulties,Practical Difficulties,Changing Price Levels,A,3,10,Price changes complicate the interpretation of national income as a conceptual difficulty.
+35,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Agricultural Production Value,A,1,10,The output method measures the value of agricultural production.
+36,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Public Bridge Spending,B,3,10,The expenditure method includes government investment spending on infrastructure.
+37,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Stagewise Output Minus Inputs,A,3,10,The output method can aggregate value added at successive production stages.
+38,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Mining Production Value,A,1,10,The output method measures the value of mining production.
+39,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Household Medical Spending,B,2,10,The expenditure method counts household spending on medical services.
+40,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Manufacturing Production Value,A,2,10,The output method measures the value of manufactured output.
+41,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Household Transport Spending,B,2,10,The expenditure method includes household spending on transport services.
+42,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Household Food Spending,B,1,10,The expenditure method counts household consumption spending on food.
+43,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Business Equipment Replacement,B,3,10,The expenditure method includes replacement investment by private businesses.
+44,Economics,National Income,SORT-004,output_expenditure,Output Method,Expenditure Method,Handicraft Production Value,A,2,10,The output method measures the value of handicraft production.
+45,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Household Medical Spending,A,3,10,Household medical spending is private consumption of services.
+46,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Household Computer Purchases,A,2,10,Household computer purchases are private consumption of durable goods.
+47,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Household Food Purchases,A,1,10,Household food purchases are private final consumption expenditure.
+48,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Public Education Services,B,3,10,Government education services are final consumption expenditure.
+49,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Public Health Services,B,3,10,Government health services are final consumption expenditure.
+50,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Household Transport Spending,A,3,10,Household transport spending is private consumption of services.
+51,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Public Administration Services,B,3,10,Government administrative services are final consumption expenditure.
+52,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Public Law Enforcement,B,1,10,Government law enforcement is final consumption expenditure on administrative services.
+53,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,National Defence Services,B,2,10,Government defence services are final consumption expenditure.
+54,Economics,National Income,SORT-005,private_public_consumption,Private Consumption,Government Consumption,Household Television Purchases,A,1,10,Household television purchases are private consumption of durable goods.
+55,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Wage Payments,A,1,10,Wage payments represent monetary rewards for labour.
+56,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Rent Payments,A,1,10,Rent payments carry money from firms to households.
+57,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Goods Delivered to Households,B,2,10,Goods delivered by firms to households form part of the real flow.
+58,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Interest Payments,A,2,10,Interest payments represent monetary rewards for capital.
+59,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Labour Supplied,B,1,10,Labour supplied to firms represents the movement of productive services.
+60,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Enterprise Services,B,3,10,Enterprise services supplied to firms form part of the real flow.
+61,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Land Supplied,B,1,10,Land supplied by households is part of the real flow of productive resources.
+62,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Household Purchase Spending,A,3,10,Household spending carries money to firms in exchange for goods and services.
+63,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Capital Supplied,B,3,10,Capital supplied as a productive resource forms part of the real flow.
+64,Economics,National Income,SORT-006,money_product,Money Flows,Product Flows,Profit Payments,A,2,10,Profit payments represent monetary rewards for enterprise.
+65,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Self-Employment Earnings,A,3,10,Mixed income earned by self-employed producers contributes to national income.
+66,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Capital Interest,A,2,10,Interest earned by supplying productive capital contributes to national income.
+67,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Bond Resale Proceeds,B,3,10,Reselling bonds does not add to the flow of goods and services.
+68,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Smuggling Income,B,1,10,Illegal income from smuggling is excluded from national income.
+69,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Undistributed Company Profits,A,3,10,Undistributed company profits are included under the income method.
+70,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Secondhand Goods Resale,B,3,10,Resale of secondhand goods does not represent current production.
+71,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Current Export Value,A,2,10,Exports of current production are added when estimating national income.
+72,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Gambling Income,B,2,10,Gambling income is excluded as illegal income in this classification.
+73,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Entrepreneurial Profit,A,1,10,Profit earned through production contributes to national income.
+74,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Public Enterprise Profits,A,3,10,Profits earned by public enterprises contribute to national income.
+75,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Unpaid Household Services,B,2,10,Unpaid household services are excluded from national income.
+76,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Direct Tax Revenue,B,3,10,Direct tax revenue is excluded under the income method because it transfers existing income.
+77,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Owner-Occupied Imputed Rent,A,3,10,Imputed rent of owner-occupied houses is included under the income method.
+78,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Employee Wages,A,1,10,Wages earned through production form part of national income.
+79,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Unemployment Allowance,B,1,10,Unemployment allowance is a transfer payment excluded from national income.
+80,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Asset Appreciation Gains,B,3,10,Capital gains from rising asset prices do not represent current production.
+81,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Share Resale Proceeds,B,3,10,Reselling shares does not add to real national income.
+82,Economics,National Income,SORT-007,included_excluded,Included,Excluded,Government Property Income,A,3,10,Income earned from government property is included in national income.
+83,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Employee Wages,A,1,10,Wages reward labour supplied in production.
+84,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Land Rent,A,1,10,Rent rewards the productive use of land.
+85,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Entrepreneurial Profit,A,2,10,Profit rewards enterprise engaged in production.
+86,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Charitable Donations,B,2,10,Donations redistribute income without rewarding production.
+87,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Unemployment Allowance,B,3,10,Unemployment allowance is received without supplying productive labour.
+88,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Scholarships,B,1,10,Scholarships are transfers without corresponding productive services.
+89,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Capital Interest,A,2,10,Interest rewards capital supplied for production.
+90,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Self-Employment Earnings,A,3,10,Mixed income rewards the productive resources supplied by self-employed persons.
+91,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Old Age Pensions,B,3,10,Old age pensions are treated as transfers rather than current production earnings.
+92,Economics,National Income,SORT-008,factor_transfer,Factor Income,Transfer Payments,Personal Gifts,B,2,10,Gifts redistribute existing income without corresponding factor services.
+93,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Agricultural Production Value,A,1,10,The output method measures the value of agricultural production.
+94,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Mining Production Value,A,1,10,The output method measures the value of mining production.
+95,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Undistributed Company Profits,B,3,10,The income method includes undistributed company profits.
+96,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Self-Employment Earnings,B,3,10,The income method includes mixed income earned by self-employed producers.
+97,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Manufacturing Production Value,A,2,10,The output method measures the value of manufactured output.
+98,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Capital Interest Received,B,2,10,The income method aggregates interest received for productive capital.
+99,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Handicraft Production Value,A,2,10,The output method measures the value of handicraft production.
+100,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Employee Wages Received,B,1,10,The income method aggregates wages received by workers.
+101,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Landowner Rent Received,B,1,10,The income method aggregates rent received by landowners.
+102,Economics,National Income,SORT-009,output_income,Output Method,Income Method,Stagewise Output Minus Inputs,A,3,10,The output method can aggregate value added at successive production stages.

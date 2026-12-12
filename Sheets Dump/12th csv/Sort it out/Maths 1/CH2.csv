@@ -1,0 +1,134 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Add Row to Column,B,3,10,Mixing rows and columns is not permitted.
+2,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Negate One Row,A,3,10,Negative one is a permitted multiplier.
+3,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Delete One Column,B,3,10,Deleting a column is not an elementary transformation.
+4,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Double One Column,A,2,10,Scaling by a nonzero number is permitted.
+5,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Swap Two Distinct Rows,A,1,10,Interchanging rows is an elementary transformation.
+6,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Add One Column to Another,A,3,10,Adding another column is permitted.
+7,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Square Every Row Entry,B,2,10,Entrywise squaring is not a permitted elementary operation.
+8,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Swap Row With Column,B,2,10,Interchanges must involve rows only or columns only.
+9,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Halve One Column,A,3,10,One half is a nonzero multiplier.
+10,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Multiply One Row by Zero,B,1,10,The multiplier must be nonzero.
+11,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Subtract Triple Another Row,A,2,10,Adding a negative multiple of another row is permitted.
+12,Mathematics & Statistics Part 1,Matrices,SORT-001,elementary_not_elementary,Elementary,Not Elementary,Append One New Row,B,3,10,Appending a row changes the matrix order.
+13,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(1×5) × (5×3),A,1,10,The inner dimensions match.
+14,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(3×4) × (4×1),A,2,10,The inner dimensions match.
+15,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(1×1) × (1×1),A,3,10,The inner dimensions match.
+16,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(5×2) × (3×5),B,3,10,The inner dimensions differ.
+17,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(4×1) × (4×1),B,2,10,The inner dimensions differ.
+18,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(4×2) × (4×2),B,3,10,The inner dimensions differ.
+19,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(2×5) × (5×2),A,3,10,The inner dimensions match.
+20,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(3×3) × (3×3),A,2,10,The inner dimensions match.
+21,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(5×3) × (2×5),B,3,10,The inner dimensions differ.
+22,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(2×2) × (2×2),A,3,10,The inner dimensions match.
+23,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(2×4) × (2×4),B,1,10,The inner dimensions differ.
+24,Mathematics & Statistics Part 1,Matrices,SORT-002,multiplication_def_undef,Multiplication Defined,Multiplication Undefined,(2×6) × (2×6),B,2,10,The inner dimensions differ.
+25,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 1, Column 3",A,2,10,The row index is smaller than the column index.
+26,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 2, Column 1",B,2,10,The row index is larger than the column index.
+27,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 2, Column 5",A,2,10,The row index is smaller than the column index.
+28,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 6, Column 3",B,3,10,The row index is larger than the column index.
+29,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 4, Column 6",A,3,10,The row index is smaller than the column index.
+30,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 5, Column 4",B,3,10,The row index is larger than the column index.
+31,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 5, Column 1",B,2,10,The row index is larger than the column index.
+32,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 3, Column 5",A,3,10,The row index is smaller than the column index.
+33,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 1, Column 4",A,1,10,The row index is smaller than the column index.
+34,Mathematics & Statistics Part 1,Matrices,SORT-003,above_diagonal_below_diagonal,Above Diagonal,Below Diagonal,"Square: Row 3, Column 2",B,1,10,The row index is larger than the column index.
+35,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 1, Column 1",A,2,10,The row index equals the column index.
+36,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 2, Column 5",B,3,10,The row index is smaller than the column index.
+37,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 5, Column 1",B,3,10,The row index is larger than the column index.
+38,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 6, Column 3",B,3,10,The row index is larger than the column index.
+39,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 2, Column 2",A,1,10,The row index equals the column index.
+40,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 6, Column 6",A,3,10,The row index equals the column index.
+41,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 5, Column 5",A,3,10,The row index equals the column index.
+42,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 1, Column 4",B,1,10,The row index is smaller than the column index.
+43,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 3, Column 3",A,3,10,The row index equals the column index.
+44,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 4, Column 4",A,2,10,The row index equals the column index.
+45,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 3, Column 2",B,2,10,The row index is larger than the column index.
+46,Mathematics & Statistics Part 1,Matrices,SORT-004,diagonal_non_diagonal,Diagonal Elements,Non-Diagonal Elements,"Square: Row 4, Column 6",B,2,10,The row index is smaller than the column index.
+47,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,Negative Identity of Order Four,A,3,10,A negative identity is unchanged by transposition.
+48,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[0, -4; 4, 0]",B,2,10,Transposing negates the matrix.
+49,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[0, 8; -8, 0]",B,1,10,Transposing negates the matrix.
+50,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[2, 0, 3; 0, 4, 0; 3, 0, 1]",A,3,10,Transposing preserves every entry.
+51,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,Unequal Nonzero Diagonal Entries Only,A,1,10,Every diagonal matrix is symmetric.
+52,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,Transpose Negates Nonzero Matrix,B,2,10,The transpose equals the negative of the matrix.
+53,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"Transpose Unchanged, Matrix Nonzero",A,3,10,A nonzero matrix equal to its transpose is symmetric.
+54,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,Opposite Nonzero Off-Diagonal Pair Only,B,3,10,The opposite pair and zero diagonal establish skew-symmetry.
+55,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"Zero Diagonal, Opposite Mirrored Entries",B,3,10,Opposite reflected entries establish skew-symmetry.
+56,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,Nonzero Diagonal With Equal Mirroring,A,2,10,Matching reflected entries establish symmetry.
+57,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[6, -1; -1, 6]",A,3,10,Transposing preserves every entry.
+58,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[0, 0, 3; 0, 0, 0; -3, 0, 0]",B,3,10,Transposing negates the matrix.
+59,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[8, 2; 2, -3]",A,1,10,Transposing preserves every entry.
+60,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[0, -4; -4, 0]",A,2,10,Transposing preserves every entry.
+61,Mathematics & Statistics Part 1,Matrices,SORT-005,symmetric_skew_symmetric,Symmetric,Skew-Symmetric,"[0, -1; 1, 0]",B,3,10,Transposing negates the matrix.
+62,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(3×1) + (1×4),B,3,10,The matrix orders differ.
+63,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(4×1) + (4×1),A,2,10,The matrix orders match.
+64,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(4×2) + (4×2),A,3,10,The matrix orders match.
+65,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(3×3) + (3×3),A,3,10,The matrix orders match.
+66,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(6×2) + (2×3),B,2,10,The matrix orders differ.
+67,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(1×5) + (5×3),B,1,10,The matrix orders differ.
+68,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(2×2) + (2×2),A,3,10,The matrix orders match.
+69,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(2×4) + (2×4),A,1,10,The matrix orders match.
+70,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(1×1) + (1×1),A,2,10,The matrix orders match.
+71,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(3×4) + (4×1),B,3,10,The matrix orders differ.
+72,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(2×5) + (5×2),B,2,10,The matrix orders differ.
+73,Mathematics & Statistics Part 1,Matrices,SORT-006,addition_def_undef,Addition Defined,Addition Undefined,(5×3) + (2×5),B,3,10,The matrix orders differ.
+74,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Add Horizontal Lines 3 to 4,A,3,10,Adding one horizontal line to another is a row transformation.
+75,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Negate Vertical Line 5,B,3,10,Multiplication by negative one is a column transformation.
+76,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Swap Horizontal Lines 2 and 4,A,1,10,Interchanging horizontal lines is a row transformation.
+77,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Triple Vertical Line 3,B,2,10,Scaling one vertical line is a column transformation.
+78,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Swap Vertical Lines 2 and 4,B,1,10,Interchanging vertical lines is a column transformation.
+79,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Add Vertical Lines 3 to 4,B,3,10,Adding one vertical line to another is a column transformation.
+80,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Triple Horizontal Line 3,A,2,10,Scaling one horizontal line is a row transformation.
+81,Mathematics & Statistics Part 1,Matrices,SORT-007,row_trans_column_trans,Row Transformation,Column Transformation,Negate Horizontal Line 5,A,3,10,Multiplication by negative one is a row transformation.
+82,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[0, 3; 0, 7]",A,3,10,The determinant equals 0.
+83,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Square Matrix Without Inverse,A,1,10,Its determinant must vanish.
+84,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"Diagonal Entries 2, 3, 4 Only",B,3,10,The determinant is 24.
+85,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Square Matrix With Unique Inverse,B,1,10,An inverse exists only for a nonzero determinant.
+86,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[0, 2; 3, 0]",B,3,10,The determinant equals -6.
+87,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[5, 0; 0, 0]",A,1,10,The determinant equals 0.
+88,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Determinant Equal to 2 − 9,B,2,10,The determinant evaluates to negative seven.
+89,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Determinant Equal to −1,B,2,10,A negative nonzero determinant permits inversion.
+90,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Square Null Matrix,A,3,10,"All entries vanish, so the determinant is zero."
+91,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Determinant Equal to 7 − 7,A,2,10,The determinant evaluates to zero.
+92,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Square Matrix With Zero Column,A,2,10,The determinant vanishes when an entire column is zero.
+93,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Identity of Order Six,B,3,10,Its determinant equals one.
+94,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,Square Matrix With Identical Rows,A,3,10,Identical rows force the determinant to vanish.
+95,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[4, 1; 0, 2]",B,3,10,The determinant equals 8.
+96,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[1, 2; 2, 1]",B,1,10,The determinant equals -3.
+97,Mathematics & Statistics Part 1,Matrices,SORT-008,singular_non_singular,Singular,Non-Singular,"[2, 4; 1, 2]",A,3,10,The determinant equals 0.
+98,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Construct Cofactor Matrix Before Transposing,A,3,10,The cofactor matrix is transposed in the adjoint method.
+99,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Successive Row Operations for Inverse,B,3,10,Row transformations can be used to obtain the inverse.
+100,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Calculate Signed Minors,A,3,10,Cofactors are used to construct the adjoint.
+101,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Divide Cofactor Transpose by Determinant,A,2,10,This is the adjoint formula for the inverse.
+102,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Successive Column Operations for Inverse,B,3,10,Column transformations can be used to obtain the inverse.
+103,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Reduce Matrix to Identity,B,1,10,Elementary transformations convert the matrix into the identity.
+104,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Transpose the Cofactor Array,A,1,10,The adjoint is the transpose of the cofactor matrix.
+105,Mathematics & Statistics Part 1,Matrices,SORT-009,adjoint_transformation,Adjoint Method,Transformation Method,Apply Matching Operations to Identity,B,2,10,Matching elementary operations on the identity produce the inverse.
+106,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,Nonzero Entries Strictly Below Diagonal,B,3,10,All entries above the diagonal vanish.
+107,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[8, 2; 0, -3]",A,1,10,Every entry below the main diagonal vanishes.
+108,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[6, -1; 0, 6]",A,3,10,Every entry below the main diagonal vanishes.
+109,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[2, 0, 3; 0, 4, 0; 0, 0, 1]",A,3,10,Every entry below the main diagonal vanishes.
+110,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[0, 0; -4, 0]",B,2,10,Every entry above the main diagonal vanishes.
+111,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,Nonzero Entries Strictly Above Diagonal,A,3,10,All entries below the diagonal vanish.
+112,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[6, 0; -1, 6]",B,3,10,Every entry above the main diagonal vanishes.
+113,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,Only Top-Right Entry Nonzero,A,2,10,Only an entry above the diagonal is nonzero.
+114,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,Only Bottom-Left Entry Nonzero,B,2,10,Only an entry below the diagonal is nonzero.
+115,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[8, 0; 2, -3]",B,1,10,Every entry above the main diagonal vanishes.
+116,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[0, -4; 0, 0]",A,2,10,Every entry below the main diagonal vanishes.
+117,Mathematics & Statistics Part 1,Matrices,SORT-010,upper_tri_lower_tri,Upper Triangular,Lower Triangular,"[2, 0, 0; 0, 4, 0; 3, 0, 1]",B,3,10,Every entry above the main diagonal vanishes.
+118,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"Single Horizontal Line, Nine Entries",A,1,10,Nine entries occupy one row.
+119,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Order 8 × 1,B,3,10,The matrix has eight rows and one column.
+120,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,[6; 6],B,3,10,The matrix has exactly one column.
+121,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"[8, -2, 0, 4]",A,1,10,The matrix has exactly one row.
+122,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"[0, 0, 0, 0, 0]",A,2,10,The matrix has exactly one row.
+123,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Vertical List of Five Entries,B,2,10,Five entries in one vertical line form a column matrix.
+124,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"[6, 6]",A,3,10,The matrix has exactly one row.
+125,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"Single Vertical Line, Nine Entries",B,1,10,Nine entries occupy one column.
+126,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,"[3, -8, 2, 1, 0, 7]",A,3,10,The matrix has exactly one row.
+127,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,[8; -2; 0; 4],B,1,10,The matrix has exactly one column.
+128,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,[0; 0; 0; 0; 0],B,2,10,The matrix has exactly one column.
+129,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Transpose of 1 × 6 Matrix,B,3,10,Transposing gives six rows and one column.
+130,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Horizontal List of Five Entries,A,2,10,Five entries in one horizontal line form a row matrix.
+131,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,[3; -8; 2; 1; 0; 7],B,3,10,The matrix has exactly one column.
+132,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Order 1 × 8,A,3,10,The matrix has one row and eight columns.
+133,Mathematics & Statistics Part 1,Matrices,SORT-011,row_matrix_column_matrix,Row Matrix,Column Matrix,Transpose of 6 × 1 Matrix,A,3,10,Transposing gives one row and six columns.

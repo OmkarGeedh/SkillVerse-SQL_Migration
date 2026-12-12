@@ -1,0 +1,39 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Land Rent,A,1,10,Rent is the reward for land used in production.
+2,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Return on Capital,A,3,10,Interest is the reward for capital.
+3,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Entrepreneurial Reward,A,2,10,Profit rewards the entrepreneur.
+4,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Price of Services,B,3,10,Product pricing covers the prices of services sold to consumers.
+5,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Commodity Market Price,B,1,10,Product pricing determines the market price of commodities.
+6,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Labour Remuneration,A,2,10,Wages reward labour as a productive resource.
+7,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Goods Market Equilibrium,B,3,10,Demand and supply equilibrium in the goods market determines commodity prices.
+8,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Commodity Supply,B,2,10,Commodity supply helps determine the price of goods.
+9,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Capital Borrowing Cost,A,3,10,Interest is the price paid for the use of capital.
+10,Economics,Introduction to Micro and Macro Economics,SORT-001,factor_product_pricing,Factor Pricing,Product Pricing,Consumer Demand,B,2,10,Consumer demand is a determinant of commodity prices.
+11,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Balance of Payments,B,3,10,Balance of payments is an economy-wide issue studied in macroeconomics.
+12,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Partial Equilibrium,A,2,10,Partial equilibrium examines an individual economic unit independently.
+13,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Monopoly,A,1,10,Monopoly is a market structure studied in microeconomics.
+14,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Firm Profit Maximization,A,2,10,Maximizing the profit of an individual firm is a microeconomic decision.
+15,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Growth Models,B,3,10,Macroeconomics uses growth models to study economic development.
+16,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Total Savings,B,2,10,Macroeconomics studies savings aggregated across the economy.
+17,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Fiscal Policy,B,3,10,Macroeconomics examines fiscal policy as an economy-wide policy instrument.
+18,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Factor Reward Determination,A,3,10,Microeconomics determines the rewards paid to factors of production.
+19,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Monetary Policy,B,3,10,Monetary policy falls within the scope of macroeconomics.
+20,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Individual Producer Behaviour,A,1,10,Microeconomics examines the behaviour of individual producers.
+21,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Aggregate Investment,B,2,10,Macroeconomics examines total investment across the economy.
+22,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Nationwide Poverty,B,1,10,Macroeconomics studies poverty as a national economic problem.
+23,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Marginal Analysis,A,3,10,Microeconomics uses marginal analysis to examine changes from additional units.
+24,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Tariff on One Commodity,A,3,10,Microeconomics examines tariff effects on particular commodities.
+25,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Economy-wide Inflation,B,1,10,Inflation is studied as an economy-wide change in the general price level.
+26,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Oligopoly,A,2,10,Oligopoly is a market structure analysed in microeconomics.
+27,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Firm Production Cost,A,2,10,Microeconomics examines production costs for individual firms.
+28,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Individual Supply,A,2,10,Microeconomics studies supply decisions of individual producers.
+29,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Business Cycles,B,2,10,Business cycles concern fluctuations in aggregate economic activity.
+30,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Household Spending,A,1,10,Household spending concerns the behaviour of an individual economic unit.
+31,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Deflation,B,2,10,Deflation is studied through changes in the general price level.
+32,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,National Employment,B,1,10,Macroeconomics studies employment across the economy.
+33,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,National Income Accounting,B,3,10,Macroeconomics studies national income measurement and social accounting.
+34,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Perfect Competition,A,1,10,Perfect competition is a market structure studied in microeconomics.
+35,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Total Consumption,B,1,10,Macroeconomics studies consumption aggregated across the economy.
+36,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Individual Demand,A,1,10,Microeconomics studies demand at the individual level.
+37,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Monopolistic Competition,A,3,10,Monopolistic competition is among the market structures studied in microeconomics.
+38,Economics,Introduction to Micro and Macro Economics,SORT-002,micro_macro,Micro Economics,Macro Economics,Economy-wide Income Shares,B,3,10,Macro distribution theory studies relative factor shares in national income.

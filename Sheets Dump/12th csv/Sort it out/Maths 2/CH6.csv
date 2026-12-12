@@ -1,0 +1,75 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(3,1); x−y ≥ 2, x,y ≥ 0",A,3,10,The difference equals two and both coordinates are nonnegative.
+2,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(2,2); 2x+y ≤ 6, x,y ≥ 0",A,3,10,The weighted sum equals six and both coordinates are nonnegative.
+3,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(2,3); x+y ≤ 7, x,y ≥ 0",A,1,10,Both coordinates are nonnegative and their sum is five.
+4,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(3,2); x+2y ≤ 6, x,y ≥ 0",B,3,10,The weighted sum is seven and exceeds six.
+5,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(1,4); x−y ≥ 0, x,y ≥ 0",B,3,10,The difference is negative three and violates the restriction.
+6,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(−1,3); x+y ≤ 7, x,y ≥ 0",B,1,10,The negative horizontal coordinate violates non-negativity.
+7,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(0,4); x+y ≥ 3, x,y ≥ 0",A,2,10,The sum is four and both coordinates are nonnegative.
+8,Mathematics & Statistics Part 2,Linear Programming,SORT-001,feasible_infeasible,Feasible Solution,Infeasible Solution,"(2,1); x+y ≥ 5, x,y ≥ 0",B,2,10,The sum is three and fails the required lower limit.
+9,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"x ≥ 2, y ≥ 7",B,3,10,Both coordinates can increase indefinitely.
+10,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"−3 ≤ x ≤ 3, −2 ≤ y ≤ 2",A,2,10,Both coordinate magnitudes are limited.
+11,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Entire Upper Half Plane,B,1,10,The upper half plane extends indefinitely.
+12,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"0 ≤ x ≤ 3, y ≥ 2",B,2,10,The vertical coordinate can increase indefinitely.
+13,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Whole Third Quadrant,B,3,10,The third quadrant extends indefinitely along both negative axes.
+14,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"x ≥ 0, y ≥ 0, x+y ≤ 8",A,3,10,The sum restriction limits both nonnegative coordinates.
+15,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"0 ≤ x ≤ 7, 0 ≤ y ≤ 2",A,3,10,Both coordinates have finite limits.
+16,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Infinite Horizontal Strip,B,2,10,A horizontal strip extends indefinitely along the horizontal direction.
+17,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Filled Square,A,1,10,A filled square has finite extent in every direction.
+18,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Interior of an Ellipse,A,2,10,An elliptical interior has finite extent.
+19,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,Finite Triangular Interior,A,3,10,A finite triangular interior cannot extend indefinitely.
+20,Mathematics & Statistics Part 2,Linear Programming,SORT-002,bounded_unbounded,Bounded Region,Unbounded Region,"x ≥ 0, y ≥ 0, x−y ≤ 4",B,3,10,Increasing y indefinitely with x fixed preserves the restrictions.
+21,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Permitted Material Usage,B,3,10,Permitted material usage restricts production quantities.
+22,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Output To Be Increased,A,3,10,The output being increased is the objective function.
+23,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Fixed Spending Ceiling,B,3,10,A spending ceiling imposes an upper limit on expenditure.
+24,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Required Ingredient Proportion,B,3,10,A required ingredient proportion restricts the possible mixtures.
+25,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Available Labour Hours Limit,B,1,10,The labour availability limit restricts the decision variables.
+26,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Total Earnings To Optimize,A,1,10,Total earnings to be optimized form the objective function.
+27,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Profit To Be Improved,A,3,10,Profit being improved is the objective function.
+28,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Required Nutrient Intake,B,2,10,Required nutrient intake imposes a constraint on the diet.
+29,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Cost Selected For Optimization,A,2,10,The cost selected for optimization is the objective function.
+30,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Expense To Be Reduced,A,2,10,The expense being reduced is the objective function.
+31,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Quantity To Be Optimized,A,3,10,The quantity being optimized is the objective function.
+32,Mathematics & Statistics Part 2,Linear Programming,SORT-003,objective_constraint,Objective Function,Constraint,Prohibition of Negative Quantities,B,2,10,Prohibiting negative quantities imposes non-negativity constraints.
+33,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,x > 6,B,3,10,Zero is not greater than six.
+34,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,2x − y > −4,A,2,10,Zero is greater than negative four.
+35,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,−2x − y ≤ −7,B,3,10,Zero is greater than negative seven and fails the inequality.
+36,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,3x + y ≥ 8,B,1,10,Zero is less than eight and fails the inequality.
+37,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,−x + 2y ≥ −3,A,3,10,Zero is greater than negative three.
+38,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,x + 3y ≤ 7,A,1,10,At zero the left side is zero and satisfies the inequality.
+39,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,y < 8,A,3,10,Zero is less than eight.
+40,Mathematics & Statistics Part 2,Linear Programming,SORT-004,origin_nonorigin_side,Origin Side,Non-Origin Side,x − 2y < −5,B,2,10,Zero is greater than negative five and fails the inequality.
+41,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Cheapest Adequate Diet,B,3,10,Finding the least expensive adequate diet requires minimization.
+42,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Reduced Resource Wastage,B,2,10,Reducing wastage requires minimization.
+43,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Lowest Material Expense,B,1,10,Reducing material expense is a minimization objective.
+44,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Greatest Travel Distance,A,2,10,Seeking the greatest distance requires maximization.
+45,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Highest Net Earnings,A,1,10,Increasing net earnings is a maximization objective.
+46,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Greater Revenue From Sales,A,2,10,Increasing sales revenue is a maximization objective.
+47,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Reduced Manufacturing Cost,B,3,10,Lowering manufacturing cost requires minimization.
+48,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Best Annual Returns,A,3,10,Increasing annual returns requires maximization.
+49,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Smallest Required Expenditure,B,2,10,Seeking the least expenditure requires minimization.
+50,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Largest Possible Output,A,3,10,Seeking the greatest output requires maximization.
+51,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Least Total Fuel Expense,B,3,10,Seeking the lowest fuel expense requires minimization.
+52,Mathematics & Statistics Part 2,Linear Programming,SORT-005,maximization_minimization,Maximization,Minimization,Increased Production Efficiency,A,3,10,Improving efficiency by increasing its value requires maximization.
+53,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Crescent-Shaped Region,B,2,10,Some segments joining points of a crescent leave the region.
+54,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Triangle Perimeter Only,B,3,10,Segments between points on different sides can leave the perimeter.
+55,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Filled Rectangle,A,1,10,Every segment between points of a filled rectangle remains inside.
+56,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Single Straight Line Segment,A,3,10,Every segment joining points of a line segment stays within it.
+57,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Entire Coordinate Plane,A,3,10,The entire plane contains every segment between its points.
+58,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Circle Circumference Only,B,3,10,A chord between distinct circumference points leaves the set.
+59,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Solid Elliptical Region,A,3,10,A solid elliptical region contains every joining segment.
+60,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Filled Equilateral Triangle,A,2,10,A filled equilateral triangle contains every joining segment.
+61,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Filled Trapezium,A,2,10,A filled trapezium contains every segment between its points.
+62,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,L-Shaped Filled Region,B,2,10,Some joining segments cross the missing portion.
+63,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Circular Ring With Hole,B,1,10,A segment across the hole leaves the set.
+64,Mathematics & Statistics Part 2,Linear Programming,SORT-006,convex_nonconvex,Convex Set,Nonconvex Set,Two Disjoint Filled Disks,B,3,10,A segment joining the disks crosses the gap.
+65,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,Strictly Left of Vertical Line,A,3,10,Strictly left excludes the vertical boundary.
+66,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,3x + y ≤ 8,B,3,10,Equality is permitted so the boundary is included.
+67,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,x − 2y ≥ 5,B,3,10,Equality is permitted so the separating line is included.
+68,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,On or Below Horizontal Line,B,2,10,The horizontal boundary is included.
+69,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,Boundary Line Excluded,A,1,10,An open half plane excludes its boundary line.
+70,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,x + 3y < 7,A,3,10,The strict inequality excludes equality.
+71,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,Strictly Above Horizontal Line,A,2,10,Strictly above excludes the horizontal boundary.
+72,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,On or Right of Vertical Line,B,3,10,The vertical boundary is included.
+73,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,2x − y > 4,A,3,10,The strict inequality excludes the separating line.
+74,Mathematics & Statistics Part 2,Linear Programming,SORT-007,open_closed_half_plane,Open Half Plane,Closed Half Plane,Boundary Line Included,B,1,10,A closed half plane includes its boundary line.

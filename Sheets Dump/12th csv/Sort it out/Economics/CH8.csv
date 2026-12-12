@@ -1,0 +1,81 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Staff Salaries,A,1,10,Government salaries form part of revenue expenditure.
+2,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Loan Repayment,B,3,10,Repayment of government loans belongs to capital expenditure.
+3,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Grants to States,A,3,10,Grants given to state governments are revenue expenditure.
+4,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Registration Charges Received,A,2,10,Registration fees are non-tax revenue receipts.
+5,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Loans to States,B,3,10,Loans granted to state governments are capital payments.
+6,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,State Deposit Funds,B,3,10,State deposit funds are included in capital receipts.
+7,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Project Investments,B,2,10,Investments in development projects are capital payments.
+8,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Subsidies,A,1,10,Subsidies form part of revenue expenditure.
+9,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Foreign Government Borrowing,B,2,10,Loans from foreign governments are capital receipts.
+10,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Equity Divestment Proceeds,B,3,10,Divestment of government equity generates capital receipts.
+11,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Staff Pensions,A,2,10,Government employee pensions form part of revenue expenditure.
+12,Economics,Public Finance in India,SORT-001,revenue_capital_budget,Revenue Budget,Capital Budget,Government Loan Interest,A,3,10,Interest on government borrowing belongs to revenue expenditure.
+13,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Local Facility Assessment,B,3,10,Special assessments are non-tax payments for local facilities.
+14,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Customs Duty,A,2,10,Customs duty contributes to tax revenue.
+15,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Citizen Donations,B,1,10,Citizen donations are non-tax revenue.
+16,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Wealth Duty,A,1,10,Wealth taxation contributes to tax revenue.
+17,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Postal Charges,B,1,10,Postal charges are prices received for government services.
+18,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Entry Duty,A,3,10,Entry taxation is a source of tax revenue.
+19,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Entertainment Levy,A,2,10,Entertainment taxation contributes to tax revenue.
+20,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Railway Fares,B,2,10,Railway fares are prices received for government transport services.
+21,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Foreign Aid Grants,B,3,10,Foreign grants are non-tax revenue.
+22,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Registration Fees,B,1,10,Registration fees are non-tax receipts for specific services.
+23,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Compulsory Income Contribution,A,3,10,Compulsory taxation of income generates tax revenue.
+24,Economics,Public Finance in India,SORT-002,tax_non_tax,Tax Revenue,Non-Tax Revenue,Central Excise Duty,A,3,10,Central excise duty is a form of tax revenue.
+25,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Government Loan Repayments,B,3,10,Repaying government loans constitutes capital expenditure.
+26,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Postal Charges Received,A,2,10,Postal charges generate public revenue.
+27,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Government Staff Allowances,B,1,10,Staff allowances are government expenditure.
+28,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Citizen Gifts Received,A,2,10,Gifts received by government are public revenue.
+29,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Railway Fare Receipts,A,2,10,Railway fare receipts generate public revenue.
+30,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Government Borrowing Interest,B,3,10,Interest paid on government borrowing constitutes public expenditure.
+31,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Election Administration Costs,B,2,10,Conducting elections requires public expenditure.
+32,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Registration Fees Collected,A,2,10,Registration fees generate public revenue.
+33,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Customs Duties Collected,A,1,10,Customs duties generate public revenue.
+34,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Foreign Grants Received,A,3,10,Foreign grants received are non-tax public revenue.
+35,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Disaster Management Spending,B,1,10,Disaster management requires public expenditure.
+36,Economics,Public Finance in India,SORT-003,public_revenue_expenditure,Public Revenue,Public Expenditure,Grants Given to States,B,3,10,Grants paid to states constitute public expenditure.
+37,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Nontransferable Burden,A,2,10,Direct taxation does not allow the burden to be transferred.
+38,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Separate Impact and Incidence,B,3,10,Indirect taxation separates the initial impact from the ultimate incidence.
+39,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Service Transaction Levy,B,3,10,Taxation of service transactions is indirect.
+40,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Identical Impact and Incidence,A,3,10,Direct taxation places impact and incidence on the same person.
+41,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Customs Duty,B,1,10,Customs duty is imposed on goods and its burden can be shifted.
+42,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Wealth Levy,A,1,10,Wealth taxation is imposed on property and borne by its owner.
+43,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Levy on Commodity Sales,B,2,10,Commodity sales are subject to indirect taxation.
+44,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Central Excise Duty,B,3,10,Central excise duty is an indirect levy on production.
+45,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Transferable Burden,B,2,10,Indirect taxation allows the burden to be shifted to others.
+46,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Levy on Owned Property,A,3,10,Property taxation is classified as direct taxation.
+47,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Income-Based Progressive Levy,A,3,10,Progressive income taxation is a form of direct taxation.
+48,Economics,Public Finance in India,SORT-004,direct_indirect,Direct Tax,Indirect Tax,Levy on Personal Earnings,A,2,10,Personal earnings are subject to direct taxation.
+49,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Greater Financial Flexibility,B,3,10,Public finance allows greater elasticity in financial arrangements.
+50,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Marginal National Impact,A,3,10,Private finance has marginal effects on the national economy.
+51,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Personal Interest,A,1,10,Private finance aims to fulfil individual interests.
+52,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,No Currency Issue Right,A,2,10,Private individuals lack the right to issue currency.
+53,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,High Market Credit,B,2,10,Public finance enjoys high market credit.
+54,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Restricted Financial Flexibility,A,3,10,Private finance has limited scope for financial changes.
+55,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Maximum Social Advantage,B,1,10,Public finance aims to maximise social advantage.
+56,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Economy-Wide Financial Impact,B,3,10,Public finance has substantial effects on the national economy.
+57,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Authority to Issue Notes,B,1,10,Public finance includes the government's authority to issue notes through its central bank.
+58,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Limited Borrowing Credit,A,3,10,Private finance has limited credit in the market.
+59,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Spending Determines Income,B,3,10,Public finance determines expenditure requirements before raising funds.
+60,Economics,Public Finance in India,SORT-005,private_public,Private Finance,Public Finance,Income Determines Spending,A,2,10,Private finance determines expenditure after considering income.
+61,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Development Project Investments,B,1,10,Development project investments constitute capital expenditure.
+62,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Loans to Government Companies,B,3,10,Loans to government companies are capital expenditure.
+63,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Government Staff Salaries,A,1,10,Government salaries are recurring revenue expenditure.
+64,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Grants to State Governments,A,3,10,Grants to state governments are revenue expenditure.
+65,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Loans to Corporations,B,3,10,Government loans to corporations are capital payments.
+66,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Government Staff Allowances,A,2,10,Employee allowances constitute revenue expenditure.
+67,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Loans to State Governments,B,3,10,Loans to state governments are capital expenditure.
+68,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Government Employee Pensions,A,2,10,Government pensions constitute revenue expenditure.
+69,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Government Loan Repayments,B,3,10,Government loan repayments constitute capital expenditure.
+70,Economics,Public Finance in India,SORT-006,revenue_capital_expenditure,Revenue Expenditure,Capital Expenditure,Government Borrowing Interest,A,3,10,Interest on government borrowing is revenue expenditure.
+71,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Domestic Financial Institution Loans,A,3,10,Loans from financial institutions within the country constitute internal debt.
+72,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Compulsory Government Borrowing,A,3,10,Internal debt may be compulsory in nature.
+73,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Foreign Currency Borrowing,B,2,10,External debt uses foreign currency in this classification.
+74,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Domestic Currency Borrowing,A,2,10,Internal debt uses domestic currency.
+75,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Foreign Government Loans,B,1,10,Borrowing from foreign governments creates external debt.
+76,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,International Organisation Loans,B,3,10,Government borrowing from international organisations creates external debt.
+77,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Domestic Business House Loans,A,3,10,Government borrowing from domestic business houses creates internal debt.
+78,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Foreign Financial Institution Loans,B,3,10,Loans from foreign financial institutions constitute external debt.
+79,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Foreign Bank Loans,B,1,10,Borrowing from foreign banks creates external debt.
+80,Economics,Public Finance in India,SORT-007,internal_external_debt,Internal Debt,External Debt,Domestic Central Bank Loans,A,2,10,Borrowing from the domestic central bank creates internal debt.

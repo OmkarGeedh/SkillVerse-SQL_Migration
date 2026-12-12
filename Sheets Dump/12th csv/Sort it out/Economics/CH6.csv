@@ -1,0 +1,83 @@
+S.No,Subject,Chapter,Set ID,Item Type,Bucket A,Bucket B,Item,Correct Bucket,Difficulty,Points,Explanation
+1,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Agricultural Policy Planning,A,2,10,Index numbers provide information for agricultural policy planning.
+2,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Unrepresentative Samples,B,1,10,Unrepresentative samples can distort index numbers.
+3,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Arbitrary Commodity Importance,B,2,10,Arbitrary weights can distort the relative importance of commodities.
+4,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Incomplete Data,B,1,10,Incomplete data can undermine the reliability of index numbers.
+5,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Wage Revision,A,1,10,Index numbers guide wage revisions in line with living costs.
+6,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Anti-Inflation Policy Guidance,A,3,10,Changes in the general price level guide anti-inflationary measures.
+7,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Industrial Policy Design,A,2,10,Production indices help policymakers formulate industrial policy.
+8,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Unrecorded Taste Changes,B,3,10,Changing tastes cannot always be captured in index estimates.
+9,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Restricted Applicability,B,2,10,An index designed for one purpose may be unsuitable for another.
+10,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Imperfect Averaging Formula,B,3,10,Index formulas inherit the limitations of averages.
+11,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Constant-Price Reporting,A,3,10,Deflating with index numbers expresses financial data at constant prices.
+12,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Dearness Allowance Adjustment,A,2,10,Changes in the dearness index guide allowance adjustments.
+13,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Export Trend Forecasting,A,3,10,Export indices support predictions about future exports.
+14,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Manipulated Reference Period,B,3,10,Deliberate reference period selection can misrepresent economic changes.
+15,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Production Trend Tracking,A,1,10,Index numbers reveal changes in production over time.
+16,Economics,Index Numbers,SORT-001,significance_limitations,Significance,Limitations,Ignored Quality Improvements,B,3,10,Index numbers may overlook improvements in product quality.
+17,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Rupee Worth of Output,B,1,10,A value index measures changes in the monetary worth of output.
+18,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Aggregate Purchase Expenditure,B,3,10,A value index compares total purchase expenditure across periods.
+19,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Retail Cost per Unit,A,1,10,A price index tracks changes in unit selling prices.
+20,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Unit Cost × Units Bought,B,2,10,A value index uses products of prices and quantities purchased.
+21,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Inflation Rate Measurement,A,3,10,Price indices provide the basis for measuring inflation.
+22,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Wholesale Rates,A,1,10,A price index measures changes in wholesale rates.
+23,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Commodity Selling Rates,A,2,10,A price index compares commodity selling rates across periods.
+24,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Total Sales Revenue,B,2,10,A value index compares sales values obtained by multiplying prices and quantities.
+25,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Sum of Unit Charges,A,3,10,A simple price index compares sums of commodity prices.
+26,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Cost of Living,A,2,10,Consumer price indices track changes in living costs.
+27,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Selling Rate × Units Sold,B,2,10,A value index uses the monetary proceeds obtained from prices and quantities.
+28,Economics,Index Numbers,SORT-002,price_value,Price Index,Value Index,Sum of Rate–Volume Products,B,3,10,A value index compares sums of price–quantity products.
+29,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Present Basket Repriced Historically,A,3,10,Paasche values the current basket at reference period prices.
+30,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Latest Prices × Original Quantities,B,3,10,Laspeyres uses current prices multiplied by reference quantities in its numerator.
+31,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Reference Prices × Latest Quantities,A,3,10,Paasche uses reference prices multiplied by current quantities in its denominator.
+32,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Historical Basket Repriced Today,B,3,10,Laspeyres values the reference basket at current prices.
+33,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Both Prices Using Present Basket,A,2,10,Paasche compares both periods using the current basket.
+34,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Original Quantities Held Fixed,B,1,10,Laspeyres holds reference period quantities fixed in both price totals.
+35,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Latest Quantities Held Fixed,A,1,10,Paasche holds current period quantities fixed in both price totals.
+36,Economics,Index Numbers,SORT-003,paasche_laspeyres,Paasche Index,Laspeyres Index,Both Prices Using Original Basket,B,2,10,Laspeyres compares both periods using the reference basket.
+37,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Differential Commodity Importance,B,2,10,A weighted index accounts for differing commodity importance.
+38,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Laspeyres Method,B,1,10,Laspeyres constructs a weighted price index using reference quantities.
+39,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,No Assigned Importance Factors,A,3,10,A simple index does not assign separate importance factors to commodities.
+40,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Fixed Current Basket Pricing,B,3,10,Paasche is a weighted method that prices the current basket in both periods.
+41,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Unadjusted Sum of Prices,A,2,10,A simple price index compares unweighted sums of prices.
+42,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Fixed Reference Basket Pricing,B,3,10,Laspeyres is a weighted method that prices the reference basket in both periods.
+43,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Direct Price Totals Ratio,A,3,10,A simple price index divides current aggregate prices by reference aggregate prices.
+44,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Equal Commodity Importance,A,1,10,A simple index treats commodities as equally important.
+45,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Raw Quantity Totals,A,2,10,A simple quantity index compares unweighted quantity totals.
+46,Economics,Index Numbers,SORT-004,simple_weighted,Simple Index,Weighted Index,Paasche Method,B,1,10,Paasche constructs a weighted price index using current quantities.
+47,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Initial Purchase Quantities,A,2,10,Base year quantities record purchases in the reference period.
+48,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Latest Comparison Prices,B,2,10,Current year prices are the prices being compared with reference prices.
+49,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Index Fixed at 100,A,2,10,The base year index is set to 100 by convention.
+50,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Updated Purchase Quantities,B,2,10,Current year quantities record purchases in the period under study.
+51,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Calamity-Free Benchmark,A,3,10,The base year should be normal and free from natural calamities.
+52,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Original Comparison Prices,A,2,10,Base year prices provide the initial prices for comparison.
+53,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Period Under Evaluation,B,1,10,The current year is the period for which the index is prepared.
+54,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Reference Period,A,1,10,The base year provides the reference period for comparison.
+55,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Index Being Estimated,B,3,10,The current year index is calculated relative to the reference period.
+56,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Observed End-Period Output,B,3,10,Current year output is the output being compared with reference output.
+57,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Laspeyres Weighting Period,A,3,10,Laspeyres uses quantities from the base year as weights.
+58,Economics,Index Numbers,SORT-005,base_current,Base Year,Current Year,Paasche Weighting Period,B,3,10,Paasche uses quantities from the current year as weights.
+59,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Commodity Selling Rates,B,2,10,A price index compares commodity selling rates across periods.
+60,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Cost of Living,B,2,10,Consumer price indices track changes in living costs.
+61,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Physical Output,A,1,10,A quantity index measures changes in physical output.
+62,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Total Units Consumed,A,3,10,A quantity index compares physical quantities consumed across periods.
+63,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Units Purchased,A,2,10,A quantity index can compare the number of units purchased.
+64,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Inflation Rate Measurement,B,3,10,Price indices provide the basis for measuring inflation.
+65,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Sum of Commodity Volumes,A,3,10,A simple quantity index compares aggregate commodity quantities.
+66,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Sum of Unit Charges,B,3,10,A simple price index compares sums of commodity prices.
+67,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Wholesale Rates,B,1,10,A price index measures changes in wholesale rates.
+68,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Retail Cost per Unit,B,1,10,A price index tracks changes in unit selling prices.
+69,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Industrial Units Produced,A,2,10,A quantity index tracks the physical volume of industrial production.
+70,Economics,Index Numbers,SORT-006,quantity_price,Quantity Index,Price Index,Agricultural Output Volume,A,1,10,A quantity index measures changes in agricultural output volume.
+71,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Physical Output,B,1,10,A quantity index measures changes in physical output.
+72,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Agricultural Output Volume,B,1,10,A quantity index measures changes in agricultural output volume.
+73,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Sum of Rate–Volume Products,A,3,10,A value index compares sums of price–quantity products.
+74,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Aggregate Purchase Expenditure,A,3,10,A value index compares total purchase expenditure across periods.
+75,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Units Purchased,B,2,10,A quantity index can compare the number of units purchased.
+76,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Total Sales Revenue,A,2,10,A value index compares sales values obtained by multiplying prices and quantities.
+77,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Total Units Consumed,B,3,10,A quantity index compares physical quantities consumed across periods.
+78,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Industrial Units Produced,B,2,10,A quantity index tracks the physical volume of industrial production.
+79,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Unit Cost × Units Bought,A,2,10,A value index uses products of prices and quantities purchased.
+80,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Selling Rate × Units Sold,A,2,10,A value index uses the monetary proceeds obtained from prices and quantities.
+81,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Rupee Worth of Output,A,1,10,A value index measures changes in the monetary worth of output.
+82,Economics,Index Numbers,SORT-007,value_quantity,Value Index,Quantity Index,Sum of Commodity Volumes,B,3,10,A simple quantity index compares aggregate commodity quantities.
